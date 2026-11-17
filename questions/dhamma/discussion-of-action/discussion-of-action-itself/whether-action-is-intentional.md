@@ -1,8 +1,8 @@
 ---
 Question: Whether action is intentional?
 Category: Kamma
-Sutta References: AN 6.63
 Tags: Cetanā
+Sutta References: AN 6.63
 Date Entered: 03-29-2025
 Last Revised: 10-27-2026
 Review Status: Not started
