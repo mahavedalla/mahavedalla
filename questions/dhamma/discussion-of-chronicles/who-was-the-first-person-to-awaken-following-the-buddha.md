@@ -1,8 +1,8 @@
 ---
 Question: Who was the first person to awaken following the Buddha?
 Category: Vamsa
-Sutta References: Mv.1.6.29.4-35.1
 Tags: Puggala
+Sutta References: Mv.1.6.29.4-35.1
 Date Entered: 03-24-2025
 Last Revised: 10-27-2026
 Review Status: Not started

@@ -1,8 +1,8 @@
 ---
 Question: What is kāmesu micchācāro?
 Category: Sīla
-Sutta References: AN 10.176
 Tags: Methuna
+Sutta References: AN 10.176
 Date Entered: 03-21-2025
 Last Revised: 10-27-2026
 Review Status: Not started

@@ -1,8 +1,8 @@
 ---
 Question: Whether learning is a virtue?
 Category: Suta
-Sutta References:
 Tags:
+Sutta References:
 Date Entered: 03-26-2025
 Last Revised: 08-02-2025
 Review Status: Not started

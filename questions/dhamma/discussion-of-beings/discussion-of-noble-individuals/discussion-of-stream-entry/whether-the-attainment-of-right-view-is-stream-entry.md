@@ -1,8 +1,8 @@
 ---
 Question: Whether the attainment of right view is stream-entry?
 Category:
-Sutta References:
 Tags:
+Sutta References:
 Date Entered: 12-30-2025
 Last Revised: 12-30-2025
 Review Status: Not started

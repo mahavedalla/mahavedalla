@@ -1,8 +1,8 @@
 ---
 Question: Whether liberation is knowledge?
 Category: Vimutti
-Sutta References: MN 27
 Tags: Ñāna
+Sutta References: MN 27
 Date Entered: 04-06-2025
 Last Revised: 10-27-2026
 Review Status: Not started

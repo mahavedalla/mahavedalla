@@ -1,8 +1,8 @@
 ---
 Question: Whether the Buddha was celibate?
 Category: Buddha
-Sutta References: AN 7.50
 Tags: Brahmacariya
+Sutta References: AN 7.50
 Date Entered: 03-26-2025
 Last Revised: 10-27-2026
 Review Status: Not started

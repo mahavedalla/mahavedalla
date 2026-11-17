@@ -1,8 +1,8 @@
 ---
 Question: Whether mettā is meritorious?
 Category: Mettā
-Sutta References: ITI 27; AN 9.20
 Tags: Puñña
+Sutta References: ITI 27; AN 9.20
 Date Entered: 04-01-2025
 Last Revised: 10-27-2026
 Review Status: Not started

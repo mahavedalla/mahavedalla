@@ -6,8 +6,8 @@ Sutta References:
 Date Entered: 07-13-2025
 Last Revised: 07-13-2025
 Review Status: Not started
-Priority: 1
 Level: 
+Priority: 1
 Number: 
 Draft: true
 ---

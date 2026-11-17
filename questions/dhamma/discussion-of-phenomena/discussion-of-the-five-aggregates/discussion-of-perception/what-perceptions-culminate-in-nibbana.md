@@ -1,8 +1,8 @@
 ---
 Question: What perceptions culminate in Nibbāna?
 Category: Khanda
-Sutta References: AN 7.49
 Tags: Saññā
+Sutta References: AN 7.49
 Date Entered: 04-01-2025
 Last Revised: 10-27-2026
 Review Status: Not started

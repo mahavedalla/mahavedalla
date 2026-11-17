@@ -1,8 +1,8 @@
 ---
 Question: Is the first jhāna necessary for sotāpatti?
 Category: Sotāpatti
-Sutta References:
 Tags: Bhāvana
+Sutta References:
 Date Entered: 03-19-2025
 Last Revised: 10-27-2026
 Review Status: Not started

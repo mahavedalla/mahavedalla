@@ -1,8 +1,8 @@
 ---
 Question: Whether Nibbāna can be obtained without celibacy?
 Category: Kāma
-Sutta References: AN 7.50
 Tags: Methuna
+Sutta References: AN 7.50
 Date Entered: 03-26-2025
 Last Revised: 10-27-2026
 Review Status: Not started

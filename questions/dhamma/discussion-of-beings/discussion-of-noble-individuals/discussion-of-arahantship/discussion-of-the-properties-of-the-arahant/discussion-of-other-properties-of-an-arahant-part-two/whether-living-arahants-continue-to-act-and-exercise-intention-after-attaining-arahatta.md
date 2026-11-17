@@ -1,8 +1,8 @@
 ---
 Question: Whether living Arahants continue to act and exercise intention after attaining Arahatta?
 Category: Arahatta
-Sutta References: AN 10.175
 Tags: Cetanā
+Sutta References: AN 10.175
 Date Entered: 03-18-2025
 Last Revised: 10-27-2026
 Review Status: Not started

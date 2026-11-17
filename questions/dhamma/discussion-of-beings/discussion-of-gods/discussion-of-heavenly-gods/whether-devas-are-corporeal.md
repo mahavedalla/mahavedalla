@@ -1,8 +1,8 @@
 ---
 Question: Whether devas are corporeal?
 Category: Loka <!-- Deva -->
-Sutta References:
 Tags: Satta
+Sutta References:
 Date Entered: 03-22-2025
 Last Revised: 10-27-2026
 Review Status: Not started

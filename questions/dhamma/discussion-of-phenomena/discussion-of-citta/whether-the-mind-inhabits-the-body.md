@@ -1,8 +1,8 @@
 ---
 Question: Whether the mind inhabits the body?
 Category: Citta
-Sutta References: MN 39
 Tags: Kāya
+Sutta References: MN 39
 Date Entered: 04-11-2025
 Last Revised: 10-27-2026
 Review Status: Not started

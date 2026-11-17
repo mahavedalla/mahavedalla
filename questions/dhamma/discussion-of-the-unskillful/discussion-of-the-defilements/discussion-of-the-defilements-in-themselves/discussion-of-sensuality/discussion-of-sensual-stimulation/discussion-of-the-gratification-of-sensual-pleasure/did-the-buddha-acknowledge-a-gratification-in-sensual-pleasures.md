@@ -1,8 +1,8 @@
 ---
 Question: Did the Buddha acknowledge a gratification in sensual pleasures?
 Category: Sukha
-Sutta References:
 Tags: Kāma
+Sutta References:
 Date Entered: 03-11-2025
 Last Revised: 10-27-2026
 Review Status: Not started

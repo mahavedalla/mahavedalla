@@ -1,8 +1,8 @@
 ---
 Question: Whether there is any pleasure in the absence of sensual pleasure?
 Category: Kāma
-Sutta References: DN 2; MN 27
 Tags: Kāma
+Sutta References: DN 2; MN 27
 Date Entered: 04-02-2025
 Last Revised: 10-27-2026
 Review Status: Not started

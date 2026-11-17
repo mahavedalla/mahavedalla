@@ -1,8 +1,8 @@
 ---
 Question: Whether it is a violation of the first precept to abort a a zygote, embryo, or fetus?
 Category: Sīla
-Sutta References:
 Tags: Gabbha
+Sutta References:
 Date Entered: 03-18-2025
 Last Revised: 08-20-2025
 Review Status: Not started
