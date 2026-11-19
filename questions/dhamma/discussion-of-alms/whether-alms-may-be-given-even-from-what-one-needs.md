@@ -16,4 +16,10 @@ Draft: true
 
 ## Bibliography
 
+<!-- 
+
+Notes:
+
 1. Tan Ajaan Geoff M
+
+-->

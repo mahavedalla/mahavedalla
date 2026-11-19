@@ -12,6 +12,10 @@ Number:
 Draft: true
 ---
 
+# Whether an Arahant's ordinary desires contradict their nature?
+
+## Bibliography
+
 <!-- 
 
 Notes:

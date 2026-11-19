@@ -12,7 +12,14 @@ Number:
 Draft: true
 ---
 
+# Whether the doctrine of kamma is categorical?
+
+## Bibliography
+
 <!-- 
+
 Notes:
 
-Tan Ajaan Geoff: yes, it is the view that all actions categorically have a result corresponding to their ethical quality? -->
+Tan Ajaan Geoff: yes, it is the view that all actions categorically have a result corresponding to their ethical quality?
+
+-->
