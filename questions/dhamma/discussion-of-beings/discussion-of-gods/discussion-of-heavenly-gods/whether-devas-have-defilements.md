@@ -11,8 +11,7 @@ Priority:
 Number: 
 Draft: true
 ---
-
-# Whether heavenly gods have defilements?
+# Whether devas have defilements?
 
 ## Bibliography
 

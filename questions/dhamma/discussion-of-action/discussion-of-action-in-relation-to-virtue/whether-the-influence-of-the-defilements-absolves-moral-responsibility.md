@@ -11,8 +11,7 @@ Priority:
 Number: 
 Draft: true
 ---
-
-# Whether the influence of the defilements absolve moral responsibility?
+# Whether the influence of the defilements absolves moral responsibility?
 
 ## Bibliography
 

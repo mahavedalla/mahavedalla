@@ -1,5 +1,5 @@
 ---
-Question: Whether calm in the Buddha's dispensation differs essentially from non-Buddhist absorptions,?
+Question: Whether calm in the Buddha's dispensation differs essentially from non-Buddhist absorptions?
 Category: Samatha
 Tags: 
 Sutta References: 
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility in the Buddha's dispensation differs essentially from non-Buddhist absorptions,?
+# Whether calm in the Buddha's dispensation differs essentially from non-Buddhist absorptions?
 
 ## Bibliography
 

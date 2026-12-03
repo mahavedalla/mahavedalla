@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether living Arahants continue to act and exercise intention after attaining Arahatta?
+
 ## Bibliography
 
 1. https://suttas.github.io/seeds/index.html#n1

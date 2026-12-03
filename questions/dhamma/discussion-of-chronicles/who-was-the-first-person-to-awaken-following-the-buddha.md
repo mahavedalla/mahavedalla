@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Who was the first person to awaken following the Buddha?
+
 <!-- 
 
 Notes:

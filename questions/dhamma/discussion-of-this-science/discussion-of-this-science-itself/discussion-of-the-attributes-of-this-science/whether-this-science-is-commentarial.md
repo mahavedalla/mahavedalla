@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether this science is identical to commentary?
+# Whether this science is commentarial?
 
 ## Bibliography
 

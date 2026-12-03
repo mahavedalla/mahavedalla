@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility can be stable without mindfulness, or mindfulness is constitutive of tranquility?
+# Whether calm can be stable without mindfulness, or mindfulness is constitutive of calm?
 
 ## Bibliography
 

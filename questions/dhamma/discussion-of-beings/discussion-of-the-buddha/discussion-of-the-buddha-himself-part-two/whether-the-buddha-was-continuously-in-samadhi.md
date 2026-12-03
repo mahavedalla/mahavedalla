@@ -1,5 +1,5 @@
 ---
-Question: Whether the Buddha was contiuously in samādhi?
+Question: Whether the Buddha was continuously in samādhi?
 Category: 
 Tags: 
 Sutta References: 
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Question: Whether the Buddha was contiuously in samādhi?
+# Whether the Buddha was continuously in samādhi?
 
 ## Bibliography
 

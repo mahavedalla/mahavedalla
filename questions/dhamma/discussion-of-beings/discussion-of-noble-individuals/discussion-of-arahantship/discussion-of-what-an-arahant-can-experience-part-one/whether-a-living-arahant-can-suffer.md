@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether a living Arahant can suffer?
+
 <!-- 
 Notes:
 

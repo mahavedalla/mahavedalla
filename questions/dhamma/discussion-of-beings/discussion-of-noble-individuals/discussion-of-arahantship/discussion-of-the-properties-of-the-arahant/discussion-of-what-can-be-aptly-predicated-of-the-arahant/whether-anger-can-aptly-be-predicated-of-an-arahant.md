@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether anger can be predicated of an Arahant?
+# Whether anger can aptly be predicated of an Arahant?
 
 ## Bibliography
 

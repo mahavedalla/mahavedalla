@@ -11,8 +11,7 @@ Priority:
 Number: 
 Draft: true
 ---
-
-# Whether awakening precides Nibbāna causally?
+# Whether awakening precedes Nibbāna causally?
 
 ## Bibliography
 

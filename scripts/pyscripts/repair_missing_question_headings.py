@@ -1,27 +1,19 @@
-
 from pathlib import Path
-import csv
+from datetime import datetime
 import argparse
-
-# --------------------------------------------------
-# Paths
-# --------------------------------------------------
+import csv
+import hashlib
+import shutil
+import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 QUESTIONS_DIR = ROOT / "questions"
 REPORT_DIR = ROOT / "scripts" / "md"
 REPORT_FILE = REPORT_DIR / "missing_question_heading_repair_report.csv"
+BACKUP_DIR = ROOT / "backups"
 
-
-# --------------------------------------------------
-# Helpers
-# --------------------------------------------------
 
 def extract_front_matter(lines):
-    """
-    Return the front matter lines and closing delimiter index.
-    Front matter is not otherwise inspected.
-    """
     if not lines or lines[0].strip() != "---":
         return None, None
 
@@ -33,33 +25,30 @@ def extract_front_matter(lines):
 
 
 def extract_question(front_matter):
-    """
-    Extract a single-line Question: value conservatively.
-    """
-    for line in front_matter:
-        if line.startswith("Question:"):
-            question = line[len("Question:"):].strip()
+    matches = [
+        line for line in front_matter
+        if line.startswith("Question:")
+    ]
 
-            if not question:
-                return None
+    if len(matches) != 1:
+        return None
 
-            # Remove simple enclosing quotes, if present.
-            if (
-                len(question) >= 2
-                and question[0] == question[-1]
-                and question[0] in ("'", '"')
-            ):
-                question = question[1:-1]
+    value = matches[0][len("Question:"):].strip()
 
-            return question.strip() or None
+    if not value or value in ("|", ">", "|-", ">-", "|+", ">+"):
+        return None
 
-    return None
+    if (
+        len(value) >= 2
+        and value[0] == value[-1]
+        and value[0] in ("'", '"')
+    ):
+        value = value[1:-1]
+
+    return value.strip() or None
 
 
 def classify_file(lines):
-    """
-    Classify a file without changing its contents.
-    """
     front_matter, closing_index = extract_front_matter(lines)
 
     if front_matter is None:
@@ -68,63 +57,114 @@ def classify_file(lines):
     question = extract_question(front_matter)
 
     if question is None:
-        return "SKIP - Question field unavailable", None, closing_index
+        return "SKIP - Question field unavailable or ambiguous", None, closing_index
 
     body_lines = lines[closing_index + 1:]
     body_text = "".join(body_lines)
 
     expected_heading = f"# {question}"
 
-    # --------------------------------------------------
-    # Existing standard heading
-    # --------------------------------------------------
-
+    # Exact question heading already exists.
     if any(line.strip() == expected_heading for line in body_lines):
         return "SKIP - heading already present", question, closing_index
 
-    # --------------------------------------------------
-    # Question text already somewhere in body
-    # --------------------------------------------------
+    # Any other level-one heading is flagged for manual review.
+    for line in body_lines:
+        stripped = line.strip()
 
+        if stripped.startswith("# "):
+            return "SKIP - nonmatching question heading found", question, closing_index
+
+    # The question text occurs in the body, but not as a heading.
     if question in body_text:
-        return (
-            "REVIEW - question text already in body",
-            question,
-            closing_index
-        )
-
-    # --------------------------------------------------
-    # Eligible for additive repair
-    # --------------------------------------------------
+        return "REVIEW - question text already in body", question, closing_index
 
     return "ELIGIBLE - heading can be added", question, closing_index
 
 
 def add_heading(text, closing_index, question):
-    """
-    Add a question heading immediately after the front matter.
-    Preserve all existing content.
-    """
     lines = text.splitlines(keepends=True)
 
-    # Ensure the closing delimiter has a line ending.
+    # Preserve the file's existing newline convention.
+    newline = "\r\n" if "\r\n" in text else "\n"
+
     if not lines[closing_index].endswith(("\n", "\r")):
-        lines[closing_index] += "\n"
+        lines[closing_index] += newline
 
-    insertion = f"# {question}\n\n"
-
-    lines.insert(closing_index + 1, insertion)
+    insertion = [f"# {question}{newline}", newline]
+    lines[closing_index + 1:closing_index + 1] = insertion
 
     return "".join(lines)
 
 
-# --------------------------------------------------
-# Main
-# --------------------------------------------------
+def sha256_file(path):
+    digest = hashlib.sha256()
+
+    with path.open("rb") as file:
+        for chunk in iter(lambda: file.read(1024 * 1024), b""):
+            digest.update(chunk)
+
+    return digest.hexdigest()
+
+
+def create_and_verify_backup():
+    timestamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
+    backup_path = BACKUP_DIR / f"questions_backup_{timestamp}"
+
+    BACKUP_DIR.mkdir(parents=True, exist_ok=True)
+
+    if backup_path.exists():
+        raise RuntimeError(f"Backup destination already exists: {backup_path}")
+
+    print("Creating complete questions-folder backup...")
+
+    shutil.copytree(QUESTIONS_DIR, backup_path / "questions")
+
+    source_files = sorted(
+        path.relative_to(QUESTIONS_DIR)
+        for path in QUESTIONS_DIR.rglob("*")
+        if path.is_file()
+    )
+
+    backup_questions = backup_path / "questions"
+
+    backup_files = sorted(
+        path.relative_to(backup_questions)
+        for path in backup_questions.rglob("*")
+        if path.is_file()
+    )
+
+    if source_files != backup_files:
+        raise RuntimeError("Backup verification failed: file lists differ.")
+
+    for relative_path in source_files:
+        original = QUESTIONS_DIR / relative_path
+        copied = backup_questions / relative_path
+
+        if sha256_file(original) != sha256_file(copied):
+            raise RuntimeError(
+                f"Backup verification failed: content differs for {relative_path}"
+            )
+
+    print(f"Backup verified: {backup_path.relative_to(ROOT)}")
+    print(f"Files backed up: {len(source_files)}")
+
+    return backup_path
+
+
+def read_text_preserving_newlines(path):
+    with path.open("r", encoding="utf-8", newline="") as file:
+        return file.read()
+
+
+def write_text_preserving_newlines(path, text):
+    with path.open("w", encoding="utf-8", newline="") as file:
+        file.write(text)
+
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Safely identify and optionally repair missing question headings."
+        description="Audit and repair missing question headings."
     )
 
     group = parser.add_mutually_exclusive_group()
@@ -132,17 +172,20 @@ def main():
     group.add_argument(
         "--apply",
         action="store_true",
-        help="Apply repairs to all eligible files."
+        help="Repair all currently eligible files after creating a verified backup."
     )
 
     group.add_argument(
         "--apply-sample",
         type=int,
         metavar="N",
-        help="Apply repairs to the first N eligible files."
+        help="Repair the first N eligible files after creating a verified backup."
     )
 
     args = parser.parse_args()
+
+    if args.apply_sample is not None and args.apply_sample < 0:
+        parser.error("--apply-sample must be zero or greater.")
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -154,100 +197,92 @@ def main():
     records = []
     eligible = []
 
-    # --------------------------------------------------
-    # Scan
-    # --------------------------------------------------
-
     for path in markdown_files:
+        relative_path = path.relative_to(ROOT).as_posix()
+
         try:
-            text = path.read_text(encoding="utf-8")
+            text = read_text_preserving_newlines(path)
         except Exception as error:
             records.append({
-                "File": path.relative_to(ROOT).as_posix(),
-                "Classification": f"SKIP - read error: {error}",
+                "File": relative_path,
+                "Classification": "ERROR - file could not be read",
                 "Question": "",
-                "Action": "None",
+                "Action": str(error),
             })
             continue
 
         lines = text.splitlines(keepends=True)
-
         classification, question, closing_index = classify_file(lines)
 
         record = {
-            "File": path.relative_to(ROOT).as_posix(),
+            "File": relative_path,
             "Classification": classification,
             "Question": question or "",
             "Action": "None",
         }
 
+        records.append(record)
+
         if classification == "ELIGIBLE - heading can be added":
             eligible.append((path, text, closing_index, question, record))
 
-        records.append(record)
-
-    # --------------------------------------------------
-    # Determine application scope
-    # --------------------------------------------------
-
+    # Select files for repair.
     if args.apply:
         selected = eligible
-
     elif args.apply_sample is not None:
-        if args.apply_sample < 0:
-            parser.error("--apply-sample must be zero or greater")
-
         selected = eligible[:args.apply_sample]
-
     else:
         selected = []
 
-    # --------------------------------------------------
-    # Apply repairs
-    # --------------------------------------------------
+    # Create and verify the full backup before any repairs.
+    if selected:
+        try:
+            backup_path = create_and_verify_backup()
+        except Exception as error:
+            print(f"\nERROR: {error}")
+            print("No question files have been modified.")
+            sys.exit(1)
 
-    repaired = 0
+        repaired = 0
 
-    for path, text, closing_index, question, record in selected:
-        new_text = add_heading(text, closing_index, question)
+        for path, text, closing_index, question, record in selected:
+            try:
+                new_text = add_heading(text, closing_index, question)
+                write_text_preserving_newlines(path, new_text)
+                record["Action"] = "Heading inserted"
+                repaired += 1
+            except Exception as error:
+                record["Action"] = f"ERROR - {error}"
 
-        path.write_text(new_text, encoding="utf-8")
+        print(f"\nBackup location: {backup_path.relative_to(ROOT)}")
+    else:
+        repaired = 0
 
-        record["Action"] = "Heading inserted"
-        repaired += 1
+    # Write the CSV report.
+    fieldnames = ["File", "Classification", "Question", "Action"]
 
-    # --------------------------------------------------
-    # Write report
-    # --------------------------------------------------
-
-    with REPORT_FILE.open("w", newline="", encoding="utf-8") as csvfile:
-        fieldnames = ["File", "Classification", "Question", "Action"]
-
+    with REPORT_FILE.open("w", encoding="utf-8-sig", newline="") as csvfile:
         writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(records)
 
-    # --------------------------------------------------
-    # Summary
-    # --------------------------------------------------
-
+    # Print summary.
     counts = {}
 
     for record in records:
         classification = record["Classification"]
         counts[classification] = counts.get(classification, 0) + 1
 
-    print("Question heading repair scan complete.")
+    print("\nQuestion heading repair scan complete.")
     print(f"Markdown files found: {len(markdown_files)}")
     print(f"Eligible for repair: {len(eligible)}")
     print(f"Files repaired: {repaired}")
-    print()
+    print("\nClassification summary:")
 
-    for classification, count in counts.items():
+    for classification, count in sorted(counts.items()):
         print(f"{classification}: {count}")
 
-    print()
-    print(f"Report saved to: {REPORT_FILE.relative_to(ROOT)}")
+    print(f"\nReport written to: {REPORT_FILE.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

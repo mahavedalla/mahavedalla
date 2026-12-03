@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether an Arahant ahs loving-kindness?
+# Whether an Arahant has loving-kindness?
 
 ## Bibliography
 
