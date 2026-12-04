@@ -18,7 +18,7 @@ Draft: true
 
 ### Objection 1
 
-It seems an Arahant cannot delight, for it is said: 
+It seems an Arahant cannot delight, for it is said:
 
 >From delight is born grief,\
 from delight is born fear.\

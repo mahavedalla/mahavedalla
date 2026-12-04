@@ -28,7 +28,9 @@ def inspect_data(data):
     """Return trailing-whitespace findings without changing the data."""
     findings = []
 
-    for line_number, raw_line in enumerate(data.splitlines(keepends=True), start=1):
+    for line_number, raw_line in enumerate(
+        data.splitlines(keepends=True), start=1
+    ):
         line, _ = split_line_ending(raw_line)
         match = TRAILING_WHITESPACE.search(line)
 
@@ -47,7 +49,8 @@ def inspect_data(data):
         else:
             kind = "Trailing space"
 
-                preserve = (
+        # Preserve two or more ordinary trailing spaces for manual review.
+        preserve = (
             len(whitespace) >= 2
             and set(whitespace) == {32}
         )
@@ -68,18 +71,31 @@ def inspect_data(data):
 
 
 def repair_data(data):
-    """Remove trailing spaces and tabs while preserving line endings."""
+    """Remove repairable trailing whitespace while preserving double spaces."""
     repaired_lines = []
 
     for raw_line in data.splitlines(keepends=True):
         line, ending = split_line_ending(raw_line)
-        line = TRAILING_WHITESPACE.sub(b"", line)
+        match = TRAILING_WHITESPACE.search(line)
+
+        if match:
+            whitespace = match.group()
+
+            preserve = (
+                len(whitespace) >= 2
+                and set(whitespace) == {32}
+            )
+
+            if not preserve:
+                line = line[:match.start()]
+
         repaired_lines.append(line + ending)
 
     return b"".join(repaired_lines)
 
 
 def sha256_file(path):
+    """Calculate a file's SHA-256 hash."""
     digest = hashlib.sha256()
 
     with path.open("rb") as handle:
@@ -108,7 +124,9 @@ def create_verified_backup():
     backup_questions = backup_root / "questions"
 
     if backup_root.exists():
-        raise RuntimeError(f"Backup destination already exists: {backup_root}")
+        raise RuntimeError(
+            f"Backup destination already exists: {backup_root}"
+        )
 
     BACKUP_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -129,31 +147,67 @@ def create_verified_backup():
 
 def write_report(results, mode, scanned_count, backup_info=None):
     """Write a Markdown report with clearly separated file categories."""
+
     affected = [
         item for item in results
-        if item["findings"] and item["status"] != "ERROR"
+        if item["findings"] and item["original"] is not None
     ]
+
     unaffected = [
         item for item in results
         if not item["findings"] and item["status"] != "ERROR"
     ]
-    errors = [item for item in results if item["status"] == "ERROR"]
 
-    total_findings = sum(len(item["findings"]) for item in results)
-    total_blank = sum(
-        f["kind"] == "Whitespace on blank line"
-        for item in results for f in item["findings"]
+    errors = [
+        item for item in results
+        if item["status"].startswith("ERROR")
+    ]
+
+    repairable = [
+        item for item in affected
+        if any(not finding["preserve"] for finding in item["findings"])
+    ]
+
+    manual_review = [
+        item for item in affected
+        if all(finding["preserve"] for finding in item["findings"])
+    ]
+
+    total_findings = sum(
+        len(item["findings"]) for item in results
     )
+
+    total_blank_lines = sum(
+        finding["kind"] == "Whitespace on blank line"
+        for item in results
+        for finding in item["findings"]
+    )
+
     total_hard_breaks = sum(
-        f["kind"] == "Possible intentional Markdown line break"
-        for item in results for f in item["findings"]
-    )
-    total_tabs = sum(
-        "tab" in f["whitespace"]
-        for item in results for f in item["findings"]
+        finding["kind"] == "Possible intentional Markdown line break"
+        for item in results
+        for finding in item["findings"]
     )
 
-    repaired = [item for item in results if item["status"] == "REPAIRED"]
+    total_tabs = sum(
+        "tab" in finding["whitespace"]
+        for item in results
+        for finding in item["findings"]
+    )
+
+    total_preserved = sum(
+        finding["preserve"]
+        for item in results
+        for finding in item["findings"]
+    )
+
+    total_repairable_lines = total_findings - total_preserved
+
+    repaired = [
+        item for item in results
+        if item["status"] == "REPAIRED"
+    ]
+
     repair_errors = [
         item for item in results
         if item["status"].startswith("ERROR")
@@ -169,10 +223,14 @@ def write_report(results, mode, scanned_count, backup_info=None):
         "## Summary",
         "",
         f"- Files with trailing whitespace: {len(affected)}",
+        f"- Files with repairable whitespace: {len(repairable)}",
+        f"- Files containing only preserved double spaces: {len(manual_review)}",
         f"- Files without trailing whitespace: {len(unaffected)}",
         f"- Files with errors: {len(errors)}",
         f"- Lines with trailing whitespace: {total_findings}",
-        f"- Blank lines with whitespace: {total_blank}",
+        f"- Repairable trailing-whitespace lines: {total_repairable_lines}",
+        f"- Double-space lines preserved for manual review: {total_preserved}",
+        f"- Blank lines with whitespace: {total_blank_lines}",
         f"- Possible intentional Markdown line breaks: {total_hard_breaks}",
         f"- Lines with trailing tabs: {total_tabs}",
         f"- Files successfully repaired: {len(repaired)}",
@@ -182,6 +240,7 @@ def write_report(results, mode, scanned_count, backup_info=None):
 
     if backup_info:
         backup_path, backup_file_count = backup_info
+
         lines.extend([
             "## Backup",
             "",
@@ -192,29 +251,37 @@ def write_report(results, mode, scanned_count, backup_info=None):
         ])
 
     lines.extend([
-        "## Files Requiring Repair",
+        "## Files Requiring Repair or Review",
         "",
     ])
 
     if not affected:
-        lines.append("No files requiring repair were found.")
+        lines.append("No files with trailing whitespace were found.")
         lines.append("")
     else:
         for item in affected:
-            relative = item["path"].relative_to(ROOT).as_posix()
+            relative_path = item["path"].relative_to(ROOT).as_posix()
+
             lines.extend([
-                f"### `{relative}`",
+                f"### `{relative_path}`",
                 "",
                 f"- Status: {item['status']}",
                 "",
-                "| Line | Finding | Trailing characters |",
-                "|---:|---|---|",
+                "| Line | Finding | Trailing characters | Action |",
+                "|---:|---|---|---|",
             ])
 
             for finding in item["findings"]:
+                action = (
+                    "PRESERVED — manual review"
+                    if finding["preserve"]
+                    else "Remove"
+                )
+
                 lines.append(
                     f"| {finding['line']} | {finding['kind']} "
-                    f"| {finding['count']} ({finding['whitespace']}) |"
+                    f"| {finding['count']} ({finding['whitespace']}) "
+                    f"| {action} |"
                 )
 
             lines.append("")
@@ -228,30 +295,49 @@ def write_report(results, mode, scanned_count, backup_info=None):
         lines.append("No unaffected files.")
     else:
         for item in unaffected:
-            relative = item["path"].relative_to(ROOT).as_posix()
-            lines.append(f"- `{relative}`")
+            relative_path = item["path"].relative_to(ROOT).as_posix()
+            lines.append(f"- `{relative_path}`")
 
-    lines.extend(["", "## Files Requiring Review", ""])
+    lines.extend([
+        "",
+        "## Files Requiring Review",
+        "",
+    ])
+
+    if not manual_review:
+        lines.append("No files containing only preserved double spaces.")
+    else:
+        for item in manual_review:
+            relative_path = item["path"].relative_to(ROOT).as_posix()
+            lines.append(f"- `{relative_path}`")
+
+    lines.extend([
+        "",
+        "## Files with Errors",
+        "",
+    ])
 
     if not errors:
         lines.append("No read or repair errors.")
     else:
         for item in errors:
-            relative = item["path"].relative_to(ROOT).as_posix()
-            lines.append(f"- `{relative}` — {item['status']}")
+            relative_path = item["path"].relative_to(ROOT).as_posix()
+            lines.append(f"- `{relative_path}` — {item['status']}")
 
     lines.extend([
         "",
         "## Repair Scope",
         "",
-        "- Trailing spaces and tabs were removed from line endings.",
+        "- Single trailing spaces were removed.",
+        "- Trailing tabs and mixed trailing whitespace were removed.",
+        "- Two or more ordinary trailing spaces were preserved for manual review.",
         "- Original line-ending characters were preserved.",
         "- No other file content was intentionally changed.",
-        "- Possible intentional Markdown line breaks were included in the repair.",
         "",
     ])
 
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
+
     REPORT_PATH.write_text(
         "\n".join(lines).rstrip() + "\n",
         encoding="utf-8",
@@ -260,14 +346,18 @@ def write_report(results, mode, scanned_count, backup_info=None):
 
 def main():
     if not QUESTIONS_DIR.is_dir():
-        raise SystemExit(f"Questions directory not found: {QUESTIONS_DIR}")
+        raise SystemExit(
+            f"Questions directory not found: {QUESTIONS_DIR}"
+        )
 
     if len(sys.argv) == 1:
         mode = "READ-ONLY"
         sample_size = None
+
     elif len(sys.argv) == 2 and sys.argv[1] == "--apply":
         mode = "GLOBAL APPLICATION"
         sample_size = None
+
     elif (
         len(sys.argv) == 3
         and sys.argv[1] == "--apply-sample"
@@ -280,7 +370,9 @@ def main():
             raise SystemExit(
                 "Sample size must be a positive integer."
             )
-        mode = f"SAMPLE APPLICATION ({sample_size} files)"
+
+        mode = "SAMPLE APPLICATION"
+
     else:
         raise SystemExit(
             "Usage:\n"
@@ -297,11 +389,22 @@ def main():
             data = path.read_bytes()
             findings = inspect_data(data)
 
+            repairable = any(
+                not finding["preserve"] for finding in findings
+            )
+
+            if repairable:
+                status = "REQUIRES REPAIR"
+            elif findings:
+                status = "REQUIRES MANUAL REVIEW"
+            else:
+                status = "CONFORMING"
+
             results.append({
                 "path": path,
                 "original": data,
                 "findings": findings,
-                "status": "REQUIRES REPAIR" if findings else "CONFORMING",
+                "status": status,
             })
 
         except Exception as error:
@@ -317,59 +420,90 @@ def main():
         if item["findings"] and item["original"] is not None
     ]
 
+    repairable = [
+        item for item in affected
+        if any(not finding["preserve"] for finding in item["findings"])
+    ]
+
     selected = []
 
     if mode == "SAMPLE APPLICATION":
-        selected = affected[:sample_size]
+        selected = repairable[:sample_size]
+
     elif mode == "GLOBAL APPLICATION":
-        selected = affected
+        selected = repairable
 
     backup_info = None
 
     if selected:
-        print("Creating and verifying a complete questions-folder backup...")
+        print(
+            "Creating and verifying a complete questions-folder backup..."
+        )
 
         try:
             backup_path, backup_count = create_verified_backup()
             backup_info = (backup_path, backup_count)
+
         except Exception as error:
             raise SystemExit(
                 f"Backup failed. No repairs were applied.\n{error}"
             )
 
-        print(f"Backup verified: {backup_path.relative_to(ROOT)}")
+        print(
+            f"Backup verified: {backup_path.relative_to(ROOT)}"
+        )
 
         for item in selected:
             try:
                 repaired_data = repair_data(item["original"])
                 item["path"].write_bytes(repaired_data)
                 item["status"] = "REPAIRED"
+
             except Exception as error:
                 item["status"] = f"ERROR - {error}"
 
     elif mode != "READ-ONLY":
-        print("No affected files were selected. No backup was necessary.")
+        print(
+            "No repairable files were selected. "
+            "No backup was necessary."
+        )
 
     write_report(results, mode, len(files), backup_info)
 
     repaired_count = sum(
-        item["status"] == "REPAIRED" for item in results
+        item["status"] == "REPAIRED"
+        for item in results
     )
+
     error_count = sum(
-        item["status"].startswith("ERROR") for item in results
+        item["status"].startswith("ERROR")
+        for item in results
+    )
+
+    manual_review_lines = sum(
+        finding["preserve"]
+        for item in results
+        for finding in item["findings"]
     )
 
     print()
     print("Trailing whitespace operation complete.")
     print(f"Mode: {mode}")
     print(f"Markdown files scanned: {len(files)}")
-    print(f"Files requiring repair: {len(affected)}")
+    print(f"Files with trailing whitespace: {len(affected)}")
+    print(f"Files with repairable whitespace: {len(repairable)}")
     print(f"Files successfully repaired: {repaired_count}")
+    print(
+        "Double-space lines preserved for manual review: "
+        f"{manual_review_lines}"
+    )
     print(f"Files with errors: {error_count}")
     print(f"Report: {REPORT_PATH.relative_to(ROOT)}")
 
     if backup_info:
-        print(f"Verified backup: {backup_info[0].relative_to(ROOT)}")
+        print(
+            f"Verified backup: {backup_info[0].relative_to(ROOT)}"
+        )
 
 
 if __name__ == "__main__":

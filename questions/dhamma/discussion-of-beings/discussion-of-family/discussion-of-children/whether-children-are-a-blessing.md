@@ -25,7 +25,7 @@ SNP 1.2.34:
     socati puttehi puttimā, (iti bhagavā)
     gopiyo gohi tatheva socati,
     upadhī hi narassa socanā, na hi so socati yo nirūpadhī.
- 
+
 
 SNP 1.3.35:
 
@@ -33,6 +33,6 @@ SNP 1.3.35:
     aviheṭhayaṃ aññatarampi tesaṃ,
     na puttamiccheyya kuto sahāyaṃ,
     eko care khaggavisāṇakappo.
- 
+
 
 -->

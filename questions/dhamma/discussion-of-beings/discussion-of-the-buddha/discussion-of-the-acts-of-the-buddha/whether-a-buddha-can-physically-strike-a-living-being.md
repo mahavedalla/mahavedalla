@@ -20,6 +20,6 @@ Draft: true
 
 Notes:
 
-DHP-a 15: "...sunakhaṃ pādena paharitvā...". A Pāḷi scholar would need to be consulted for the nuances of the word "paharati". It seems quite possible that it might not mean to strike or hit hard. In this very same discourse it is used to describe someone lamenting and beating their chest. 
+DHP-a 15: "...sunakhaṃ pādena paharitvā...". A Pāḷi scholar would need to be consulted for the nuances of the word "paharati". It seems quite possible that it might not mean to strike or hit hard. In this very same discourse it is used to describe someone lamenting and beating their chest.
 
 -->

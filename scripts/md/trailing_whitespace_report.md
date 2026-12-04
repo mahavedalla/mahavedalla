@@ -1,808 +1,801 @@
 # Trailing Whitespace Audit and Repair
 
-- Mode: **READ-ONLY**
+- Mode: **SAMPLE APPLICATION**
 - Directory scanned: `questions`
 - Markdown files scanned: 2341
 
 ## Summary
 
-- Files with trailing whitespace: 85
-- Files without trailing whitespace: 2256
+- Files with trailing whitespace: 83
+- Files with repairable whitespace: 80
+- Files containing only preserved double spaces: 3
+- Files without trailing whitespace: 2258
 - Files with errors: 0
-- Lines with trailing whitespace: 191
-- Blank lines with whitespace: 17
+- Lines with trailing whitespace: 188
+- Repairable trailing-whitespace lines: 184
+- Double-space lines preserved for manual review: 4
+- Blank lines with whitespace: 15
 - Possible intentional Markdown line breaks: 4
 - Lines with trailing tabs: 0
-- Files successfully repaired: 0
+- Files successfully repaired: 3
 - Repair errors: 0
 
-## Files Requiring Repair
+## Backup
 
-### `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-all-actions-bodily-verbal-and-mental-are-reducible-to-one-kind-of-action.md`
+- Backup location: `backups/questions_backup_20261204_214115_998149`
+- Files backed up and verified: 2343
+- Verification: successful
 
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 5 | Trailing space | 1 (space) |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-children/whether-children-are-a-blessing.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 28 | Whitespace on blank line | 1 (space) |
-| 36 | Whitespace on blank line | 1 (space) |
+## Files Requiring Repair or Review
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-still-strives-even-after-attaining-arahantship.md`
 
-- Status: REQUIRES REPAIR
+- Status: REPAIRED
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-delight.md`
 
-- Status: REQUIRES REPAIR
+- Status: REPAIRED
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 21 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 21 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-acts-of-the-buddha/whether-a-buddha-can-physically-strike-a-living-being.md`
 
-- Status: REQUIRES REPAIR
+- Status: REPAIRED
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-a-question.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 25 | Trailing space | 1 (space) |
-| 27 | Trailing space | 1 (space) |
-| 29 | Trailing space | 1 (space) |
-| 31 | Trailing space | 1 (space) |
-| 34 | Trailing space | 1 (space) |
-| 36 | Trailing space | 1 (space) |
-| 38 | Trailing space | 1 (space) |
-| 46 | Trailing space | 1 (space) |
-| 54 | Trailing space | 1 (space) |
-| 62 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 25 | Trailing space | 1 (space) | Remove |
+| 27 | Trailing space | 1 (space) | Remove |
+| 29 | Trailing space | 1 (space) | Remove |
+| 31 | Trailing space | 1 (space) | Remove |
+| 34 | Trailing space | 1 (space) | Remove |
+| 36 | Trailing space | 1 (space) | Remove |
+| 38 | Trailing space | 1 (space) | Remove |
+| 46 | Trailing space | 1 (space) | Remove |
+| 54 | Trailing space | 1 (space) | Remove |
+| 62 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-ever-nap.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
-| 26 | Whitespace on blank line | 1 (space) |
-| 31 | Trailing space | 1 (space) |
-| 32 | Trailing space | 1 (space) |
-| 33 | Whitespace on blank line | 1 (space) |
-| 34 | Trailing space | 1 (space) |
-| 35 | Trailing space | 1 (space) |
-| 36 | Trailing space | 1 (space) |
-| 37 | Trailing space | 1 (space) |
-| 38 | Trailing space | 1 (space) |
-| 39 | Trailing space | 1 (space) |
-| 42 | Trailing space | 1 (space) |
-| 43 | Trailing space | 1 (space) |
-| 49 | Trailing space | 1 (space) |
-| 70 | Whitespace on blank line | 1 (space) |
-| 75 | Trailing space | 1 (space) |
-| 77 | Whitespace on blank line | 1 (space) |
-| 84 | Trailing space | 1 (space) |
-| 85 | Trailing space | 1 (space) |
-| 87 | Trailing space | 1 (space) |
-| 88 | Trailing space | 1 (space) |
-| 89 | Trailing space | 1 (space) |
-| 92 | Trailing space | 1 (space) |
-| 94 | Trailing space | 1 (space) |
-| 95 | Trailing space | 1 (space) |
-| 96 | Trailing space | 1 (space) |
-| 99 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
+| 26 | Whitespace on blank line | 1 (space) | Remove |
+| 31 | Trailing space | 1 (space) | Remove |
+| 32 | Trailing space | 1 (space) | Remove |
+| 33 | Whitespace on blank line | 1 (space) | Remove |
+| 34 | Trailing space | 1 (space) | Remove |
+| 35 | Trailing space | 1 (space) | Remove |
+| 36 | Trailing space | 1 (space) | Remove |
+| 37 | Trailing space | 1 (space) | Remove |
+| 38 | Trailing space | 1 (space) | Remove |
+| 39 | Trailing space | 1 (space) | Remove |
+| 42 | Trailing space | 1 (space) | Remove |
+| 43 | Trailing space | 1 (space) | Remove |
+| 49 | Trailing space | 1 (space) | Remove |
+| 70 | Whitespace on blank line | 1 (space) | Remove |
+| 75 | Trailing space | 1 (space) | Remove |
+| 77 | Whitespace on blank line | 1 (space) | Remove |
+| 84 | Trailing space | 1 (space) | Remove |
+| 85 | Trailing space | 1 (space) | Remove |
+| 87 | Trailing space | 1 (space) | Remove |
+| 88 | Trailing space | 1 (space) | Remove |
+| 89 | Trailing space | 1 (space) | Remove |
+| 92 | Trailing space | 1 (space) | Remove |
+| 94 | Trailing space | 1 (space) | Remove |
+| 95 | Trailing space | 1 (space) | Remove |
+| 96 | Trailing space | 1 (space) | Remove |
+| 99 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-is-identical-to-nibbana.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 39 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 39 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-unqualified.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 27 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 27 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-hair/whether-there-are-reasons-for-shaving-the-head.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 5 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 5 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-occurrent-pleasures-contradict-that-craving-causes-suffering.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-there-are-occurrent-pleasures.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-knowledge-and-vision-is-superior-to-samadhi.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 4 | Trailing space | 1 (space) |
-| 8 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 4 | Trailing space | 1 (space) | Remove |
+| 8 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-beneficial-without-respect-to-individual-awakening.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-expedient.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 15 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 15 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-practically-necessary.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 24 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 24 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-learning.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 6 | Whitespace on blank line | 1 (space) |
-| 26 | Trailing space | 1 (space) |
-| 45 | Trailing space | 1 (space) |
-| 51 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 6 | Whitespace on blank line | 1 (space) | Remove |
+| 26 | Trailing space | 1 (space) | Remove |
+| 45 | Trailing space | 1 (space) | Remove |
+| 51 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-much-learning.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 19 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 19 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-liberation/discussion-of-the-attributes-of-liberation/whether-liberation-is-conditioned.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 27 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 27 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-a-defilement.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-love/discussion-of-particular-forms-of-love/whether-self-love-is-a-defilement.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 31 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 31 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-stress-and-suffering-are-an-effect-of-love.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-doctrines-of-nibbana/discussion-of-unconditionalism/whether-references-to-nibbana-as-a-dhatu-is-evidence-for-unconditionalism.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 33 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 33 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-vimutti-is-identical-to-nibbana.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/whether-it-is-permissible-to-commemorate-the-dead-with-material-goods.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 2 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 2 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-all-beings-are-worthy-of-homage.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 28 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 28 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-impersonal-things-themselves-such-as-skillful-qualities-or-liberation-can-be-paid-homage-to.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 40 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 40 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-there-are-different-kinds-of-seclusion.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 43 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 43 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-there-are-prerequisites-for-living-in-seclusion.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 38 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 38 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-outsiders-can-attain-nibbana.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 31 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 31 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-the-doctrine-that-sensual-pleasure-is-not-the-highest-pleasure-is-unique-to-this-dhamma-and-vinaya.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 45 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 45 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-sentient-life/whether-all-life-is-precious.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-the-object-of-violation-of-the-seventh-precept/whether-the-seventh-precept-only-prohibits-public-entertainment.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 27 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 27 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-sixth-precept/whether-there-are-reasons-for-observing-the-sixth-precept.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 47 | Trailing space | 1 (space) |
-| 48 | Trailing space | 1 (space) |
-| 49 | Trailing space | 1 (space) |
-| 50 | Trailing space | 1 (space) |
-| 51 | Trailing space | 1 (space) |
-| 52 | Trailing space | 1 (space) |
-| 53 | Trailing space | 1 (space) |
-| 54 | Trailing space | 1 (space) |
-| 59 | Trailing space | 1 (space) |
-| 70 | Trailing space | 1 (space) |
-| 73 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 47 | Trailing space | 1 (space) | Remove |
+| 48 | Trailing space | 1 (space) | Remove |
+| 49 | Trailing space | 1 (space) | Remove |
+| 50 | Trailing space | 1 (space) | Remove |
+| 51 | Trailing space | 1 (space) | Remove |
+| 52 | Trailing space | 1 (space) | Remove |
+| 53 | Trailing space | 1 (space) | Remove |
+| 54 | Trailing space | 1 (space) | Remove |
+| 59 | Trailing space | 1 (space) | Remove |
+| 70 | Trailing space | 1 (space) | Remove |
+| 73 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-objects/what-are-all-the-meditation-objects-described-in-the-canon.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 41 | Trailing space | 1 (space) |
-| 55 | Trailing space | 1 (space) |
-| 62 | Trailing space | 1 (space) |
-| 68 | Trailing space | 1 (space) |
-| 71 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 41 | Trailing space | 1 (space) | Remove |
+| 55 | Trailing space | 1 (space) | Remove |
+| 62 | Trailing space | 1 (space) | Remove |
+| 68 | Trailing space | 1 (space) | Remove |
+| 71 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-effects-of-metta/whether-the-practice-of-metta-is-beneficial.md`
 
-- Status: REQUIRES REPAIR
+- Status: REQUIRES MANUAL REVIEW
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 41 | Possible intentional Markdown line break | 2 (spacespace) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 41 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-path-involves-bodily-development.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-the-observance-of-the-thirteen-dhutanga-is-necessary-for-the-attainment-arahatta.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 37 | Trailing space | 1 (space) |
-| 43 | Trailing space | 1 (space) |
-| 61 | Trailing space | 1 (space) |
-| 63 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 37 | Trailing space | 1 (space) | Remove |
+| 43 | Trailing space | 1 (space) | Remove |
+| 61 | Trailing space | 1 (space) | Remove |
+| 63 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-fasting/whether-there-are-reasons-for-fasting.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 53 | Trailing space | 1 (space) |
-| 55 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 53 | Trailing space | 1 (space) | Remove |
+| 55 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/whether-a-monastic-should-be-slender.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 24 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 24 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-the-optimal-state-for-the-pursuit-of-the-noble-search.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 25 | Trailing space | 1 (space) |
-| 31 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 25 | Trailing space | 1 (space) | Remove |
+| 31 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-distinct-kinds-of-right-view.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 47 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 47 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-multiple-levels-of-right-view.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 40 | Whitespace on blank line | 1 (space) |
-| 44 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 40 | Whitespace on blank line | 1 (space) | Remove |
+| 44 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-life-is-suffering.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 31 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 31 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-suffering-is-caused-by-oneself.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-sorrow-is-an-appropriate-response-to-the-suffering-of-others.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-is-essential-to-conscience-and-compunction.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 25 | Trailing space | 1 (space) |
-| 27 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 25 | Trailing space | 1 (space) | Remove |
+| 27 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/what-is-wisdom.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 19 | Trailing space | 1 (space) |
-| 31 | Trailing space | 1 (space) |
-| 48 | Whitespace on blank line | 1 (space) |
-| 49 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 19 | Trailing space | 1 (space) | Remove |
+| 31 | Trailing space | 1 (space) | Remove |
+| 48 | Whitespace on blank line | 1 (space) | Remove |
+| 49 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-propositional.md`
 
-- Status: REQUIRES REPAIR
+- Status: REQUIRES MANUAL REVIEW
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 3 | Possible intentional Markdown line break | 4 (spacespacespacespace) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 3 | Possible intentional Markdown line break | 4 (spacespacespacespace) | PRESERVED — manual review |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-all-of-the-unwholesome-qualities-or-vices.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 27 | Trailing space | 1 (space) |
-| 61 | Trailing space | 1 (space) |
-| 62 | Trailing space | 1 (space) |
-| 63 | Trailing space | 1 (space) |
-| 74 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 27 | Trailing space | 1 (space) | Remove |
+| 61 | Trailing space | 1 (space) | Remove |
+| 62 | Trailing space | 1 (space) | Remove |
+| 63 | Trailing space | 1 (space) | Remove |
+| 74 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-abhijjha.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 17 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 17 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-expedient-to-the-abandonment-of-all-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-necessary-for-the-abandonment-of-all-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 37 | Trailing space | 1 (space) |
-| 61 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 37 | Trailing space | 1 (space) | Remove |
+| 61 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-are-the-highest-pleasure.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
-| 25 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
+| 25 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-it-is-necessary-to-claim-that-stress-and-suffering-are-essential-to-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-sensual-pleasures-on-the-part-of-lay-people-is-an-objection-to-the-doctrine-of-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 24 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 24 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-there-is-a-trade-off-between-sensual-pleasure-and-the-stress-and-suffering-of-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
-| 27 | Trailing space | 1 (space) |
-| 29 | Trailing space | 1 (space) |
-| 31 | Trailing space | 1 (space) |
-| 33 | Trailing space | 1 (space) |
-| 47 | Trailing space | 1 (space) |
-| 48 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
+| 27 | Trailing space | 1 (space) | Remove |
+| 29 | Trailing space | 1 (space) | Remove |
+| 31 | Trailing space | 1 (space) | Remove |
+| 33 | Trailing space | 1 (space) | Remove |
+| 47 | Trailing space | 1 (space) | Remove |
+| 48 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-once-craving-is-abandoned-some-sensual-pleasures-actually-appear-unpleasant.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 27 | Trailing space | 1 (space) |
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 27 | Trailing space | 1 (space) | Remove |
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-abandonment-of-craving-is-repressive.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-renunciation-of-sensual-pleasures-is-life-negating.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-a-scientific-claim.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desirelessness/whether-in-the-absence-of-all-desires-there-is-any-happiness.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 33 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 33 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-objections-to-the-doctrine-of-desire/whether-there-is-a-paradox-of-desire.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 30 | Trailing space | 1 (space) |
-| 32 | Trailing space | 1 (space) |
-| 34 | Trailing space | 1 (space) |
-| 50 | Trailing space | 1 (space) |
-| 52 | Trailing space | 1 (space) |
-| 62 | Trailing space | 1 (space) |
-| 66 | Possible intentional Markdown line break | 2 (spacespace) |
-| 81 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 30 | Trailing space | 1 (space) | Remove |
+| 32 | Trailing space | 1 (space) | Remove |
+| 34 | Trailing space | 1 (space) | Remove |
+| 50 | Trailing space | 1 (space) | Remove |
+| 52 | Trailing space | 1 (space) | Remove |
+| 62 | Trailing space | 1 (space) | Remove |
+| 66 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
+| 81 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-abstinence-from-sensuality/whether-sensuality-is-to-be-renounced.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 31 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 31 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-immoral-conduct-is-a-drawback-of-sensual-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-sensual-craving-has-drawbacks.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 30 | Trailing space | 1 (space) |
-| 42 | Trailing space | 1 (space) |
-| 44 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 30 | Trailing space | 1 (space) | Remove |
+| 42 | Trailing space | 1 (space) | Remove |
+| 44 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-stress-and-suffering-is-a-drawback-of-sensual-craving.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 72 | Trailing space | 1 (space) |
-| 79 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 72 | Trailing space | 1 (space) | Remove |
+| 79 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-there-are-methods-by-which-the-drawbacks-of-sensuality-can-be-known.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-drawbacks-of-sensual-stimulation/whether-sensual-stimulation-is-the-fetter.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-all-sensual-stimulation-is-not-to-be-cultivated.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 30 | Trailing space | 1 (space) |
-| 32 | Trailing space | 1 (space) |
-| 44 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 30 | Trailing space | 1 (space) | Remove |
+| 32 | Trailing space | 1 (space) | Remove |
+| 44 | Whitespace on blank line | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-it-is-permissible-to-enjoy-some-sensual-pleasures.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 22 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 22 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-there-is-any-pleasure-in-the-absence-of-sensual-pleasure.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-the-renunciation-of-sensual-pleasures-is-a-loss.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
-| 29 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
+| 29 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-knowledge-of-the-defilements/whether-the-defilements-are-to-be-understood.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 8 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 8 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-entrants-into-heaven/whether-outsiders-can-enter-heaven.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 35 | Trailing space | 1 (space) |
-| 42 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 35 | Trailing space | 1 (space) | Remove |
+| 42 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-it-is-permissible-to-cite-verse-in-controversial-doctrinal-matters.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 19 | Trailing space | 1 (space) |
-| 24 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 19 | Trailing space | 1 (space) | Remove |
+| 24 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-logic/whether-logic-is-appropriately-applied-to-doctrine.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-status-of-the-science/whether-higher-doctrine-is-nobler-than-other-sciences.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 23 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 23 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-commentarial.md`
 
-- Status: REQUIRES REPAIR
+- Status: REQUIRES MANUAL REVIEW
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 25 | Possible intentional Markdown line break | 2 (spacespace) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 25 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
 
 ### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-suitability-of-debate/whether-debate-is-appropriate-to-doctrinal-study.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 33 | Trailing space | 1 (space) |
-| 47 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 33 | Trailing space | 1 (space) | Remove |
+| 47 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/discussion-of-wealth/whether-acceptance-of-gold-and-silver-is-unbecoming-of-a-bhikkhu.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 25 | Trailing space | 1 (space) |
-| 26 | Trailing space | 1 (space) |
-| 35 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 25 | Trailing space | 1 (space) | Remove |
+| 26 | Trailing space | 1 (space) | Remove |
+| 35 | Trailing space | 1 (space) | Remove |
 
 ### `questions/dhamma/sort/whether-it-is-permissible-to-renounce-social-affairs.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 29 | Trailing space | 1 (space) |
-| 53 | Trailing space | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 29 | Trailing space | 1 (space) | Remove |
+| 53 | Trailing space | 1 (space) | Remove |
 
 ### `questions/vinaya/discussion-of-the-eight-precepts/what-is-the-purpose-of-observing-the-sixth-precept.md`
 
 - Status: REQUIRES REPAIR
 
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 44 | Trailing space | 1 (space) |
-| 45 | Trailing space | 1 (space) |
-| 46 | Trailing space | 1 (space) |
-| 47 | Trailing space | 1 (space) |
-| 48 | Trailing space | 1 (space) |
-| 49 | Trailing space | 1 (space) |
-| 50 | Trailing space | 1 (space) |
-| 51 | Trailing space | 1 (space) |
-| 58 | Trailing space | 1 (space) |
-| 69 | Trailing space | 1 (space) |
-| 74 | Whitespace on blank line | 1 (space) |
+| Line | Finding | Trailing characters | Action |
+|---:|---|---|---|
+| 44 | Trailing space | 1 (space) | Remove |
+| 45 | Trailing space | 1 (space) | Remove |
+| 46 | Trailing space | 1 (space) | Remove |
+| 47 | Trailing space | 1 (space) | Remove |
+| 48 | Trailing space | 1 (space) | Remove |
+| 49 | Trailing space | 1 (space) | Remove |
+| 50 | Trailing space | 1 (space) | Remove |
+| 51 | Trailing space | 1 (space) | Remove |
+| 58 | Trailing space | 1 (space) | Remove |
+| 69 | Trailing space | 1 (space) | Remove |
+| 74 | Whitespace on blank line | 1 (space) | Remove |
 
 ## Files Already Conforming
 
@@ -812,6 +805,7 @@
 - `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
 - `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md`
 - `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md`
+- `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-all-actions-bodily-verbal-and-mental-are-reducible-to-one-kind-of-action.md`
 - `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md`
 - `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-every-action-is-for-an-end.md`
 - `questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md`
@@ -882,6 +876,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/was-moggallana-ever-mara.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallanas-lay-name.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-sariputta/on-what-occasion-did-the-venerable-sariputta-attain-arahatta.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-children/whether-children-are-a-blessing.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-children/whether-children-are-an-impediment-to-the-practice.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-family-duties/whether-duties-to-family-are-the-highest.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-family-duties/whether-it-is-permissible-for-one-gone-forth-to-temporarily-suspend-all-contact-with-family.md`
@@ -3065,11 +3060,18 @@
 
 ## Files Requiring Review
 
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-effects-of-metta/whether-the-practice-of-metta-is-beneficial.md`
+- `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-propositional.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-commentarial.md`
+
+## Files with Errors
+
 No read or repair errors.
 
 ## Repair Scope
 
-- Trailing spaces and tabs were removed from line endings.
+- Single trailing spaces were removed.
+- Trailing tabs and mixed trailing whitespace were removed.
+- Two or more ordinary trailing spaces were preserved for manual review.
 - Original line-ending characters were preserved.
 - No other file content was intentionally changed.
-- Possible intentional Markdown line breaks were included in the repair.

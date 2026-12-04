@@ -20,7 +20,7 @@ Draft: true
 
 Notes:
 
-MN 70: 
+MN 70:
 
 "ye te, bhikkhave, bhikkhū arahanto khīṇāsavā vusitavanto katakaraṇīyā ohitabhārā anuppattasadatthā parikkhīṇabhavasaṃyojanā sammadaññā vimuttā, tathārūpānāhaṃ, bhikkhave, bhikkhūnaṃ ‘na appamādena karaṇīya’nti vadāmi."
 
