@@ -2,7 +2,6 @@
 Question: What was Venerable Moggallāna's lay name?
 Category: Satta
 Sutta References: SN 21.1
-Answer: Kolita.
 Tags: Moggallāna
 Date Entered: 03-11-2025
 Last Revised: 10-27-2026
@@ -21,6 +20,6 @@ Draft: true
 
 Notes:
 
-
+Answer: Kolita.
 
 -->

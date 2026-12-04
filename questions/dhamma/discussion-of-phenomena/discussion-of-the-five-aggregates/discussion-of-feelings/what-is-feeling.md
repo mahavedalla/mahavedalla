@@ -2,8 +2,6 @@
 Question: What is feeling?
 Category: Khanda
 Sutta References: MN 43; MN 44; MN 59
-Answer: It is called "feeling" because it feels? What does it feel? Pleasure, pain, and neither-pleasure-nor-pain. What is pleasure?
-Tags: Vedanā
 Date Entered: 03-21-2025
 Last Revised: 10-27-2026
 Review Status: Not started
@@ -21,6 +19,7 @@ Draft: true
 
 Notes:
 
-
+Answer: It is called "feeling" because it feels? What does it feel? Pleasure, pain, and neither-pleasure-nor-pain. What is pleasure?
+Tags: Vedanā
 
 -->

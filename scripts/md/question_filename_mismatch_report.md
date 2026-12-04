@@ -6,79 +6,23 @@ It also displays any level-one Markdown headings (`# ...`) found in the file bod
 
 **This audit is read-only. No question files were modified or renamed.**
 
-Audit date: 12-04-2026 19:56:25
+Audit date: 12-04-2026 20:43:49
 
 ## Summary
 
 - Markdown files found: 2342
-- Matching filenames: 2247
-- Filename mismatches: 85
+- Matching filenames: 2283
+- Filename mismatches: 49
 - Files requiring review: 10
 
 ## Filename Mismatches
 
-### `questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-actions-are-disposed-to-produce-certain-fruits.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahant-will-take-up-another-body-at-death.md`
 
-- Actual filename: `whether-there-is-a-law-which-governs-actions-or-actions-are-disposed-to-produce-certain-fruits.md`
-- Expected filename: `whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md`
-- Heading: Whether there is a law which governs actions or are actions disposed to produce certain results?
-- YAML Question: Whether there is a law which governs actions or are actions disposed to produce certain results?
-
-### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/What causes being to be reborn inferior and superi 1d8e99d0911281b09ef1d238b05281af.md`
-
-- Actual filename: `What causes being to be reborn inferior and superi 1d8e99d0911281b09ef1d238b05281af.md`
-- Expected filename: `what-causes-being-to-be-reborn-inferior-and-superior.md`
-- Heading: What causes being to be reborn inferior and superior?
-- YAML Question: What causes being to be reborn inferior and superior?
-
-### `questions/dhamma/discussion-of-awakening/discussion-of-the-causes-of-awakening/whether-awakening-can-be-attained-without-a-teacher,-but-through-individual-study-and-implementation-of-the-suttas.md`
-
-- Actual filename: `whether-awakening-can-be-attained-without-a-teacher,-but-through-individual-study-and-implementation-of-the-suttas.md`
-- Expected filename: `whether-awakening-can-be-attained-without-a-teacher-but-through-individual-study-and-implementation-of-the-suttas.md`
-- Heading: Whether awakening can be attained without a teacher, but through individual study and implementation of the Suttas?
-- YAML Question: Whether awakening can be attained without a teacher, but through individual study and implementation of the Suttas?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-individuals/who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse,-the-dhammacakkappavattana-sutta.md`
-
-- Actual filename: `who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse,-the-dhammacakkappavattana-sutta.md`
-- Expected filename: `who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse-the-dhammacakkappavattana-sutta.md`
-- Heading: Who were the monks belonging to the pañcavaggiya (the group of five monks taught the Buddha's first discourse, the Dhammacakkappavattana Sutta)?
-- YAML Question: Who were the monks belonging to the pañcavaggiya (the group of five monks taught the Buddha's first discourse, the Dhammacakkappavattana Sutta)?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant-still-has-right-view.md`
-
-- Actual filename: `whether-an-arahant-still-has-right-view.md`
-- Expected filename: `does-an-arahant-still-have-right-view.md`
-- Heading: Does an Arahant still have right view?
-- YAML Question: Does an Arahant still have right view?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahants-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-
-- Actual filename: `whether-an-arahants-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-- Expected filename: `whether-an-arahants-knowledge-vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-- Heading: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
-- YAML Question: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahant-will-take-up-another-body-at-death.md.md`
-
-- Actual filename: `whether-an-arahant-will-take-up-another-body-at-death.md.md`
+- Actual filename: `whether-an-arahant-will-take-up-another-body-at-death.md`
 - Expected filename: `whether-an-arahant-will-take-up-another-body-after-death.md`
 - Heading: Whether an Arahant will take up another body after death?
 - YAML Question: Whether an Arahant will take up another body after death?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/can-an-arahant-experience-greed,-hatred,-and-delusion.md`
-
-- Actual filename: `can-an-arahant-experience-greed,-hatred,-and-delusion.md`
-- Expected filename: `can-an-arahant-experience-greed-hatred-and-delusion.md`
-- Heading: Can an Arahant experience greed, hatred, and delusion?
-- YAML Question: Can an Arahant experience greed, hatred, and delusion?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-is-capable-of/is-it-possible-that-an-arahant-could-not-possess-the-dibbacakkhu-divine-eye,-the-ability-to-see-beings-passing-away-and-being-reborn-according-to-their-kamma.md`
-
-- Actual filename: `is-it-possible-that-an-arahant-could-not-possess-the-dibbacakkhu-divine-eye,-the-ability-to-see-beings-passing-away-and-being-reborn-according-to-their-kamma.md`
-- Expected filename: `is-it-possible-that-an-arahant-could-not-possess-the-dibbacakkhu-divine-eye-the-ability-to-see-beings-passing-away-and-being-reborn-according-to-their-kamma.md`
-- Heading: Is it possible that an Arahant could not possess the dibbacakkhu (divine eye), the ability to see beings passing away and being reborn according to their kamma?
-- YAML Question: Is it possible that an Arahant could not possess the dibbacakkhu (divine eye), the ability to see beings passing away and being reborn according to their kamma?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-non-return/whether-an-anagami-can-engage-in-sexuality.md`
 
@@ -87,40 +31,12 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether an Anāgāmi can engage in sexual activity?
 - YAML Question: Whether an Anāgāmi can engage in sexual activity?
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/what-are-the-different-means-e.g.,-teachings-by-which-sotapatti-can-be-attained.md`
-
-- Actual filename: `what-are-the-different-means-e.g.,-teachings-by-which-sotapatti-can-be-attained.md`
-- Expected filename: `what-are-the-different-means-eg-teachings-by-which-sotapatti-can-be-attained.md`
-- Heading: What are the different means (e.g., teachings) by which sotāpatti can be attained?
-- YAML Question: What are the different means (e.g., teachings) by which sotāpatti can be attained?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-a-sotapatti-can-violate-the-five-precepts.md`
-
-- Actual filename: `whether-a-sotapatti-can-violate-the-five-precepts.md`
-- Expected filename: `whether-a-sotapanna-can-violate-the-five-precepts.md`
-- Heading: Whether a Sotāpanna can violate the five precepts?
-- YAML Question: Whether a Sotāpanna can violate the five precepts?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/did-the-buddha-call-people-immoral-or-moral,-bad-or-evil,-etc..md`
-
-- Actual filename: `did-the-buddha-call-people-immoral-or-moral,-bad-or-evil,-etc..md`
-- Expected filename: `did-the-buddha-call-people-immoral-or-moral-bad-or-evil-etc.md`
-- Heading: Did the Buddha call people immoral or moral, bad or evil, etc.?
-- YAML Question: Did the Buddha call people immoral or moral, bad or evil, etc.?
-
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-question.md`
 
 - Actual filename: `whether-the-buddha-ever-disparaged-someone-for-asking-question.md`
 - Expected filename: `whether-the-buddha-ever-disparaged-someone-for-asking-a-question.md`
 - Heading: Whether the Buddha ever disparaged someone for asking a question?
 - YAML Question: Whether the Buddha ever disparaged someone for asking a question?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddhas-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
-
-- Actual filename: `whether-the-buddhas-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
-- Expected filename: `whether-the-buddhas-omniscience-was-gained-before-on-or-after-his-attainment-of-nibbana.md`
-- Heading: Whether the Buddha's omniscience was gained before, on, or after his attainment of Nibbāna?
-- YAML Question: Whether the Buddha's omniscience was gained before, on, or after his attainment of Nibbāna?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic-following-his-awakening.md`
 
@@ -129,19 +45,12 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether the Buddha is suitably called an ascetic?
 - YAML Question: Whether the Buddha is suitably called an ascetic?
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith copy.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith-copy.md`
 
-- Actual filename: `whether-the-buddha-ever-encouraged-faith copy.md`
+- Actual filename: `whether-the-buddha-ever-encouraged-faith-copy.md`
 - Expected filename: `whether-the-buddha-ever-encouraged-faith.md`
 - Heading: Whether the Buddha ever encouraged faith?
 - YAML Question: Whether the Buddha ever encouraged faith?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-gandhabba/when-does-life-begin..md`
-
-- Actual filename: `when-does-life-begin..md`
-- Expected filename: `when-does-life-begin.md`
-- Heading: When does life begin.
-- YAML Question: When does life begin.
 
 ### `questions/dhamma/discussion-of-birth/discussion-of-belief-in-rebirth/whether-belief-in-rebirth-is-necessary-to-be-a-disciple.md`
 
@@ -156,13 +65,6 @@ Audit date: 12-04-2026 19:56:25
 - Expected filename: `whether-the-jhanas-are-necesary-for-full-calm-or-whether-access-concentration-suffices.md`
 - Heading: Whether the jhānas are necesary for full tranquility, or whether access concentration suffices?
 - YAML Question: Whether the jhānas are necesary for full calm, or whether access concentration suffices?
-
-### `questions/dhamma/discussion-of-complete-understanding/whether-the-full-understanding-of-sensual-pleasures,-form,-and-feelings-is-the-same.md`
-
-- Actual filename: `whether-the-full-understanding-of-sensual-pleasures,-form,-and-feelings-is-the-same.md`
-- Expected filename: `whether-the-full-understanding-of-sensual-pleasures-form-and-feelings-is-the-same.md`
-- Heading: Whether the full understanding of sensual pleasures, form, and feelings is the same?
-- YAML Question: Whether the full understanding of sensual pleasures, form, and feelings is the same?
 
 ### `questions/dhamma/discussion-of-conflict/whether-there-is-a-reason-why-monks-priests-and-other-religious-quarrel.md`
 
@@ -185,33 +87,19 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether dissociation from fools is unqualified?
 - YAML Question: Whether dissociation from fools is unqualified?
 
-### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma--vinaya.md`
-
-- Actual filename: `whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma--vinaya.md`
-- Expected filename: `whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma-vinaya.md`
-- Heading: Whether happiness is in some sense the ultimate end of this Dhamma & Vinaya?
-- YAML Question: Whether happiness is in some sense the ultimate end of this Dhamma & Vinaya?
-
-### `questions/dhamma/discussion-of-knowledge/discussion-of-particular-forms-of-knowledge/whether-knowledge--vision-is-conditioned.md`
-
-- Actual filename: `whether-knowledge--vision-is-conditioned.md`
-- Expected filename: `whether-knowledge-vision-is-conditioned.md`
-- Heading: Whether knowledge & vision is conditioned?
-- YAML Question: Whether knowledge & vision is conditioned?
-
-### `questions/dhamma/discussion-of-lay-discipleship/Who was the first to become a lay follower by mean 1d8e99d0911281b5a176da4907727e66.md`
-
-- Actual filename: `Who was the first to become a lay follower by mean 1d8e99d0911281b5a176da4907727e66.md`
-- Expected filename: `who-was-the-first-to-become-a-lay-follower-by-means-of-the-triple-refuge.md`
-- Heading: Who was the first to become a lay follower by means of the triple refuge?
-- YAML Question: Who was the first to become a lay follower by means of the triple refuge?
-
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-it-is-permissible-for-a-lay-disciple-to-participate-in-a-religious-ceremony-of-another-religion.md`
 
 - Actual filename: `whether-it-is-permissible-for-a-lay-disciple-to-participate-in-a-religious-ceremony-of-another-religion.md`
 - Expected filename: `is-it-permissible-for-a-buddhist-to-participate-in-a-religious-ceremony-of-another-religion.md`
 - Heading: Is it permissible for a Buddhist to participate in a religious ceremony of another religion?
 - YAML Question: Is it permissible for a Buddhist to participate in a religious ceremony of another religion?
+
+### `questions/dhamma/discussion-of-lay-discipleship/who-was-the-first-to-become-a-lay-follower-by-mean-1d8e99d0911281b5a176da4907727e66.md`
+
+- Actual filename: `who-was-the-first-to-become-a-lay-follower-by-mean-1d8e99d0911281b5a176da4907727e66.md`
+- Expected filename: `who-was-the-first-to-become-a-lay-follower-by-means-of-the-triple-refuge.md`
+- Heading: Who was the first to become a lay follower by means of the triple refuge?
+- YAML Question: Who was the first to become a lay follower by means of the triple refuge?
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-interdisciplinary-learning/whether-non-dhamma-learning-can-be-justified.md`
 
@@ -262,34 +150,6 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether Nibbāna is a form of consciousness?
 - YAML Question: Whether Nibbāna is consciousness?
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/whether-nibbana-is-a-state,-dimension,-or-place.md`
-
-- Actual filename: `whether-nibbana-is-a-state,-dimension,-or-place.md`
-- Expected filename: `whether-nibbana-is-a-state-dimension-or-place.md`
-- Heading: Whether Nibbāna is a state, dimension, or place?
-- YAML Question: Whether Nibbāna is a state, dimension, or place?
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-relations-to-nibbana/is-nibbana-collective,-i.e.,-is-there-one-nibbana-that-a-multitude-attain.md`
-
-- Actual filename: `is-nibbana-collective,-i.e.,-is-there-one-nibbana-that-a-multitude-attain.md`
-- Expected filename: `is-nibbana-collective-ie-is-there-one-nibbana-that-a-multitude-attain.md`
-- Heading: Is Nibbāna collective, i.e., is there one Nibbāna that a multitude attain?
-- YAML Question: Is Nibbāna collective, i.e., is there one Nibbāna that a multitude attain?
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/whether-nibbana-is-limitless,-infinite,-or-immeasurable.md`
-
-- Actual filename: `whether-nibbana-is-limitless,-infinite,-or-immeasurable.md`
-- Expected filename: `whether-nibbana-is-limitless-infinite-or-immeasurable.md`
-- Heading: Whether Nibbāna is limitless, infinite, or immeasurable?
-- YAML Question: Whether Nibbāna is limitless, infinite, or immeasurable?
-
-### `questions/dhamma/discussion-of-phenomena/discussion-of-causality/discussion-of-dependent-origination/where-is-dependent-origination-ended-e.g.,-between-feeling-and-craving.md`
-
-- Actual filename: `where-is-dependent-origination-ended-e.g.,-between-feeling-and-craving.md`
-- Expected filename: `where-is-dependent-origination-ended-eg-between-feeling-and-craving.md`
-- Heading: Where is dependent origination ended (e.g., between feeling and craving)?
-- YAML Question: Where is dependent origination ended (e.g., between feeling and craving)?
-
 ### `questions/dhamma/discussion-of-phenomena/whether-some-things-exist-and-do-not-exist.md`
 
 - Actual filename: `whether-some-things-exist-and-do-not-exist.md`
@@ -297,33 +157,12 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether some things exist and some do not?
 - YAML Question: Whether some things exist and some do not?
 
-### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-a-threshold-of-questions-that-could-be-asked-about-the-dhamma--vinaya-beyond-which-no-further-questions-are-necessary.md`
-
-- Actual filename: `whether-there-is-a-threshold-of-questions-that-could-be-asked-about-the-dhamma--vinaya-beyond-which-no-further-questions-are-necessary.md`
-- Expected filename: `whether-there-is-a-threshold-of-questions-that-could-be-asked-about-the-dhamma-vinaya-beyond-which-no-further-questions-are-necessary.md`
-- Heading: Whether there is a threshold of questions that could be asked about the Dhamma & Vinaya beyond which no further questions are necessary?
-- YAML Question: Whether there is a threshold of questions that could be asked about the Dhamma & Vinaya beyond which no further questions are necessary?
-
-### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma--vinaya.md`
-
-- Actual filename: `whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma--vinaya.md`
-- Expected filename: `whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma-vinaya.md`
-- Heading: Whether there is any limit to the number of legitimate questions that could be asked about the Dhamma & Vinaya?
-- YAML Question: Whether there is any limit to the number of legitimate questions that could be asked about the Dhamma & Vinaya?
-
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-there-are-prerequisites-for-living-in-seclusion.md`
 
 - Actual filename: `whether-there-are-prerequisites-for-living-in-seclusion.md`
 - Expected filename: `whether-there-are-prerequisites-for-to-be-qualified-to-live-in-seclusion.md`
 - Heading: Whether there are prerequisites for living in seclusion?
 - YAML Question: Whether there are prerequisites for to be qualified to live in seclusion?
-
-### `questions/dhamma/discussion-of-the-beneficial/what-is-the-meaning-of-this-statement:-"only-suffering-arises,-only-suffering-ceases.".md`
-
-- Actual filename: `what-is-the-meaning-of-this-statement:-"only-suffering-arises,-only-suffering-ceases.".md`
-- Expected filename: `what-is-the-meaning-of-this-statement-only-suffering-arises-only-suffering-ceases.md`
-- Heading: What is the meaning of this statement: "only suffering arises, only suffering ceases."
-- YAML Question: What is the meaning of this statement: "only suffering arises, only suffering ceases."
 
 ### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-attributes-of-the-dhamma/whether-the-dhamma-is-material.md`
 
@@ -339,13 +178,6 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether it is a violation of the first precept to abort a gabbha (a zygote, embryo, or fetus)?
 - YAML Question: Whether it is a violation of the first precept to abort a a zygote, embryo, or fetus?
 
-### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/whether-attending-an-event-wherein-there-is-music-singing-dancing-etc.-such-as-a-party-or-wedding-violates-the-seventh-precept.md`
-
-- Actual filename: `whether-attending-an-event-wherein-there-is-music-singing-dancing-etc.-such-as-a-party-or-wedding-violates-the-seventh-precept.md`
-- Expected filename: `whether-attending-an-event-wherein-there-is-music-singing-dancing-etc-such-as-a-party-or-wedding-violates-the-seventh-precept.md`
-- Heading: Whether attending an event wherein there is music, singing, dancing, etc., such as a party or wedding violates the seventh precept?
-- YAML Question: Whether attending an event wherein there is music, singing, dancing, etc., such as a party or wedding violates the seventh precept?
-
 ### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-sixth-precept/whether-there-are-reasons-for-observing-the-sixth-precept.md`
 
 - Actual filename: `whether-there-are-reasons-for-observing-the-sixth-precept.md`
@@ -353,9 +185,9 @@ Audit date: 12-04-2026 19:56:25
 - Heading: What is the purpose of observing the sixth precept?
 - YAML Question: What is the purpose of observing the sixth precept?
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-ontology-of-jhana/What is jhāna 1d8e99d09112811e80f5d9081e063e10.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-ontology-of-jhana/what-is-jhana-1d8e99d09112811e80f5d9081e063e10.md`
 
-- Actual filename: `What is jhāna 1d8e99d09112811e80f5d9081e063e10.md`
+- Actual filename: `what-is-jhana-1d8e99d09112811e80f5d9081e063e10.md`
 - Expected filename: `what-is-jhana.md`
 - Heading: What is jhāna?
 - YAML Question: What is jhāna?
@@ -381,13 +213,6 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether the first jhāna is sufficient for the Arahantship?
 - YAML Question: Whether the first jhāna is sufficient for the Arahantship?
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-contemplation-of-loathsomeness/discussion-of-the-contemplation-of-loathsomeness-itself/whether-the-contemplation-of-loathsomeness-is-unique-to-this-dhamma--vinaya.md`
-
-- Actual filename: `whether-the-contemplation-of-loathsomeness-is-unique-to-this-dhamma--vinaya.md`
-- Expected filename: `whether-the-contemplation-of-loathsomeness-is-unique-to-this-dhamma-vinaya.md`
-- Heading: Whether the contemplation of loathsomeness is unique to this Dhamma & Vinaya?
-- YAML Question: Whether the contemplation of loathsomeness is unique to this Dhamma & Vinaya?
-
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-someone-can-experience-physical-pain-while-in-a-brahmavihara.md`
 
 - Actual filename: `whether-someone-can-experience-physical-pain-while-in-a-brahmavihara.md`
@@ -409,20 +234,6 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether right effort includes generating desire for the development of the skillful and so on?
 - YAML Question: Whether right effort includes generating desire for the development of skillful states and so on?
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma--vinaya.md`
-
-- Actual filename: `whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma--vinaya.md`
-- Expected filename: `whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma-vinaya.md`
-- Heading: Whether a bhikkhu's role is to preserve the expressed Dhamma & Vinaya?
-- YAML Question: Whether a bhikkhu's role is to preserve the expressed Dhamma & Vinaya?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma--vinaya.md`
-
-- Actual filename: `whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma--vinaya.md`
-- Expected filename: `whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma-vinaya.md`
-- Heading: Whether a bhikkhu's role is to transmit the expressed Dhamma & Vinaya?
-- YAML Question: Whether a bhikkhu's role is to transmit the expressed Dhamma & Vinaya?
-
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/whether-sila-is-wholly-determined-by-intention.md`
 
 - Actual filename: `whether-sila-is-wholly-determined-by-intention.md`
@@ -436,20 +247,6 @@ Audit date: 12-04-2026 19:56:25
 - Expected filename: `whether-seeking-renunciation-is-to-be-abandoned.md`
 - Heading: Whether seeking renunciation is to be abandoned?
 - YAML Question: Whether seeking renunciation is to be abandoned?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-impermanence/whether-the-development-of-the-perception-of-impermanence-alt:-inconstancy;-anicca-is-directly-conducive-to-nibbana.md`
-
-- Actual filename: `whether-the-development-of-the-perception-of-impermanence-alt:-inconstancy;-anicca-is-directly-conducive-to-nibbana.md`
-- Expected filename: `whether-the-development-of-the-perception-of-impermanence-alt-inconstancy-anicca-is-directly-conducive-to-nibbana.md`
-- Heading: Whether the development of the perception of impermanence (alt: inconstancy; anicca) is directly conducive to Nibbāna?
-- YAML Question: Whether the development of the perception of impermanence (alt: inconstancy; anicca) is directly conducive to Nibbāna?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-not-self/discussion-of-the-sense-of-self/what-is-the-sense-of-self,-i.e.,-is-it-a-perception,-formation,-or-feeling.md`
-
-- Actual filename: `what-is-the-sense-of-self,-i.e.,-is-it-a-perception,-formation,-or-feeling.md`
-- Expected filename: `what-is-the-sense-of-self-ie-is-it-a-perception-formation-or-feeling.md`
-- Heading: What is the sense of self, i.e., is it a perception, formation, or feeling?
-- YAML Question: What is the sense of self, i.e., is it a perception, formation, or feeling?
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-not-self/discussion-of-the-teaching-of-not-self/whether-the-teaching-of-not-self-is-an-ontological-claim.md`
 
@@ -465,13 +262,6 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether faith is divisible into categories?
 - YAML Question: Whether faith is divisible into types?
 
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-non-ill-will/what-is-non–ill-will.md`
-
-- Actual filename: `what-is-non–ill-will.md`
-- Expected filename: `what-is-nonill-will.md`
-- Heading: What is non–ill will?
-- YAML Question: What is non–ill will?
-
 ### `questions/dhamma/discussion-of-the-unanswered-questions/whether-the-buddhe-rejected-speculative-views-just-because-they-were-impractical-or-also-unanswerable.md`
 
 - Actual filename: `whether-the-buddhe-rejected-speculative-views-just-because-they-were-impractical-or-also-unanswerable.md`
@@ -479,33 +269,12 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether the Buddha rejected speculative views just because they were impractical or also unanswerable?
 - YAML Question: Whether the Buddha rejected speculative views just because they were impractical or also unanswerable?
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/What is non-covetousness 1d8e99d09112816fb10ee003f4174f1d.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-non-covetousness-1d8e99d09112816fb10ee003f4174f1d.md`
 
-- Actual filename: `What is non-covetousness 1d8e99d09112816fb10ee003f4174f1d.md`
+- Actual filename: `what-is-non-covetousness-1d8e99d09112816fb10ee003f4174f1d.md`
 - Expected filename: `what-is-non-covetousness.md`
 - Heading: What is non-covetousness?
 - YAML Question: What is non-covetousness?
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-drawbacks/what-is-the-gratification-in,-danger-of,-and-escape-from-the-world.md`
-
-- Actual filename: `what-is-the-gratification-in,-danger-of,-and-escape-from-the-world.md`
-- Expected filename: `what-is-the-gratification-in-danger-of-and-escape-from-the-world.md`
-- Heading: What is the gratification in, danger of, and escape from the world?
-- YAML Question: What is the gratification in, danger of, and escape from the world?
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-ignorance/discussion-of-the-knowledge-of-ignorance/whether-ignorance-is-ignorant-of-itself-i.e.-reflexive.md`
-
-- Actual filename: `whether-ignorance-is-ignorant-of-itself-i.e.-reflexive.md`
-- Expected filename: `whether-ignorance-is-ignorant-of-itself-ie-reflexive.md`
-- Heading: Whether ignorance is ignorant of itself, i.e., reflexive?
-- YAML Question: Whether ignorance is ignorant of itself, i.e., reflexive?
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/whether-upadhi-is-the-same-as-the-asava,-kilesa,-and-upadana.md`
-
-- Actual filename: `whether-upadhi-is-the-same-as-the-asava,-kilesa,-and-upadana.md`
-- Expected filename: `whether-upadhi-is-the-same-as-the-asava-kilesa-and-upadana.md`
-- Heading: Whether upadhi is the same as the āsavā, kilesā, and upādānā?
-- YAML Question: Whether upadhi is the same as the āsavā, kilesā, and upādānā?
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-drawbacks-of-craving/whether-craving-is-intrinsically-base.md`
 
@@ -528,9 +297,9 @@ Audit date: 12-04-2026 19:56:25
 - Heading: What is lobha?
 - YAML Question: What is lobha?
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-defilements-in-general/What are the kilesā 1d8e99d09112817680c3d80948ae0f2b.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-defilements-in-general/what-are-the-kilesa-1d8e99d09112817680c3d80948ae0f2b.md`
 
-- Actual filename: `What are the kilesā 1d8e99d09112817680c3d80948ae0f2b.md`
+- Actual filename: `what-are-the-kilesa-1d8e99d09112817680c3d80948ae0f2b.md`
 - Expected filename: `what-are-the-kilesa.md`
 - Heading: What are the kilesā?
 - YAML Question: What are the kilesā?
@@ -556,40 +325,19 @@ Audit date: 12-04-2026 19:56:25
 - Heading: Whether non-defilments are identical to the destruction of the defilements?
 - YAML Question: Whether non-defilments are identical to the destruction of the defilements?
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/What is afflicted by the defilements 1d8e99d091128119bce3fc291d3d0ad1.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 
-- Actual filename: `What is afflicted by the defilements 1d8e99d091128119bce3fc291d3d0ad1.md`
+- Actual filename: `what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 - Expected filename: `what-is-afflicted-by-the-defilements.md`
 - Heading: What is afflicted by the defilements?
 - YAML Question: What is afflicted by the defilements?
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/whether-knowledge--vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
+### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/how-did-the-cosmos-originate-1d8e99d0911281688c51c32c32d4b64b.md`
 
-- Actual filename: `whether-knowledge--vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
-- Expected filename: `whether-knowledge-vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
-- Heading: Whether knowledge & vision of the destruction of the taints (khīṇāsava) is the same as the destruction of the taints?
-- YAML Question: Whether knowledge & vision of the destruction of the taints (khīṇāsava) is the same as the destruction of the taints?
-
-### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/How did the cosmos originate 1d8e99d0911281688c51c32c32d4b64b.md`
-
-- Actual filename: `How did the cosmos originate 1d8e99d0911281688c51c32c32d4b64b.md`
+- Actual filename: `how-did-the-cosmos-originate-1d8e99d0911281688c51c32c32d4b64b.md`
 - Expected filename: `how-did-the-cosmos-originate.md`
 - Heading: How did the cosmos originate?
 - YAML Question: How did the cosmos originate?
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-necessity-of-this-science/whether-sacred-doctrine-pariyatti-is-necessary-whether,-besides-meditation,-sacred-doctrine-is-necessary.md`
-
-- Actual filename: `whether-sacred-doctrine-pariyatti-is-necessary-whether,-besides-meditation,-sacred-doctrine-is-necessary.md`
-- Expected filename: `whether-sacred-doctrine-pariyatti-is-necessary-whether-besides-meditation-sacred-doctrine-is-necessary.md`
-- Heading: Whether sacred doctrine (pariyatti) is necessary? Whether, besides meditation, sacred doctrine is necessary?
-- YAML Question: Whether sacred doctrine (pariyatti) is necessary? Whether, besides meditation, sacred doctrine is necessary?
-
-### `questions/dhamma/discussion-of-vernacular/whether-the-usage-of-terms-such-as-"internal"-"interior"-"external"-and-"exterior"-is-aptly-applied-to-various-qualities-being-developed-on-the-path-such-as-virtue-happiness-and-so-on.md`
-
-- Actual filename: `whether-the-usage-of-terms-such-as-"internal"-"interior"-"external"-and-"exterior"-is-aptly-applied-to-various-qualities-being-developed-on-the-path-such-as-virtue-happiness-and-so-on.md`
-- Expected filename: `whether-the-usage-of-terms-such-as-internal-interior-external-and-exterior-is-aptly-applied-to-various-qualities-being-developed-on-the-path-such-as-virtue-happiness-and-so-on.md`
-- Heading: Whether the usage of terms such as "internal", "interior", "external", and "exterior" is aptly applied to various qualities being developed on the path, such as virtue, happiness, and so on?
-- YAML Question: Whether the usage of terms such as "internal", "interior", "external", and "exterior" is aptly applied to various qualities being developed on the path, such as virtue, happiness, and so on?
 
 ### `questions/dhamma/sort/whether-engagement-with-political-affairs-is-orthogonal-or-antithetical-to-the-holy-life.md`
 
@@ -642,7 +390,7 @@ Audit date: 12-04-2026 19:56:25
 
 **Level-one heading(s):**
 
-- No level-one heading found.
+- What is the purpose of seclusion?
 
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/whether-seclusion-has-a-purpose.md`
 

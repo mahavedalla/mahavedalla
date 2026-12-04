@@ -2,8 +2,6 @@
 Question: How many kinds of feeling are there?
 Category: Khanda
 Sutta References: MN 44
-Answer: There are three kinds of feeling: pleasure, pain, and neither-pleasure-nor-pain.
-Tags: Vedanā
 Date Entered: 03-22-2025
 Last Revised: 10-27-2026
 Review Status: Not started
@@ -21,6 +19,7 @@ Draft: true
 
 Notes:
 
-
+Answer: There are three kinds of feeling: pleasure, pain, and neither-pleasure-nor-pain.
+Tags: Vedanā
 
 -->
