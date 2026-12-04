@@ -1,5 +1,5 @@
 ---
-Question: What is the meaning of this statement: "only suffering arises, only suffering ceases."
+Question: What is the meaning of the statement, "only suffering arises, only suffering ceases."
 Category: Attha
 Tags:
 Sutta References: SN 5.10
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# What is the meaning of this statement: "only suffering arises, only suffering ceases."
+# What is the meaning of this statement, "only suffering arises, only suffering ceases."
 
 ## Bibliography
 

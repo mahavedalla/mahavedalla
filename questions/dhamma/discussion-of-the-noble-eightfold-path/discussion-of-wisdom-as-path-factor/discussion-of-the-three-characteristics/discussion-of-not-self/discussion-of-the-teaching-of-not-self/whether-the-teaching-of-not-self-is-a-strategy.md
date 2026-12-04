@@ -1,7 +1,7 @@
 ---
 Question: Whether the teaching of not-self is a strategy?
 Category: Anattā
-Sutta References: -
+Sutta References:
 Date Entered: 03-31-2025
 Review Status: Not started
 ---
