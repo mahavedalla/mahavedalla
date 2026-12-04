@@ -6,13 +6,13 @@ It also displays any level-one Markdown headings (`# ...`) found in the file bod
 
 **This audit is read-only. No question files were modified or renamed.**
 
-Audit date: 12-04-2026 19:48:41
+Audit date: 12-04-2026 19:56:25
 
 ## Summary
 
 - Markdown files found: 2342
-- Matching filenames: 2225
-- Filename mismatches: 107
+- Matching filenames: 2247
+- Filename mismatches: 85
 - Files requiring review: 10
 
 ## Filename Mismatches
@@ -38,40 +38,12 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether awakening can be attained without a teacher, but through individual study and implementation of the Suttas?
 - YAML Question: Whether awakening can be attained without a teacher, but through individual study and implementation of the Suttas?
 
-### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallana's-lay-name.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-individuals/who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse,-the-dhammacakkappavattana-sutta.md`
 
-- Actual filename: `what-was-venerable-moggallana's-lay-name.md`
-- Expected filename: `what-was-venerable-moggallanas-lay-name.md`
-- Heading: What was Venerable Moggallāna's lay name?
-- YAML Question: What was Venerable Moggallāna's lay name?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-family-duties/whether-it-is-permissible-to-abandon-one's-duties-to-family-for-the-noble-search.md`
-
-- Actual filename: `whether-it-is-permissible-to-abandon-one's-duties-to-family-for-the-noble-search.md`
-- Expected filename: `whether-it-is-permissible-to-abandon-ones-duties-to-family-for-the-noble-search.md`
-- Heading: Whether it is permissible to abandon one's duties to family for the noble search?
-- YAML Question: Whether it is permissible to abandon one's duties to family for the noble search?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-individuals/was-this-assaji-the-same-as-the-one-belonging-to-the-bhikkhu-pancavaggiya-the-group-of-five-monks-who-received-the-buddha's-first-discourse.md`
-
-- Actual filename: `was-this-assaji-the-same-as-the-one-belonging-to-the-bhikkhu-pancavaggiya-the-group-of-five-monks-who-received-the-buddha's-first-discourse.md`
-- Expected filename: `was-this-assaji-the-same-as-the-one-belonging-to-the-bhikkhu-pancavaggiya-the-group-of-five-monks-who-received-the-buddhas-first-discourse.md`
-- Heading: Was this Assaji the same as the one belonging to the bhikkhū pañcavaggiya (the group of five monks who received the Buddha's first discourse)?
-- YAML Question: Was this Assaji the same as the one belonging to the bhikkhū pañcavaggiya (the group of five monks who received the Buddha's first discourse)?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-individuals/who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddha's-first-discourse,-the-dhammacakkappavattana-sutta.md`
-
-- Actual filename: `who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddha's-first-discourse,-the-dhammacakkappavattana-sutta.md`
+- Actual filename: `who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse,-the-dhammacakkappavattana-sutta.md`
 - Expected filename: `who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse-the-dhammacakkappavattana-sutta.md`
 - Heading: Who were the monks belonging to the pañcavaggiya (the group of five monks taught the Buddha's first discourse, the Dhammacakkappavattana Sutta)?
 - YAML Question: Who were the monks belonging to the pañcavaggiya (the group of five monks taught the Buddha's first discourse, the Dhammacakkappavattana Sutta)?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant's-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-
-- Actual filename: `whether-an-arahant's-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-- Expected filename: `whether-an-arahants-knowledge-vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
-- Heading: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
-- YAML Question: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant-still-has-right-view.md`
 
@@ -79,6 +51,13 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `does-an-arahant-still-have-right-view.md`
 - Heading: Does an Arahant still have right view?
 - YAML Question: Does an Arahant still have right view?
+
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahants-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
+
+- Actual filename: `whether-an-arahants-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
+- Expected filename: `whether-an-arahants-knowledge-vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
+- Heading: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
+- YAML Question: Whether an Arahant's knowledge & vision of the destruction of the taints is continuous and constant?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahant-will-take-up-another-body-at-death.md.md`
 
@@ -122,13 +101,6 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether a Sotāpanna can violate the five precepts?
 - YAML Question: Whether a Sotāpanna can violate the five precepts?
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-bodhisatta/what-were-the-circumstances-surrounding-the-buddha's-birth.md`
-
-- Actual filename: `what-were-the-circumstances-surrounding-the-buddha's-birth.md`
-- Expected filename: `what-were-the-circumstances-surrounding-the-buddhas-birth.md`
-- Heading: What were the circumstances surrounding the Buddha's birth?
-- YAML Question: What were the circumstances surrounding the Buddha's birth?
-
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/did-the-buddha-call-people-immoral-or-moral,-bad-or-evil,-etc..md`
 
 - Actual filename: `did-the-buddha-call-people-immoral-or-moral,-bad-or-evil,-etc..md`
@@ -143,26 +115,12 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether the Buddha ever disparaged someone for asking a question?
 - YAML Question: Whether the Buddha ever disparaged someone for asking a question?
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddha's-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddhas-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
 
-- Actual filename: `whether-the-buddha's-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
+- Actual filename: `whether-the-buddhas-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
 - Expected filename: `whether-the-buddhas-omniscience-was-gained-before-on-or-after-his-attainment-of-nibbana.md`
 - Heading: Whether the Buddha's omniscience was gained before, on, or after his attainment of Nibbāna?
 - YAML Question: Whether the Buddha's omniscience was gained before, on, or after his attainment of Nibbāna?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddha's-body-was-an-emanation.md`
-
-- Actual filename: `whether-the-buddha's-body-was-an-emanation.md`
-- Expected filename: `whether-the-buddhas-body-was-an-emanation.md`
-- Heading: Whether the Buddha's body was an emanation?
-- YAML Question: Whether the Buddha's body was an emanation?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-relationships/discussion-of-the-buddhas-family/who-were-the-buddha's-parents.md`
-
-- Actual filename: `who-were-the-buddha's-parents.md`
-- Expected filename: `who-were-the-buddhas-parents.md`
-- Heading: Who were the Buddha's parents?
-- YAML Question: Who were the Buddha's parents?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic-following-his-awakening.md`
 
@@ -170,13 +128,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `whether-the-buddha-is-suitably-called-an-ascetic.md`
 - Heading: Whether the Buddha is suitably called an ascetic?
 - YAML Question: Whether the Buddha is suitably called an ascetic?
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/what-is-the-buddha's-advice-for-fear.md`
-
-- Actual filename: `what-is-the-buddha's-advice-for-fear.md`
-- Expected filename: `what-is-the-buddhas-advice-for-fear.md`
-- Heading: What is the Buddha's advice for fear?
-- YAML Question: What is the Buddha's advice for fear?
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith copy.md`
 
@@ -227,13 +178,6 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether craftsmanship is can be a hindrance?
 - YAML Question: Whether craftsmanship is can be a hindrance?
 
-### `questions/dhamma/discussion-of-exhortation/what-is-the-buddha's-advice-for-loneliness.md`
-
-- Actual filename: `what-is-the-buddha's-advice-for-loneliness.md`
-- Expected filename: `what-is-the-buddhas-advice-for-loneliness.md`
-- Heading: What is the Buddha's advice for loneliness?
-- YAML Question: What is the Buddha's advice for loneliness?
-
 ### `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-qualified.md`
 
 - Actual filename: `whether-dissociation-from-fools-is-qualified.md`
@@ -241,40 +185,12 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether dissociation from fools is unqualified?
 - YAML Question: Whether dissociation from fools is unqualified?
 
-### `questions/dhamma/discussion-of-friendship/discussion-of-the-discernment-of-friends/how-does-one-come-to-learn-of-another's-qualities.md`
-
-- Actual filename: `how-does-one-come-to-learn-of-another's-qualities.md`
-- Expected filename: `how-does-one-come-to-learn-of-anothers-qualities.md`
-- Heading: How does one come to learn of another's qualities?
-- YAML Question: How does one come to learn of another's qualities?
-
 ### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma--vinaya.md`
 
 - Actual filename: `whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma--vinaya.md`
 - Expected filename: `whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma-vinaya.md`
 - Heading: Whether happiness is in some sense the ultimate end of this Dhamma & Vinaya?
 - YAML Question: Whether happiness is in some sense the ultimate end of this Dhamma & Vinaya?
-
-### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-another's-happiness-can-be-known-directly.md`
-
-- Actual filename: `whether-another's-happiness-can-be-known-directly.md`
-- Expected filename: `whether-anothers-happiness-can-be-known-directly.md`
-- Heading: Whether another's happiness can be known directly?
-- YAML Question: Whether another's happiness can be known directly?
-
-### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-another's-happiness-can-be-known-inferentially.md`
-
-- Actual filename: `whether-another's-happiness-can-be-known-inferentially.md`
-- Expected filename: `whether-anothers-happiness-can-be-known-inferentially.md`
-- Heading: Whether another's happiness can be known inferentially?
-- YAML Question: Whether another's happiness can be known inferentially?
-
-### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-one-can-have-direct-knowledge-of-another's-mind.md`
-
-- Actual filename: `whether-one-can-have-direct-knowledge-of-another's-mind.md`
-- Expected filename: `whether-one-can-have-direct-knowledge-of-anothers-mind.md`
-- Heading: Whether one can have direct knowledge of another's mind?
-- YAML Question: Whether one can have direct knowledge of another's mind?
 
 ### `questions/dhamma/discussion-of-knowledge/discussion-of-particular-forms-of-knowledge/whether-knowledge--vision-is-conditioned.md`
 
@@ -360,13 +276,6 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Is Nibbāna collective, i.e., is there one Nibbāna that a multitude attain?
 - YAML Question: Is Nibbāna collective, i.e., is there one Nibbāna that a multitude attain?
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-causes-of-the-attainment-of-nibbana/whether-nibbana-can-be-obtained-while-quarreling-isn't-abandoned.md`
-
-- Actual filename: `whether-nibbana-can-be-obtained-while-quarreling-isn't-abandoned.md`
-- Expected filename: `whether-nibbana-can-be-obtained-while-quarreling-isnt-abandoned.md`
-- Heading: Whether Nibbāna can be obtained while quarreling isn't abandoned?
-- YAML Question: Whether Nibbāna can be obtained while quarreling isn't abandoned?
-
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/whether-nibbana-is-limitless,-infinite,-or-immeasurable.md`
 
 - Actual filename: `whether-nibbana-is-limitless,-infinite,-or-immeasurable.md`
@@ -401,20 +310,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma-vinaya.md`
 - Heading: Whether there is any limit to the number of legitimate questions that could be asked about the Dhamma & Vinaya?
 - YAML Question: Whether there is any limit to the number of legitimate questions that could be asked about the Dhamma & Vinaya?
-
-### `questions/dhamma/discussion-of-ritual/discussion-of-customs-regarding-dhamma-talks/was-it-appropriate-to-listen-to-the-buddha's-dhamma-on-a-high-seat.md`
-
-- Actual filename: `was-it-appropriate-to-listen-to-the-buddha's-dhamma-on-a-high-seat.md`
-- Expected filename: `was-it-appropriate-to-listen-to-the-buddhas-dhamma-on-a-high-seat.md`
-- Heading: Was it appropriate to listen to the Buddha's Dhamma on a high seat?
-- YAML Question: Was it appropriate to listen to the Buddha's Dhamma on a high seat?
-
-### `questions/dhamma/discussion-of-ritual/discussion-of-meal-blessings/did-bhikkhus-in-the-buddha's-time-offer-meal-blessings.md`
-
-- Actual filename: `did-bhikkhus-in-the-buddha's-time-offer-meal-blessings.md`
-- Expected filename: `did-bhikkhus-in-the-buddhas-time-offer-meal-blessings.md`
-- Heading: Did bhikkhus in the Buddha's time offer meal blessings?
-- YAML Question: Did bhikkhus in the Buddha's time offer meal blessings?
 
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-there-are-prerequisites-for-living-in-seclusion.md`
 
@@ -457,13 +352,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `what-is-the-purpose-of-observing-the-sixth-precept.md`
 - Heading: What is the purpose of observing the sixth precept?
 - YAML Question: What is the purpose of observing the sixth precept?
-
-### `questions/dhamma/discussion-of-the-holy-life/discussion-of-the-purpose-of-the-holy-life/whether-the-foremost-goal-of-the-holy-life-is-one's-own-awakening.md`
-
-- Actual filename: `whether-the-foremost-goal-of-the-holy-life-is-one's-own-awakening.md`
-- Expected filename: `whether-the-foremost-goal-of-the-holy-life-is-ones-own-awakening.md`
-- Heading: Whether the foremost goal of the holy life is one's own awakening?
-- YAML Question: Whether the foremost goal of the holy life is one's own awakening?
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-ontology-of-jhana/What is jhāna 1d8e99d09112811e80f5d9081e063e10.md`
 
@@ -521,20 +409,6 @@ Audit date: 12-04-2026 19:48:41
 - Heading: Whether right effort includes generating desire for the development of the skillful and so on?
 - YAML Question: Whether right effort includes generating desire for the development of skillful states and so on?
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-a-monks-duties/whether-a-bhikkhu's-duties-are-hierarchical.md`
-
-- Actual filename: `whether-a-bhikkhu's-duties-are-hierarchical.md`
-- Expected filename: `whether-a-bhikkhus-duties-are-hierarchical.md`
-- Heading: Whether a bhikkhu's duties are hierarchical?
-- YAML Question: Whether a bhikkhu's duties are hierarchical?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhu's-role-is-priestly.md`
-
-- Actual filename: `whether-a-bhikkhu's-role-is-priestly.md`
-- Expected filename: `whether-a-bhikkhus-role-is-priestly.md`
-- Heading: Whether a bhikkhu's role is priestly?
-- YAML Question: Whether a bhikkhu's role is priestly?
-
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma--vinaya.md`
 
 - Actual filename: `whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma--vinaya.md`
@@ -548,20 +422,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma-vinaya.md`
 - Heading: Whether a bhikkhu's role is to transmit the expressed Dhamma & Vinaya?
 - YAML Question: Whether a bhikkhu's role is to transmit the expressed Dhamma & Vinaya?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-it-is-a-bhikkhu's-duty-to-teach.md`
-
-- Actual filename: `whether-it-is-a-bhikkhu's-duty-to-teach.md`
-- Expected filename: `whether-it-is-a-bhikkhus-duty-to-teach.md`
-- Heading: Whether it is a bhikkhu's duty to teach?
-- YAML Question: Whether it is a bhikkhu's duty to teach?
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/discussion-of-the-purpose-of-virtue/whether-virtue-is-practiced-for-one's-own-sake-or-that-of-others.md`
-
-- Actual filename: `whether-virtue-is-practiced-for-one's-own-sake-or-that-of-others.md`
-- Expected filename: `whether-virtue-is-practiced-for-ones-own-sake-or-that-of-others.md`
-- Heading: Whether virtue is practiced for one's own sake or that of others?
-- YAML Question: Whether virtue is practiced for one's own sake or that of others?
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/whether-sila-is-wholly-determined-by-intention.md`
 
@@ -604,13 +464,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `whether-faith-is-divisible-into-types.md`
 - Heading: Whether faith is divisible into categories?
 - YAML Question: Whether faith is divisible into types?
-
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-the-purpose-of-faith/whether-faith-in-the-buddha's-disciples-is-necessary.md`
-
-- Actual filename: `whether-faith-in-the-buddha's-disciples-is-necessary.md`
-- Expected filename: `whether-faith-in-the-buddhas-disciples-is-necessary.md`
-- Heading: Whether faith in the Buddha's disciples is necessary?
-- YAML Question: Whether faith in the Buddha's disciples is necessary?
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-non-ill-will/what-is-non–ill-will.md`
 
@@ -667,13 +520,6 @@ Audit date: 12-04-2026 19:48:41
 - Expected filename: `what-is-moha.md`
 - Heading: What is moha?
 - YAML Question: What is moha?
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-those-who-desire/whether-one's-desires-are-as-alien-to-them-as-another's.md`
-
-- Actual filename: `whether-one's-desires-are-as-alien-to-them-as-another's.md`
-- Expected filename: `whether-ones-desires-are-as-alien-to-them-as-anothers.md`
-- Heading: Whether one's desires are as alien to them as another's?
-- YAML Question: Whether one's desires are as alien to them as another's?
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-greed/what-is-greed.md`
 
@@ -822,7 +668,7 @@ Audit date: 12-04-2026 19:48:41
 
 - Whether junior bhikkhus should be instructed in mindfulness meditation?
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-one's-own-mind-or-being-a-better-person.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-ones-own-mind-or-being-a-better-person.md`
 
 - Reason: Closing front matter delimiter unavailable
 

@@ -1,5 +1,5 @@
 ---
-Question: Does an Arahant still have right view?
+Question: Whether an Arahant still has right view?
 Category: Diṭṭhi
 Tags:
 Sutta References:
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Does an Arahant still have right view?
+# Whether an Arahant still has right view?
 
 ## Bibliography
 

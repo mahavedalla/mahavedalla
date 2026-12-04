@@ -1,0 +1,26 @@
+---
+Question: Does Nibbāna exist?
+Category: Nibbāna
+Tags:
+Sutta References: UD 8.3/73
+Answer: Nibbāna does exist.
+Date Entered: 03-14-2025
+Last Revised: 10-27-2026
+Review Status: Not started
+Level: 
+Priority: 
+Number: 
+Draft: true
+---
+
+# Does Nibbāna exist?
+
+## Bibliography
+
+<!-- 
+
+Notes:
+
+
+
+-->
