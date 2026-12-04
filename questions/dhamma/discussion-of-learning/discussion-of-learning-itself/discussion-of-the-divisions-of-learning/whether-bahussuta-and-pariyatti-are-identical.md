@@ -14,7 +14,11 @@ Draft: true
 
 # Whether bahussuta and pariyatti are the identical?
 
-## Introduction
+## Bibliography
+
+<!--
+
+Notes:
 
 According to the Canon, in the regards to Dhamma-Vinaya, there is evidence that "bahussuta" (much learning) and "pariyatti" (mastery) are the same, since they are cases where they are used interchangeably. For, it is said:
 
@@ -22,5 +26,4 @@ According to the Canon, in the regards to Dhamma-Vinaya, there is evidence that 
 
 That "bahussuta" and "pariyatti" (in it's verbal form "pariyāpuṇāti") are used thus suggests that they are the same, in regards to the Dhamma-Vinaya. However, this evidence is defeasible, nor does it necessarily apply to the usage of these terms outside of Dhamma-Vinaya (though this is thus beyond the scope of this article, and thus irrelevant). However, outside of Dhamma-Vinaya, "bahussuta" seems to be used in a more general sense to refer to someone who is learned not necessarily in the Dhamma-Vinaya specifically.<!-- citation -->
 
-
-
+-->

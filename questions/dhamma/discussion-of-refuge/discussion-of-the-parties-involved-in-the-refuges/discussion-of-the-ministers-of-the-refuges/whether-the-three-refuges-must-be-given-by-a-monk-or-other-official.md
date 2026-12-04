@@ -1,5 +1,7 @@
 ---
 Question: Whether the three refuges must be given by a monk or other official?
+Category:
+Tags:
 Sutta References:
 Date Entered: 04-05-2025
 Last Revised: 10-27-2026

@@ -6,6 +6,10 @@ Sutta References:
 Date Entered: 07-04-2025
 Last Revised: 07-04-2025
 Review Status: Started
+Level:
+Priority:
+Number:
+Draft: true
 ---
 
 # What is wisdom?

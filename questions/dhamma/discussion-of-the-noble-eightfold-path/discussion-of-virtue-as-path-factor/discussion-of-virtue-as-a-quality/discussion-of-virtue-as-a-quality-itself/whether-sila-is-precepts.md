@@ -2,6 +2,9 @@
 Question: Whether sīla is precepts?
 Category: Sīla
 Tags: Ethics, Morality, Precepts, Virtue
+Sutta References:
+Date Entered: 12-04-2026
+Last Revised: 12-04-2026
 Review Status: Not started
 Level:
 Priority:

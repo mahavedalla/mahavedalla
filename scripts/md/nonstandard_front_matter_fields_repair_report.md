@@ -16,68 +16,19 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ## Summary
 
-- Mode: Sample apply (maximum 5)
+- Mode: Full apply
 - Markdown files scanned: 2341
-- Files already in standard order with all standard fields: 2299
-- Files eligible for repair: 35
-- Files repaired in this run: 5
+- Files already in standard order with all standard fields: 2304
+- Files eligible for repair: 30
+- Files repaired in this run: 30
 - Files requiring manual review: 7
-- Backup: `/workspaces/mahavedalla/backups/questions_backup_20261204_225114`
+- Backup: `/workspaces/mahavedalla/backups/questions_backup_20261204_225222`
 
 ## Files Repaired or Eligible
 
-### `questions/dhamma/discussion-of-concord/discssion-of-the-causes-of-concord/whether-frequent-speech-is-necessary-for-communal-harmony.md`
-
-- Status: Repaired
-- Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Date Entered`, `Last Revised`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted; existing fields reordered
-
-### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-the-buddha-disapproved-of-all-pleasure.md`
-
-- Status: Repaired
-- Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`
-- Missing fields inserted: `Number`, `Draft`
-  - `Number`: `(blank)`
-  - `Draft`: `true`
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-besides-direct-knowledge-there-are-grounds-for-certain-knowledge.md`
-
-- Status: Repaired
-- Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Date Entered`, `Last Revised`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-one/whether-nibbana-is-dukkhanirodha.md`
-
-- Status: Repaired
-- Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
-  - `Sutta References`: `(blank)`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-dhamma-is-the-same-as-nibbana.md`
-
-- Status: Repaired
-- Original fields: `Question`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`
-  - `Category`: `(blank)`
-  - `Tags`: `(blank)`
-  - `Sutta References`: `(blank)`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-minor-attributes/whether-nibbana-is-mental.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`
   - `Sutta References`: `(blank)`
@@ -85,7 +36,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-intention/discussion-of-intention-itself/what-is-sancetana.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Date Entered`, `Last Revised`
   - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
@@ -94,7 +45,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/how-many-kinds-of-feeling-are-there.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Tags`
   - `Tags`: `(blank)`
@@ -102,7 +53,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-is-feeling.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Tags`
   - `Tags`: `(blank)`
@@ -110,7 +61,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-refuge/discussion-of-the-parties-involved-in-the-refuges/discussion-of-the-ministers-of-the-refuges/whether-the-three-refuges-must-be-given-by-a-monk-or-other-official.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`
   - `Category`: `(blank)`
@@ -119,7 +70,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-devotion/whether-devotion-is-encouraged.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -129,7 +80,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-devotion/whether-devotion-is-necessary.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -139,7 +90,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-sectarians/discussion-of-christianity/whether-the-love-of-money-is-the-root-of-all-evil.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -149,7 +100,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-attainment-of-cessation/whether-there-is-a-meditative-attainment-superior-to-nirodhasamapatti.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Date Entered`, `Last Revised`
   - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
@@ -158,13 +109,13 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-ones-own-mind-or-being-a-better-person.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Changes: existing fields reordered
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whehter-sati-is-a-function-of-memory.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`
 - Missing fields inserted: `Number`, `Draft`
   - `Number`: `(blank)`
@@ -173,7 +124,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sati-develops-sila.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`
 - Missing fields inserted: `Level`, `Priority`, `Number`, `Draft`
   - `Level`: `(blank)`
@@ -184,7 +135,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sensual-desire-affects-recollection.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Date Entered`, `Review Status`
 - Missing fields inserted: `Tags`, `Last Revised`, `Level`, `Priority`, `Number`, `Draft`
   - `Tags`: `(blank)`
@@ -197,7 +148,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-language/whether-sign-language-is-permissible-to-promote-noble-silence.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Date Entered`, `Last Revised`
   - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
@@ -206,7 +157,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/discussion-of-virtue-as-a-quality-itself/whether-sila-is-precepts.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -216,7 +167,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/discussion-of-virtue-as-a-quality-itself/whether-sila-is-the-same-as-observing-precepts.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -226,7 +177,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/whether-virtue-is-one-or-many.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -236,7 +187,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-doctrines-of-self/whether-there-is-a-difference-between-sakkayaditthi-and-attavada.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -246,7 +197,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-not-self/discussion-of-the-teaching-of-not-self/whether-the-teaching-of-not-self-is-a-strategy.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Date Entered`, `Review Status`
 - Missing fields inserted: `Tags`, `Last Revised`, `Level`, `Priority`, `Number`, `Draft`
   - `Tags`: `(blank)`
@@ -259,7 +210,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-the-wise/with-what-qualities-is-someone-described-as-a-great-man.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Date Entered`, `Review Status`
 - Missing fields inserted: `Tags`, `Last Revised`, `Level`, `Priority`, `Number`, `Draft`
   - `Tags`: `(blank)`
@@ -272,7 +223,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/what-is-wisdom.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`
 - Missing fields inserted: `Level`, `Priority`, `Number`, `Draft`
   - `Level`: `(blank)`
@@ -283,7 +234,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/whether-wisdom-exists-in-the-body-or-mind.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`
   - `Category`: `(blank)`
@@ -296,7 +247,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/whether-wisdom-is-a-faculty.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`
   - `Category`: `(blank)`
@@ -309,7 +260,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-attributes-of-faith/whether-faith-is-a-virtue.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`
   - `Sutta References`: `(blank)`
@@ -317,7 +268,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-praiseworthy.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`
   - `Sutta References`: `(blank)`
@@ -325,7 +276,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/what-is-upadhi.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Date Entered`, `Last Revised`
   - `Category`: `(blank)`
@@ -336,7 +287,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/whether-upadhi-has-a-cause.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Date Entered`, `Last Revised`
   - `Category`: `(blank)`
@@ -347,7 +298,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/whether-upadhi-is-the-same-as-the-asava-kilesa-and-upadana.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Date Entered`, `Last Revised`
   - `Category`: `(blank)`
@@ -358,7 +309,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensuality-itself/whether-kama-can-be-skillful.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`
 - Missing fields inserted: `Number`, `Draft`
   - `Number`: `(blank)`
@@ -367,7 +318,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/vinaya/discussion-of-the-eight-precepts/what-is-the-purpose-of-observing-the-sixth-precept.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`
 - Missing fields inserted: `Level`, `Priority`, `Number`, `Draft`
   - `Level`: `(blank)`

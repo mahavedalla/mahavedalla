@@ -1,6 +1,7 @@
 ---
 Question: What is feeling?
 Category: Khanda
+Tags:
 Sutta References: MN 43; MN 44; MN 59
 Date Entered: 03-21-2025
 Last Revised: 10-27-2026

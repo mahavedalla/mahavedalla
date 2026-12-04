@@ -1,6 +1,7 @@
 ---
 Question: How many kinds of feeling are there?
 Category: Khanda
+Tags:
 Sutta References: MN 44
 Date Entered: 03-22-2025
 Last Revised: 10-27-2026
