@@ -1,8 +1,8 @@
 ---
 Question: What are the three feelings?
 Category: Khanda
-Sutta References: MN 44
 Tags: Vedanā
+Sutta References: MN 44
 Date Entered: 03-22-2025
 Last Revised: 10-27-2026
 Review Status: Not started

@@ -12,6 +12,14 @@ Number:
 Draft: true
 ---
 
-## Whether Nibbāna is jhāna?
+# Whether Nibbāna is jhāna?
 
 ## Bibliography
+
+<!--
+
+Notes:
+
+
+
+-->

@@ -5,67 +5,55 @@ Only files with exactly the standard fields are eligible for automatic reorderin
 
 ## Summary
 
-- Mode: Sample apply (maximum 2)
+- Mode: Full apply
 - Markdown files scanned: 2341
-- Already in standard order: 2286
-- Eligible for reordering: [{'path': 'questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallanas-lay-name.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/what-is-the-difference-between-a-buddha-and-an-arahant.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-are-the-three-feelings.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-gratification-of-the-five-aggregates/did-the-buddha-ackowledge-a-gratification-in-the-five-aggregates.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-is-the-foremost-of-skillful-qualities.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-hindrances/discussion-of-restlessness-and-anxiety/what-is-the-cause-of-anxiety.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}, {'path': 'questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/whether-a-first-point-of-samsara-is-discerned.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Would repair'}]
-- Files repaired in this run: 2
+- Already in standard order: 2288
+- Eligible for reordering: [{'path': 'questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-are-the-three-feelings.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-gratification-of-the-five-aggregates/did-the-buddha-ackowledge-a-gratification-in-the-five-aggregates.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-is-the-foremost-of-skillful-qualities.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-hindrances/discussion-of-restlessness-and-anxiety/what-is-the-cause-of-anxiety.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}, {'path': 'questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/whether-a-first-point-of-samsara-is-discerned.md', 'old_order': ['Question', 'Category', 'Sutta References', 'Tags', 'Date Entered', 'Last Revised', 'Review Status', 'Level', 'Priority', 'Number', 'Draft'], 'result': 'Repaired'}]
+- Files repaired in this run: 7
 - Files skipped for manual review: 46
-- Backup: `/workspaces/mahavedalla/backups/questions_backup_20261204_221410`
+- Backup: `/workspaces/mahavedalla/backups/questions_backup_20261204_221525`
 
 ## Files Repaired or Eligible
 
-### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallanas-lay-name.md`
-
-- Status: Repaired
-- Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/what-is-the-difference-between-a-buddha-and-an-arahant.md`
-
-- Status: Repaired
-- Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-are-the-three-feelings.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-gratification-of-the-five-aggregates/did-the-buddha-ackowledge-a-gratification-in-the-five-aggregates.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-is-the-foremost-of-skillful-qualities.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-hindrances/discussion-of-restlessness-and-anxiety/what-is-the-cause-of-anxiety.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 
 ### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/whether-a-first-point-of-samsara-is-discerned.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original order: `Question`, `Category`, `Sutta References`, `Tags`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Standard order: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 

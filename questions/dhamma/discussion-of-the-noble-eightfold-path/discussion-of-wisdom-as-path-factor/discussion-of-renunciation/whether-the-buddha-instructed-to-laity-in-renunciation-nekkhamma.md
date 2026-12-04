@@ -1,8 +1,8 @@
 ---
 Question: Whether the Buddha instructed to laity in renunciation (nekkhamma)?
 Category: Nekkhama
-Sutta References: Mv.1.8.2.1; Mv.1.22.6.4; Mv.6.34.14.3
 Tags: Upāsaka
+Sutta References: Mv.1.8.2.1; Mv.1.22.6.4; Mv.6.34.14.3
 Date Entered: 04-01-2025
 Last Revised: 10-27-2026
 Review Status: Not started

@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-#
+# Whether the consequences of action is deserved?
 
 ## Bibliography
 

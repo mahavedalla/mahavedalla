@@ -9,19 +9,14 @@ Manual review items may be intentional and require human judgment.
 ## Summary
 
 - Markdown files inspected: 2341
-- Files with objective violations: 142
+- Files with objective violations: 120
 - Files with manual review items: 284
-- Objective file-level findings: 383
-- Manual review findings: 305
+- Objective file-level findings: 349
+- Manual review findings: 306
 - Duplicate filename groups: 0
 - Mixed-content folders: 26
 
 ## Files with Objective Violations or Review Items
-
-### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-consequences-of-action-is-deserved.md`
-
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
-- **OBJECTIVE — Body structure:** The first nonblank body line is not a level-one question heading.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
 
@@ -30,10 +25,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md`
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
-
-### `questions/dhamma/discussion-of-awakening/discussion-of-awakening-in-relation-to-nibbana/whether-awakening-precedes-nibbana-causally.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-awakening/discussion-of-the-stages-of-awakening/how-partial-enlightenment-is-possible.md`
 
@@ -65,7 +56,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallanas-lay-name.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-sariputta/on-what-occasion-did-the-venerable-sariputta-attain-arahatta.md`
@@ -75,10 +65,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-mother-and-father/did-the-buddha-value-the-relationship-between-child-and-mother-and-father.md`
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
-
-### `questions/dhamma/discussion-of-beings/discussion-of-gods/discussion-of-heavenly-gods/whether-devas-have-defilements.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-gods/discussion-of-the-attributes-of-devas-part-two/how-long-do-devas-live-for.md`
 
@@ -184,10 +170,6 @@ Manual review items may be intentional and require human judgment.
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-a-sotapanna-can-violate-the-five-precepts.md`
-
-- **OBJECTIVE — Front matter:** Missing standard metadata field: Date Entered.
-
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-the-attainment-of-right-view-is-stream-entry.md`
 
 - **REVIEW — Metadata values:** Required metadata field is blank: Category.
@@ -205,7 +187,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/what-is-the-difference-between-a-buddha-and-an-arahant.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-bodhisatta/did-the-buddha-ever-listen-to-music.md`
@@ -411,10 +392,6 @@ Manual review items may be intentional and require human judgment.
 
 - **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
-
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-gandhabba/what-is-a-gandhabba.md`
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
@@ -463,8 +440,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-chronicles/who-was-the-first-to-go-forth.md`
 
-- **OBJECTIVE — Body structure:** The first nonblank body line is not a level-one question heading.
-- **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-chronicles/who-were-the-first-followers-of-the-buddha.md`
@@ -605,10 +580,6 @@ Manual review items may be intentional and require human judgment.
 - **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
 - **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
-### `questions/dhamma/discussion-of-liberation/discussion-of-liberation-itself/whether-vimutti-is-from-the-defilements.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
-
 ### `questions/dhamma/discussion-of-liberation/discussion-of-the-divisions-of-liberation/what-are-the-kinds-of-deliverance-vimutti.md`
 
 - **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
@@ -643,14 +614,6 @@ Manual review items may be intentional and require human judgment.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Sutta References.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Date Entered.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Last Revised.
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-one/whether-nibbana-is-jhana.md`
-
-- **OBJECTIVE — Body structure:** The first nonblank body line is not a level-one question heading.
-- **OBJECTIVE — Body structure:** Bibliography heading is not followed by a blank line.
-- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
-- **OBJECTIVE — Body structure:** Missing exact Notes: label.
-- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-dhamma-is-the-same-as-nibbana.md`
 
@@ -815,7 +778,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-consciousness/discussion-of-particular-forms-of-consciousness/whether-anidassana-vinnana-is-objectless.md`
 
 - **REVIEW — Metadata values:** Required metadata field is blank: Category.
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-consciousness/discussion-of-the-cessation-of-consciousness/does-consciousness-cease-after-parinibbana.md`
 
@@ -828,7 +790,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-are-the-three-feelings.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-is-feeling.md`
@@ -854,7 +815,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-gratification-of-the-five-aggregates/did-the-buddha-ackowledge-a-gratification-in-the-five-aggregates.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-ontology-of-the-five-aggregates/do-the-five-aggregates-have-any-essence.md`
@@ -864,10 +824,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-physical-food/discussion-of-foods-to-be-avoided/whether-tea-and-coffee-should-be-avoided-because-unnecessary-and-luxurious.md`
 
 - **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-questions-and-answers/whether-questioning-is-important.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-refuge/discussion-of-the-parties-involved-in-the-refuges/discussion-of-the-ministers-of-the-refuges/whether-the-three-refuges-must-be-given-by-a-monk-or-other-official.md`
 
@@ -992,25 +948,18 @@ Manual review items may be intentional and require human judgment.
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
-### `questions/dhamma/discussion-of-the-beneficial/what-is-the-meaning-of-this-statement-only-suffering-arises-only-suffering-ceases.md`
+### `questions/dhamma/discussion-of-the-beneficial/what-is-the-meaning-of-the-statement-only-suffering-arises-only-suffering-ceases.md`
 
+- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-the-beneficial/whether-life-is-meaningless.md`
 
 - **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
 
-### `questions/dhamma/discussion-of-the-body/discussion-of-the-ethicality-of-the-body/whether-the-body-is-unwholesome.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
-
 ### `questions/dhamma/discussion-of-the-dhamma/discussion-of-particular-dhamma-teachings/what-are-the-four-summaries-of-the-dhamma.md`
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
-
-### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-dhamma-as-principle/discussion-of-the-authority-of-dhamma-as-principle/whether-dhamma-principles-are-binding-on-disciples.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-divisions-of-the-dhamma/whether-there-are-different-types-of-dhamma-discourses.md`
 
@@ -1076,10 +1025,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-holy-life/discussion-of-celibacy/discussion-of-celibacy-unsorted/whether-celibacy-is-superior-to-incelibacy.md`
 
-- **OBJECTIVE — Body structure:** The first nonblank body line is not a level-one question heading.
-- **OBJECTIVE — Body structure:** Bibliography heading is not followed by a blank line.
-- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
-- **OBJECTIVE — Body structure:** Missing exact Notes: label.
 - **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-the-holy-life/discussion-of-the-holy-life-itself/wwhether-the-holy-life-has-a-goal.md`
@@ -1226,8 +1171,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sensual-desire-affects-recollection.md`
 
-- **OBJECTIVE — Front matter:** Unexpected metadata field: Answer in Brief.
-- **OBJECTIVE — Front matter:** Missing standard metadata field: Category.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Tags.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Last Revised.
 - **OBJECTIVE — Front matter:** Missing standard metadata field: Level.
@@ -1357,10 +1300,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-seeking-renunciation-is-to-be-adandoned.md`
 
 - **REVIEW — Filename and title:** Filename differs from the mechanically normalized YAML Question value (comparison only): 'whether-seeking-renunciation-is-to-be-abandoned.md'.
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md`
-
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-right-view-is-intellectual.md`
 
@@ -1536,7 +1475,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-is-the-foremost-of-skillful-qualities.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-the-unanswered-questions/whether-the-buddhe-rejected-speculative-views-just-because-they-were-impractical-or-also-unanswerable.md`
@@ -1678,7 +1616,6 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-sensual-craving-itself/whether-there-is-any-fault-in-sensuality.md`
 
 - **REVIEW — Metadata values:** Required metadata field is blank: Category.
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-there-are-methods-by-which-the-drawbacks-of-sensuality-can-be-known.md`
 
@@ -1732,7 +1669,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-hindrances/discussion-of-restlessness-and-anxiety/what-is-the-cause-of-anxiety.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-destruction-of-the-defilements/whether-non-defilements-are-identical-to-the-destruction-of-the-defilments.md`
@@ -1753,7 +1689,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 - **REVIEW — Filename and title:** Filename differs from the mechanically normalized YAML Question value (comparison only): 'what-is-afflicted-by-the-defilements.md'.
 
@@ -1770,10 +1705,6 @@ Manual review items may be intentional and require human judgment.
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 - **REVIEW — Filename and title:** Filename differs from the mechanically normalized YAML Question value (comparison only): 'how-did-the-cosmos-originate.md'.
-
-### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/whether-a-first-point-of-samsara-is-discerned.md`
-
-- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
 
 ### `questions/dhamma/discussion-of-truth/whether-the-dhamma-is-true.md`
 

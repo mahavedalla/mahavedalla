@@ -1,8 +1,8 @@
 ---
 Question: Whether a first point of saṃsāra is discerned?
 Category: Loka
-Sutta References: SN 15
 Tags: Saṃsāra
+Sutta References: SN 15
 Date Entered: 03-11-2025
 Last Revised: 10-27-2026
 Review Status: Not started
