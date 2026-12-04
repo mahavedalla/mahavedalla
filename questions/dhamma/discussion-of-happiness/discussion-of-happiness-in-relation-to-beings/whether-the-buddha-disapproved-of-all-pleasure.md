@@ -8,6 +8,8 @@ Last Revised: 04-21-2025
 Review Status: Started
 Level:
 Priority:
+Number:
+Draft: true
 ---
 
 # Whether the Buddha disapproved of all pleasure?

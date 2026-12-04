@@ -405,8 +405,10 @@ def inspect_file(path, root, today):
 
         elif field in additions:
             new_front_matter.append(
-                f"{field}: {additions[field]}\n"
-            )
+                f"{field}:\n"
+                if additions[field] == ""
+                else f"{field}: {additions[field]}\n"
+)
 
     new_lines = (
         lines[:1]

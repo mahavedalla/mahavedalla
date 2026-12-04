@@ -16,58 +16,19 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ## Summary
 
-- Mode: Preview
+- Mode: Sample apply (maximum 5)
 - Markdown files scanned: 2341
-- Files already in standard order with all standard fields: 2295
-- Files eligible for repair: 39
-- Files repaired in this run: 0
+- Files already in standard order with all standard fields: 2299
+- Files eligible for repair: 35
+- Files repaired in this run: 5
 - Files requiring manual review: 7
-- Backup: Not created (preview mode or no changes applied)
+- Backup: `/workspaces/mahavedalla/backups/questions_backup_20261204_225114`
 
 ## Files Repaired or Eligible
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/how-many-buddhas-are-mentioned-in-the-canon.md`
-
-- Status: Would repair
-- Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
-  - `Sutta References`: `(blank)`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-himself-part-two/whether-the-buddha-was-a-brahmin.md`
-
-- Status: Would repair
-- Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
-  - `Sutta References`: `(blank)`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-rejected-brahminism.md`
-
-- Status: Would repair
-- Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
-  - `Sutta References`: `(blank)`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/how-did-the-buddha-regard-other-religions.md`
-
-- Status: Would repair
-- Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
-- Missing fields inserted: `Date Entered`, `Last Revised`
-  - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
-  - `Last Revised`: `12-04-2026` (Today's date)
-- Changes: missing fields inserted
-
 ### `questions/dhamma/discussion-of-concord/discssion-of-the-causes-of-concord/whether-frequent-speech-is-necessary-for-communal-harmony.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Sutta References`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Date Entered`, `Last Revised`
   - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
@@ -76,7 +37,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-the-buddha-disapproved-of-all-pleasure.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`, `Review Status`, `Level`, `Priority`
 - Missing fields inserted: `Number`, `Draft`
   - `Number`: `(blank)`
@@ -85,7 +46,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-besides-direct-knowledge-there-are-grounds-for-certain-knowledge.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Sutta References`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Date Entered`, `Last Revised`
   - `Date Entered`: `12-04-2026` (Today's date fallback (No Git-added commit found))
@@ -94,7 +55,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-one/whether-nibbana-is-dukkhanirodha.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Category`, `Tags`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Sutta References`, `Date Entered`, `Last Revised`
   - `Sutta References`: `(blank)`
@@ -104,7 +65,7 @@ Unexpected fields and malformed front matter are left for manual review.
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-dhamma-is-the-same-as-nibbana.md`
 
-- Status: Would repair
+- Status: Repaired
 - Original fields: `Question`, `Review Status`, `Level`, `Priority`, `Number`, `Draft`
 - Missing fields inserted: `Category`, `Tags`, `Sutta References`, `Date Entered`, `Last Revised`
   - `Category`: `(blank)`

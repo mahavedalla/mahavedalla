@@ -1,8 +1,10 @@
 ---
 Question: Whether frequent speech is necessary for communal harmony?
 Category: Samaggī
-Sutta References: MN 31
 Tags: Harmony, Speech
+Sutta References: MN 31
+Date Entered: 12-04-2026
+Last Revised: 12-04-2026
 Review Status: Not started
 Level:
 Priority:
