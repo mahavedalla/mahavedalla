@@ -16,7 +16,9 @@ Draft: true
 
 # Whether dispassion is identical to Nibbāna?
 
-**Notes:**
+<!-- 
+
+Notes:
 
 There are a couple of stock descriptions that I feel are relevant to this discussion. One, which appears in the famous Fire Sermon:
 
@@ -43,3 +45,5 @@ It seems this quote might more or less settle the issue:
 *“I say, bhikkhus, that liberation too has a proximate cause; it does not lack a proximate cause. And what is the proximate cause for liberation? It should be said: dispassion….’* ([SN 12.23; Bodhi](https://suttacentral.net/sn12.23/en/bodhi?lang=en&reference=none&highlight=false))
 
 Although the relationship between vimutti and Nibbāna hasn’t yet been clarified, it is assumed that they are identical (though it seems if this isn’t assumed, then the case would be stronger for the non-identity here); thus, in the absence of reason to think otherwise, it seems reasonable to assume that virāga is distinct from Nibbāna, but is nonetheless its most proximate cause and thus serves a most integral role.
+
+-->

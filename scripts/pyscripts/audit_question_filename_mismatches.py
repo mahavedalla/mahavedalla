@@ -14,6 +14,7 @@ REPORT_FILE = REPORT_DIR / "question_filename_mismatch_report.md"
 def normalize_question(question):
     """Convert a Question value into its expected filename."""
     text = unicodedata.normalize("NFKD", question)
+
     text = "".join(
         character for character in text
         if not unicodedata.combining(character)
@@ -22,26 +23,19 @@ def normalize_question(question):
     text = text.lower()
 
     # Remove punctuation and special characters.
-    text = re.sub(r"[^a-z0-9\s]", "", text)
+    text = re.sub(r"[^a-z0-9\s-]", "", text)
 
     # Replace spaces and repeated whitespace with hyphens.
     text = re.sub(r"\s+", "-", text.strip())
 
-    # Remove any accidental repeated hyphens.
+    # Remove accidental repeated hyphens.
     text = re.sub(r"-+", "-", text)
 
     return text + ".md"
 
 
-def extract_question(path):
-    """Read the YAML Question field without modifying the file."""
-    try:
-        text = path.read_text(encoding="utf-8")
-    except (UnicodeDecodeError, OSError) as error:
-        return None, f"File could not be read: {error}"
-
-    lines = text.splitlines()
-
+def extract_question(lines):
+    """Extract the YAML Question field."""
     if not lines or lines[0].strip() != "---":
         return None, "Front matter unavailable"
 
@@ -65,13 +59,12 @@ def extract_question(path):
         return None, "Question field ambiguous (duplicate fields)"
 
     value = re.sub(r"^Question\s*:\s*", "", question_lines[0])
+    value = value.strip()
 
-    if not value.strip():
+    if not value:
         return None, "Question field is blank"
 
     # Remove matching outer quotation marks.
-    value = value.strip()
-
     if (
         len(value) >= 2
         and value[0] == value[-1]
@@ -83,11 +76,35 @@ def extract_question(path):
         if quote == "'":
             value = value.replace("''", "'")
 
-    # Block-style YAML values need manual review.
+    # Block-style YAML values require manual review.
     if value in ("|", ">", "|-", ">-", "|+", ">+"):
         return None, "Question uses a multiline YAML value"
 
     return value, None
+
+
+def extract_level_one_headings(lines):
+    """Find level-one Markdown headings after the front matter."""
+    if not lines or lines[0].strip() != "---":
+        return []
+
+    try:
+        closing_index = next(
+            index for index in range(1, len(lines))
+            if lines[index].strip() == "---"
+        )
+    except StopIteration:
+        return []
+
+    headings = []
+
+    for line in lines[closing_index + 1:]:
+        match = re.match(r"^\s*#\s+(.+?)\s*#*\s*$", line)
+
+        if match:
+            headings.append(match.group(1).strip())
+
+    return headings
 
 
 def main():
@@ -103,11 +120,24 @@ def main():
     skipped = []
 
     for path in markdown_files:
-        question, error = extract_question(path)
         relative_path = path.relative_to(ROOT).as_posix()
 
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError) as error:
+            skipped.append((
+                relative_path,
+                f"File could not be read: {error}",
+                []
+            ))
+            continue
+
+        lines = text.splitlines()
+        headings = extract_level_one_headings(lines)
+        question, error = extract_question(lines)
+
         if error:
-            skipped.append((relative_path, error))
+            skipped.append((relative_path, error, headings))
             continue
 
         expected_filename = normalize_question(question)
@@ -119,7 +149,9 @@ def main():
             mismatches.append((
                 relative_path,
                 expected_filename,
-                question
+                actual_filename,
+                question,
+                headings
             ))
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
@@ -129,6 +161,9 @@ def main():
         "",
         "This report compares each Markdown filename with the expected "
         "filename derived from its YAML `Question` field.",
+        "",
+        "It also displays any level-one Markdown headings (`# ...`) "
+        "found in the file body for comparison.",
         "",
         "**This audit is read-only. No question files were modified or renamed.**",
         "",
@@ -145,31 +180,56 @@ def main():
         "",
     ]
 
+    
     if mismatches:
-        for actual, expected, question in mismatches:
+        for actual_path, expected, actual, question, headings in mismatches:
             report.extend([
-                f"### `{actual}`",
+                f"### `{actual_path}`",
                 "",
+                f"- Actual filename: `{actual}`",
                 f"- Expected filename: `{expected}`",
+            ])
+
+            if headings:
+                for heading in headings:
+                    report.append(f"- Heading: {heading}")
+            else:
+                report.append("- Heading: Not found")
+
+            report.extend([
                 f"- YAML Question: {question}",
                 "",
             ])
     else:
-        report.append("No filename mismatches found.")
-        report.append("")
+        report.extend([
+            "No filename mismatches found.",
+            ""
+        ])
 
-    report.extend([
-        "## Files Requiring Review",
-        "",
-    ])
 
     if skipped:
-        for path, reason in skipped:
-            report.append(f"- `{path}` — {reason}")
-    else:
-        report.append("No files require review.")
+        for path, reason, headings in skipped:
+            report.extend([
+                f"### `{path}`",
+                "",
+                f"- Reason: {reason}",
+                "",
+                "**Level-one heading(s):**",
+                "",
+            ])
 
-    report.append("")
+            if headings:
+                for heading in headings:
+                    report.append(f"- {heading}")
+            else:
+                report.append("- No level-one heading found.")
+
+            report.append("")
+    else:
+        report.extend([
+            "No files require review.",
+            ""
+        ])
 
     REPORT_FILE.write_text(
         "\n".join(report),
