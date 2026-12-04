@@ -32,14 +32,14 @@ Yes, outsiders can enter heaven. Whether or not it is probable, or whether or no
 Let us examine each way in turn.
 
 (1) The explicit statements in the Canon
-Explicit statements in the Canon are those where this particular question or a similar one is directly asked and answered. 
+Explicit statements in the Canon are those where this particular question or a similar one is directly asked and answered.
 
 At MN 71<!-- pts citation -->, the Buddha was asked by Vacchagota whether or not any Ājīvaka ascetics (an ascetic sect outside of the Buddha's dispensation<!-- references to further readings on the Ajivakas-->) had ever entered heaven:
 
 "Master Gotama, is there any Ājīvaka who, on the dissolution of the body, has gone to heaven?"
 "When I recollect the past ninety-one aeons, Vaccha, I do not recall any Ājīvaka who, on the dissolution of the bdoy, went to heaven, with one exception, and he held the doctrine of the moral efficacy of action, the doctrine of the moral efficacy of deeds." (Bodhi, pp.589<!-- cite properly -->)
 
-"atthi pana, bho gotama, koci ājīvako kāyassa bhedā saggūpago"ti? 
+"atthi pana, bho gotama, koci ājīvako kāyassa bhedā saggūpago"ti?
 "ito kho so, vaccha, ekanavuto kappo yamahaṃ anussarāmi, nābhijānāmi kañci ājīvakaṃ saggūpagaṃ aññatra ekena, sopāsi kammavādī kiriyavādī"ti.
 
 Here, the Buddha explicitly acknowledges that there was an outsider who entered heaven; and thus, this is the first way by which it can be known that outsiders can enter heaven.

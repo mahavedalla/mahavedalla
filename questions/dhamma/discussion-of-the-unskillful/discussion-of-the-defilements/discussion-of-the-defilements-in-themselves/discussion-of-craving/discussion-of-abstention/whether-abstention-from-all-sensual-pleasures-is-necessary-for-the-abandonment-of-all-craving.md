@@ -34,7 +34,7 @@ Quotes:
 
 There is also the Canonical quote like "even if he eats the finest curries...".
 
-Canon: 
+Canon:
 "Bhikkhuṁ paneva kulaṁ upagataṁ pūvehi vā manthehi vā abhihaṭṭhuṁ pavāreyya, ākaṅkhamānena bhikkhunā dvattipattapūrā paṭiggahetabbā..." (PC 39)
 
 "Atha kho brāhmaṇo pokkharasāti bhagavantaṁ paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi, māṇavakāpi bhikkhusaṅghaṁ." (DN 3)
@@ -58,7 +58,7 @@ api nu so bhikkhu tasmiṁ samaye attabyābādhāya vā ceteti, parabyābādhāy
 
 "mā, bhikkhave, puññānaṃ bhāyittha. sukhassetaṃ, bhikkhave, adhivacanaṃ iṭṭhassa kantassa piyassa manāpassa yadidaṃ puññāni." (ITI 22)
 
-Extra-canonical: 
+Extra-canonical:
 
 "idāni yasmā na agāriyānaṃyeva pañcakāmaguṇapariyesanā hoti, anagāriyānampi cattāro paccaye appaccavekkhitvā paribhuñjantānaṃ pañcakāmaguṇavasena anariyapariyesanā hoti, tasmā taṃ dassetuṃ pañcime, bhikkhave, kāmaguṇātiādimāha. tattha navarattesu pattacīvarādīsu cakkhuviññeyyā rūpātiādayo cattāro kāmaguṇā labbhanti. raso panettha paribhogaraso hoti. manuññe piṇḍapāte bhesajje ca pañcapi labbhanti. senāsanamhi cīvare viya cattāro. raso pana etthāpi paribhogarasova." (MN-a 26)
 

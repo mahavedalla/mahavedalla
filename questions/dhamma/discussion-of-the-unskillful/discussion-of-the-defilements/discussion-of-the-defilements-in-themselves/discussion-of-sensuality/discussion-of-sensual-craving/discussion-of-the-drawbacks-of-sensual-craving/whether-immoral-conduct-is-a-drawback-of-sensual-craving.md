@@ -26,7 +26,7 @@ Moreover, love is inseparable from sensual craving, for what is loved is craved,
 
 ## Replies
 
-On the contrary, it is said, "[quote from MN 13 or 14 or AN 3.65-66]". 
+On the contrary, it is said, "[quote from MN 13 or 14 or AN 3.65-66]".
 
 There is a need to highlight precisely what about sensual craving conduces to immoral conduct, and, if possible, how. What about it: intoxication->heedless->impaired judgement; craving is inherently a state which is at least willing to disregard the interests of others and to harm others in pursuit of its object; it is craving for craving's sake.
 

@@ -38,7 +38,7 @@ Worm-filled corpse
 Skeleton
 
 Ten Recollections (Dasa Anussatiyo)
-These involve mindful recollection of specific subjects to foster positive mental qualities. 
+These involve mindful recollection of specific subjects to foster positive mental qualities.
 
 Recollecting the Buddha
 Recollecting the Dhamma (Buddha's teachings)
@@ -52,23 +52,23 @@ Recollecting breathing (anapanasati)
 Recollecting calm (samatha)
 
 Four Divine Abidings (Catasso Appamannayo)
-These are practices for cultivating boundless mental states of love and kindness. 
+These are practices for cultivating boundless mental states of love and kindness.
 
 Loving-kindness (metta)
 Compassion (karuna)
 Sympathetic joy (mudita)
 Equanimity (upekkha)
 Four Immaterial States (Cataro Arupa)
-These are higher states of concentration that transcend the physical realm. 
+These are higher states of concentration that transcend the physical realm.
 Sphere of boundless space (ākāsanancāyatana)
 Sphere of boundless consciousness (viññāṇancāyatana)
 Sphere of nothingness (ākincaññāyatana)
 Sphere of neither-perception-nor-non-perception (nevasaññānāsaññāyatana)
 
-One Perception (Eka Sanna) 
+One Perception (Eka Sanna)
 Perception of the loathsomeness of food
 
-One Defining (Eka Vāpaṇā) 
+One Defining (Eka Vāpaṇā)
 Analysis of the four base elements (earth, water, fire, and air)
 
  -->

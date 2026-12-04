@@ -27,7 +27,7 @@ There are at least five distinct, though related, families of drawbacks of sensu
     2. Weakens wisdom
 3. Ethical drawbacks
     1. Leads to unethical conduct
-    2. Hinders universal love 
+    2. Hinders universal love
 4. Aesthetic drawbacks
 5. Practical drawbacks
     1. Sensual craving consumes time
@@ -39,9 +39,9 @@ Let us examine each family and its constituents in turn.
 
 ## Further Reading
 
-1. Bhikkhu, Y. (n.d.). Monk Radio: Sports, Sex, Food, and Sleep. YouTube. https://youtu.be/Y5_57craCak?feature=shared 
+1. Bhikkhu, Y. (n.d.). Monk Radio: Sports, Sex, Food, and Sleep. YouTube. https://youtu.be/Y5_57craCak?feature=shared
 
-2. Hermitage, H. (n.d.). NO ONE WANTS SENSUALITY - by Ajahn Nyanamoli Thero, Hillside Hermitage, Sri lanka. YouTube. https://www.youtube.com/watch?v=Y5_57craCak 
+2. Hermitage, H. (n.d.). NO ONE WANTS SENSUALITY - by Ajahn Nyanamoli Thero, Hillside Hermitage, Sri lanka. YouTube. https://www.youtube.com/watch?v=Y5_57craCak
 
 3. Fink, C. K. (2013). Better to Be a Renunciant: Buddhism, Happiness, and the Good Life. Journal of Philosophy of Life, 3(2), 127-144.
 

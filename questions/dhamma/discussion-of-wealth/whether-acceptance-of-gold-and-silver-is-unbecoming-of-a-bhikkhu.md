@@ -22,8 +22,8 @@ Notes:
 
 "yassa kho, gāmaṇi, jātarūparajataṃ kappati, pañcapi tassa kāmaguṇā kappanti, yassa pañca kāmaguṇā kappanti, ekaṃsenetaṃ, gāmaṇi, dhāreyyāsi assamaṇadhammo asakyaputtiyadhammoti" (SN 42.10)
 
-The use of the word "ekaṃsena" is noteworthy. 
-The above quote seems to suggest that gold and silver (perhaps money or monetary goods more generally) are deemed unbecoming for a bhikkhu instumentally (extrinsically): that is, they grant one access to something (sensual pleasures) which themselves are unbecoming of a bhikkhu. One might think some issues arise when this reason has been pinpointed. For instance, are there not plenty of other things which can grant a bhikkhu such access which are permissibile for them to possess? Moreover, are there not plenty of other means by which bhikkhus may access sensual pleasures, such as donations, and the like. 
+The use of the word "ekaṃsena" is noteworthy.
+The above quote seems to suggest that gold and silver (perhaps money or monetary goods more generally) are deemed unbecoming for a bhikkhu instumentally (extrinsically): that is, they grant one access to something (sensual pleasures) which themselves are unbecoming of a bhikkhu. One might think some issues arise when this reason has been pinpointed. For instance, are there not plenty of other things which can grant a bhikkhu such access which are permissibile for them to possess? Moreover, are there not plenty of other means by which bhikkhus may access sensual pleasures, such as donations, and the like.
 It would be worth clarifying what the "kāmaguṇā" here mean. In other contexts:
 
 "evameva kho, vāseṭṭha, pañcime kāmaguṇā ariyassa vinaye andūtipi vuccanti, bandhanantipi vuccanti. katame pañca? cakkhuviññeyyā rūpā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā. sotaviññeyyā saddā…pe… ghānaviññeyyā gandhā… jivhāviññeyyā rasā… kāyaviññeyyā phoṭṭhabbā iṭṭhā kantā manāpā piyarūpā kāmūpasaṃhitā rajanīyā." (DN 13)
@@ -32,7 +32,7 @@ Perhaps, this—the question of how to interpret the kāmaguṇā so as to avoid
 
 "ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā ime pañca kāmaguṇe agathitā amucchitā anajjhopannā ādīnavadassāvino nissaraṇapaññā [P 1.174] paribhuñjanti, te evamassu veditabbā – ‘na anayamāpannā na byasanamāpannā na yathākāmakaraṇīyā pāpimato" (MN 26)
 
-If that is the case, the question might arise: Why then fully restrict a monk's use of gold and silver? Perhaps, here one might think the answer is hinges on ease of access. 
+If that is the case, the question might arise: Why then fully restrict a monk's use of gold and silver? Perhaps, here one might think the answer is hinges on ease of access.
 
 That aside, other reasons for abstinence from monetary goods have been suggested:
 

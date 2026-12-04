@@ -26,7 +26,7 @@ It seems to answer this question it is useful:
 (3) to make the relevant distinctions and qualifications to address the different permutations of renouncing social affairs
 
 In asking this question, I have in mind particularly the affairs, business, and duties of a citizen or of any person in relation to his fellow man in regard to politics, whether there is a recognized state, etc., or not. The "politics" of the sāsana or a given monastery are a different matter. Moreover, this doesn't include the general affair of seeking the welfare of all living beings, which presumably applies to even the most solitary and withdrawn hermit; only affairs as concern politics, the state, government, voting, elections, campaigning, legislature, lawgiving, etc. Thus, a monk might engage in any political affair, but still teach others or produce scholarly works and thereby improve the human lot, putting aside the question of the benefit of his abandonment of the defilements, example, etc.
-It would be useful to have some shorthand to distinguish between the absolute and general welfare of living beings and political welfare and needs. 
+It would be useful to have some shorthand to distinguish between the absolute and general welfare of living beings and political welfare and needs.
 Renunciation here need not only mean total withdrawl from any political affairs, but could also refer to specific acts of such renunciation, such as not voting, engaging in advocacy, etc.
 I think permissibility here is broadly moral.
 From the outset, I would qualify any permissibility claim as not applying to cases of necessity, like Aquinas below. (One might not think there is or could be a necessity for engagement in political affairs.) However, generally, under ordinary circumstances, especially in the case of the monk, can it be permissible? Some relevant factors below:
@@ -50,7 +50,7 @@ It seems to me that no one is exempt from renouncing the value of the true welfa
 The true welfare of all beings is envisioned in Nibbāna, remainderless freedom from all stress and suffering. Disagreements about the precise nature of this attainment aside, the remainderless exhaustion of all defilements is considered inseparable from this end. This, however, in some cases, might require or at least be served by withdrawal from certain activities, such as social affairs, that have no inherent or immediate bearing on the training of one's own mind for the attainment of Nibbāna, or the basic prerequisites for that pursuit to occur, or the like pursuit of one's fellows.
 Insofar as there is no need, then, one seeking the welfare of all beings is permitted to renounce social affairs for the purpose of refining the conditions for their attainment of the end of all suffering.
 
-The question, though simple, still troubles me at this point. I do not yet have a clear enough picture to clearly define even what an answer might be, as so many issues weigh on this one question. 
+The question, though simple, still troubles me at this point. I do not yet have a clear enough picture to clearly define even what an answer might be, as so many issues weigh on this one question.
 
 Other Quotes:
 

@@ -20,7 +20,7 @@ Draft: true
 
 Notes:
 
-A common rejoinder to the doctrine of craving is that it seems like the absence of craving, and the degree of renunciation it requires, would leave the practitioner devoid of any pleasure; and, so the thought goes, there is something wrong with or undesirable about that. 
+A common rejoinder to the doctrine of craving is that it seems like the absence of craving, and the degree of renunciation it requires, would leave the practitioner devoid of any pleasure; and, so the thought goes, there is something wrong with or undesirable about that.
 
 1. Most importantly, it is the very absence of sensual craving which is pleasant, in the sense of health, well being, etc.
 

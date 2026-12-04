@@ -20,7 +20,7 @@ Draft: true
 
 Notes:
 
-The objection is something along these lines: 
+The objection is something along these lines:
 
 (1) craving appears instrumental to the production of higher goods; (2) much ordinary happiness seems to arise from the gratification of craving; and (3) the renunciation of sensual pleasures appears to involve the loss of genuinely valuable pleasures. Taken together, this suggests that the doctrine is life-negating.
 

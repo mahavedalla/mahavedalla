@@ -24,6 +24,6 @@ Objection 1: It seems the seventh precept only prohibits public entertainment, f
 
 On the contrary, is this to suggest that the Buddha would permit a band a musicians to satisfy the Saṅgha if it were done on monastery grounds?
 
-Reply to Objection 1: The related rule 
+Reply to Objection 1: The related rule
 
 -->

@@ -1,5 +1,5 @@
 ---
-Question: Whether it is permissible to commemorate the dead with material goods? 
+Question: Whether it is permissible to commemorate the dead with material goods?
 Category: Pūjā
 Tags:
 Sutta References:

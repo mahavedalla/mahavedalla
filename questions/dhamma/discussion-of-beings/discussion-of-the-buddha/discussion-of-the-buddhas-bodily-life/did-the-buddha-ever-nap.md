@@ -20,6 +20,6 @@ Draft: true
 
 Notes:
 
-Answer: Yes. 
+Answer: Yes.
 
 -->

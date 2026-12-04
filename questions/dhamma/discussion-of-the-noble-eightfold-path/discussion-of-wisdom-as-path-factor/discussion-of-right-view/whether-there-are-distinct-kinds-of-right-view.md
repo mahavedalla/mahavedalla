@@ -44,7 +44,7 @@ Whether or not this is a distinct kind is a matter of controversy. Bhante Bodhi 
 
 <!-- Notes -->
 
-[^1]: 
+[^1]:
 
 ## Bibliography
 

@@ -22,20 +22,20 @@ Notes:
 
 I recall with high confidence that someone in a <i>Skill in Questions<i> class asked a question to this effect. Taan Ajaan’s answer: no, or he couldn’t think of anything, or something like that. I do not have a settled view. Nonetheless, the following excerpts from the Canon are what first came to mind:
 
-“atha kho aññatarassa bhikkhuno evaṃ cetaso parivitakko udapādi – 
+“atha kho aññatarassa bhikkhuno evaṃ cetaso parivitakko udapādi –
 
-"iti kira, bho, rūpaṃ anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṃ anattā, anattakatāni kammāni kamattānaṃ phusissantī"ti? 
+"iti kira, bho, rūpaṃ anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṃ anattā, anattakatāni kammāni kamattānaṃ phusissantī"ti?
 
-atha kho bhagavā tassa bhikkhuno cetasā cetoparivitakkamaññāya bhikkhū āmantesi – 
+atha kho bhagavā tassa bhikkhuno cetasā cetoparivitakkamaññāya bhikkhū āmantesi –
 
-"ṭhānaṃ kho panetaṃ, bhikkhave, vijjati yaṃ idhekacco moghapuriso avidvā avijjāgato taṇhādhipateyyena cetasā satthu sāsanaṃ atidhāvitabbaṃ maññeyya – 
+"ṭhānaṃ kho panetaṃ, bhikkhave, vijjati yaṃ idhekacco moghapuriso avidvā avijjāgato taṇhādhipateyyena cetasā satthu sāsanaṃ atidhāvitabbaṃ maññeyya –
 ‘iti kira, bho, rūpaṃ anattā, vedanā anattā, saññā anattā, saṅkhārā anattā, viññāṇaṃ anattā, anattakatāni kammāni kamattānaṃ phusissantī’ti. paṭivinītā kho me tumhe, bhikkhave, tatra tatra dhammesu". (MN 109)
 
-ekamantaṃ nisinnā kho, bhante, migasālā upāsikā maṃ etadavoca – 
+ekamantaṃ nisinnā kho, bhante, migasālā upāsikā maṃ etadavoca –
 
-‘kathaṃ kathaṃ nāmāyaṃ, bhante ānanda, bhagavatā dhammo desito aññeyyo, yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāyaṃ. pitā me, bhante, purāṇo brahmacārī ahosi ārācārī virato methunā gāmadhammā. so kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti. petteyyopi me, bhante, isidatto abrahmacārī ahosi sadārasantuṭṭho. sopi kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti. kathaṃ kathaṃ nāmāyaṃ, bhante ānanda, bhagavatā dhammo desito aññeyyo, yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāya’nti? 
+‘kathaṃ kathaṃ nāmāyaṃ, bhante ānanda, bhagavatā dhammo desito aññeyyo, yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāyaṃ. pitā me, bhante, purāṇo brahmacārī ahosi ārācārī virato methunā gāmadhammā. so kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti. petteyyopi me, bhante, isidatto abrahmacārī ahosi sadārasantuṭṭho. sopi kālaṅkato bhagavatā byākato sakadāgāmipatto tusitaṃ kāyaṃ upapannoti. kathaṃ kathaṃ nāmāyaṃ, bhante ānanda, bhagavatā dhammo desito aññeyyo, yatra hi nāma brahmacārī ca abrahmacārī ca ubho samasamagatikā bhavissanti abhisamparāya’nti?
 
-evaṃ vutte ahaṃ, bhante, migasālaṃ upāsikaṃ etadavocaṃ – 
+evaṃ vutte ahaṃ, bhante, migasālaṃ upāsikaṃ etadavocaṃ –
 
 ‘evaṃ kho panetaṃ, bhagini, bhagavatā byākata"’nti.
 
@@ -43,7 +43,7 @@ evaṃ vutte ahaṃ, bhante, migasālaṃ upāsikaṃ etadavocaṃ –
 
 The question which I first ask is as follows: what are or would be the criteria necessary to fulfill for this question to be answered? Specifically, what counts as a question, and what as ridicule? Are there other considerations beyond the wording of the question that must be accounted for? It might seem so obvious what a question is so as to not warrant questioning as much. However, it might seem relevant to some to consider that the Canon is heavily standardized and redacted; and, moreover, that information relevant to this question could have been lost in the process of standardization and so forth. For instance, while the characters in both quotes are quoted as having posed questions, could it be that they actually made statements that were subsequently rendered as questions in the redaction process? Moreover, some, including the Canon itself (e.g., AN 4.42), distinguish between different kinds of questions. In English, for example, a common kind of question is a rhetorical question. In some cases, such a question is a question insofar as syntax is concerned, but might actually serve a declarative purpose. One could read both of the questions in the above quotes in this light, in which case, again, they are only syntactically questions, but functionally statements. And, further, one might think that this nullifies said quotes, since they don’t actually concern functionally questions but, say, beliefs and reductios posed as questions. Moreover, the intent and motive of the inquirer might seem relevant. Another concern is that questions can be complex, in the sense that they can contain presumptions that might be false. If, in posing a complex question, the presumptions therein are counted as assertions, then a question could contain both a declaration and an inquiry. In such a case, one would be left to discern precisely which part, the declaration or the inquiry, the critic (e.g., the Buddha), is criticizing.
 
-This remains left to be examined and resolved. However, if we assume that the questions asked in the quoted discourses are questions in the relevant sense of this article and that they actually represent what was spoken by the original inquirers, what is left to consider is the verb “disparaged”. It should be noted that the choice of verb here is not so much determining the question, but rather the question is determining the verb. There are different gradations and modes of being harsh, critical, mean, etc., to another, and different verbs encode those different gradations and modes. The question is aimed at asking whether or not the Buddha engaged in one such action. Thus, one could think here that the Buddha doesn’t engage in mockery, recrimination, but nonetheless it might still seem there is some other action happening worthy of interest. So, if disparagement is not the most apt term, then one might think there must be another which can do justice to the spirit of the question. 
+This remains left to be examined and resolved. However, if we assume that the questions asked in the quoted discourses are questions in the relevant sense of this article and that they actually represent what was spoken by the original inquirers, what is left to consider is the verb “disparaged”. It should be noted that the choice of verb here is not so much determining the question, but rather the question is determining the verb. There are different gradations and modes of being harsh, critical, mean, etc., to another, and different verbs encode those different gradations and modes. The question is aimed at asking whether or not the Buddha engaged in one such action. Thus, one could think here that the Buddha doesn’t engage in mockery, recrimination, but nonetheless it might still seem there is some other action happening worthy of interest. So, if disparagement is not the most apt term, then one might think there must be another which can do justice to the spirit of the question.
 
 On the iOS version of Merriam Webster, one definition of disparagement is:
 
@@ -51,7 +51,7 @@ On the iOS version of Merriam Webster, one definition of disparagement is:
 
 At face value, one might think this is more or less how the Buddha spoke to and about the people in the above quotes.
 
-Thus, again, leaving many details unexamined and determined, assuming the two aforesaid assumptions, and further that the Buddha did speak disparagingly in the presented quotes, the Buddha did, at least twice, disparage someone for asking a question. Perhaps the more interesting question is whether he ever did so to someone asking a sincere question. One very well could interpret both of the above quotes as depicting people who were insincere in their inquiries—perhaps aiming to laud themselves and degrade another. Moreover, one might think in such cases it could actually be suitable to speak disparagingly (I am non-committal here, though I tend to incline away from such a view). Yet, what about times when the inquirers seem rather sincere? 
+Thus, again, leaving many details unexamined and determined, assuming the two aforesaid assumptions, and further that the Buddha did speak disparagingly in the presented quotes, the Buddha did, at least twice, disparage someone for asking a question. Perhaps the more interesting question is whether he ever did so to someone asking a sincere question. One very well could interpret both of the above quotes as depicting people who were insincere in their inquiries—perhaps aiming to laud themselves and degrade another. Moreover, one might think in such cases it could actually be suitable to speak disparagingly (I am non-committal here, though I tend to incline away from such a view). Yet, what about times when the inquirers seem rather sincere?
 
 The first passage for consideration that comes to mind is MN 136:
 
@@ -59,7 +59,7 @@ The first passage for consideration that comes to mind is MN 136:
 
 atha kho [evaṃ vutte (syā. kaṃ.)] bhagavā āyasmantaṃ ānandaṃ āmantesi – "passasi no tvaṃ, ānanda, imassa udāyissa moghapurisassa ummaṅgaṃ [ummaggaṃ (sī. syā. kaṃ. pī.), umaṅgaṃ (ka.)]? aññāsiṃ kho ahaṃ, ānanda – ‘idānevāyaṃ udāyī moghapuriso ummujjamāno ayoniso ummujjissatī’ti (MN 136)
 
-"'But, venerable sir, supposing when the venerable Samiddhi spoke, he was referring to this, namely, 'Whatever is felt is suffering.'" 
+"'But, venerable sir, supposing when the venerable Samiddhi spoke, he was referring to this, namely, 'Whatever is felt is suffering.'"
 
 Then the Blessed One addressed the venerable Ananda: "See, Ananda, how this misguided man Udayin interferes. I knew, Ananda, that this misguided man Udayin would unreasonably interfere now.” (Ñāṇamoli)
 

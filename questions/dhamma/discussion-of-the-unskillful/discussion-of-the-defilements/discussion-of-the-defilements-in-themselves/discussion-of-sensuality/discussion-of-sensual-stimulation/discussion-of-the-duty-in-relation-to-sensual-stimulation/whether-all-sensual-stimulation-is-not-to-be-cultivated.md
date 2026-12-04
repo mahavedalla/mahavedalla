@@ -27,9 +27,9 @@ The question here more or less arises in response to the fact that the Buddha an
 3. Delight, intoxication, etc., from gratifying sensual craving with pleasure of sensual object
 4. Sensual craving
 
-This contrasts with a more common twofold distinction made in the Canon and elsewhere simply between craving and sensual objects. We know the Arahant continues to be sensitive to pleasure and pain, and thus this seems to indicate he is still sensitive to, say, the pleasure of a pleasant meal, or pleasant sight, or agreeable touch, such as of nice robes. Thus, when walking by a beautiful sunset, for instance, he doesn't merely experience it or come into contact with it with complete neutrality, but he might experience it as pleasant. Thus there is the distinction between 1 and 2. While we want to say the Arahant is sensitive to pleasure in some sense, I don't think we want to affirm that they are sensitive to anything like the pleasure that the ordinary person would experience when indulging in their senses. So, the distinction between 2 and 3. Moreover, that pleasure of the ordinary person seems to be connected with craving though not identical to it. Maybe it is a mode or property or function of craving, or just the relief therefrom. So, 3 and 4. 
+This contrasts with a more common twofold distinction made in the Canon and elsewhere simply between craving and sensual objects. We know the Arahant continues to be sensitive to pleasure and pain, and thus this seems to indicate he is still sensitive to, say, the pleasure of a pleasant meal, or pleasant sight, or agreeable touch, such as of nice robes. Thus, when walking by a beautiful sunset, for instance, he doesn't merely experience it or come into contact with it with complete neutrality, but he might experience it as pleasant. Thus there is the distinction between 1 and 2. While we want to say the Arahant is sensitive to pleasure in some sense, I don't think we want to affirm that they are sensitive to anything like the pleasure that the ordinary person would experience when indulging in their senses. So, the distinction between 2 and 3. Moreover, that pleasure of the ordinary person seems to be connected with craving though not identical to it. Maybe it is a mode or property or function of craving, or just the relief therefrom. So, 3 and 4.
 
-I am inclined not to make any commitment about whether 2 is intrinsic or extrinsic, though it seems a strictly intrinsic view is difficult to maintain, while a view that it is mixed is more plausible. 
+I am inclined not to make any commitment about whether 2 is intrinsic or extrinsic, though it seems a strictly intrinsic view is difficult to maintain, while a view that it is mixed is more plausible.
 
 It seems further divisions are necessary:
 
@@ -41,4 +41,4 @@ It seems further divisions are necessary:
 6. Sensual craving
 
  -->
- 
+

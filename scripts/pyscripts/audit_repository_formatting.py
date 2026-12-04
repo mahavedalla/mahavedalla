@@ -228,6 +228,18 @@ def inspect_front_matter(lines, issues):
     return values, closing_index
 
 
+def inspect_trailing_whitespace(lines, issues):
+    """Flag every line ending in one or more spaces or tabs."""
+    for line_number, line in enumerate(lines, start=1):
+        if re.search(r"[ \t]+$", line):
+            add_issue(
+                issues,
+                "Whitespace",
+                "OBJECTIVE",
+                f"Trailing whitespace on line {line_number}.",
+            )
+
+
 def inspect_body(lines, body_start, values, issues):
     """Inspect the body structure without examining bibliography or notes content."""
     if body_start is None:
@@ -270,12 +282,14 @@ def inspect_body(lines, body_start, values, issues):
     else:
         heading_text = first_line[2:].strip()
 
-        if first_index != 0:
+        # The standard scaffold has exactly one blank line between
+        # the closing YAML delimiter and the question heading.
+        if first_index != 1 or not body or body[0] != "":
             add_issue(
                 issues,
                 "Body structure",
                 "OBJECTIVE",
-                "Unexpected blank lines precede the question heading.",
+                "The question heading must be preceded by exactly one blank line after the closing YAML delimiter.",
             )
 
         if first_index + 1 >= len(body) or body[first_index + 1] != "":
@@ -362,7 +376,7 @@ def inspect_body(lines, body_start, values, issues):
 
     exact_opener_indices = [
         index for index, line in enumerate(body)
-        if line == "<!-- "
+        if line == "<!--"
     ]
 
     if not exact_opener_indices:
@@ -370,7 +384,7 @@ def inspect_body(lines, body_start, values, issues):
             issues,
             "Body structure",
             "OBJECTIVE",
-            "Missing exact comment opener '<!-- ' (including its trailing space).",
+            "Missing exact comment opener '<!--'.",
         )
 
     if len(opener_indices) > 1:
@@ -450,30 +464,27 @@ def inspect_body(lines, body_start, values, issues):
                     "Comment opener is not followed by a blank line.",
                 )
 
-            blank_lines_before_close = closing - notes - 1
+            notes_content = body[notes + 1:closing]
+            has_notes_content = any(line.strip() for line in notes_content)
 
-            if blank_lines_before_close != 2:
-                add_issue(
-                    issues,
-                    "Body structure",
-                    "OBJECTIVE",
-                    "There must be exactly two blank lines between Notes: and -->.",
-                )
+            # The empty Notes scaffold has exactly three blank lines
+            # between the Notes: label and the closing comment marker.
+            # Once notes are populated, their length and internal spacing
+            # are unrestricted by this scaffold check.
+            if not has_notes_content:
+                blank_lines_before_close = len(notes_content)
 
-    # Trailing whitespace is prohibited except for the intentional
-    # single trailing space in the exact comment opener.
-    for index, line in enumerate(lines):
-        if line.endswith((" ", "\t")):
-            if line == "<!-- ":
-                continue
-
-            add_issue(
-                issues,
-                "Whitespace",
-                "OBJECTIVE",
-                f"Trailing whitespace on line {index + 1}.",
-            )
-
+                if blank_lines_before_close != 3:
+                    add_issue(
+                        issues,
+                        "Body structure",
+                        "OBJECTIVE",
+                        (
+                            "An empty Notes section must contain exactly "
+                            "three blank lines between Notes: and -->; "
+                            f"found {blank_lines_before_close}."
+                        ),
+                    )
 
 def inspect_filename(path, issues):
     name = path.name
@@ -618,6 +629,7 @@ def inspect_question_file(path):
     lines = content.splitlines()
 
     values, closing_index = inspect_front_matter(lines, issues)
+    inspect_trailing_whitespace(lines, issues)
 
     body_start = closing_index + 1 if closing_index is not None else None
 

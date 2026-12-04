@@ -28,7 +28,7 @@ Famous exchange between King Pasenadi and Mallika. Also SN 1.13.
 
 "natthi attasamaṃ pemaṃ" (SN 1.13)
 
-As much as one might be inclined to regard these statements as tacit endorsements of self-love, one might think the statements are merely descriptive, not evaluative. 
+As much as one might be inclined to regard these statements as tacit endorsements of self-love, one might think the statements are merely descriptive, not evaluative.
 
 "natthi puttasamaṃ pemaṃ" (SN 1.13)
 

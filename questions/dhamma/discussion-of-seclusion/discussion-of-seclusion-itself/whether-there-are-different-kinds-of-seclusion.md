@@ -40,6 +40,6 @@ Below are very tentative definitions:
 
 5. Accessibility: The practical ease or difficulty with which another person can reach the secluded person’s location. It includes distance, terrain, infrastructure, transport, navigability, and the physical effort required. Normative permission to enter is a separate matter.
 
-These are not intended to be mutually exclusive and exhaustive. 
+These are not intended to be mutually exclusive and exhaustive.
 
 -->

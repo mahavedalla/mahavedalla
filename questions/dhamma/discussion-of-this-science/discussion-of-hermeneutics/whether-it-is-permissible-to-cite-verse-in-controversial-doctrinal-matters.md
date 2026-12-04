@@ -16,12 +16,12 @@ Draft: true
 
 ## Bibliography
 
-1. Brahmāli, B. (2009). What the Nikayas Say and Do not Say about Nibbana. Buddhist Studies Review, 26(1), 33-66. 
+1. Brahmāli, B. (2009). What the Nikayas Say and Do not Say about Nibbana. Buddhist Studies Review, 26(1), 33-66.
 https://wiswo.org/books/_resources/book-downloads/niknib/niknib2009.pdf
 
 2. The Limits of Description : Not-self Revisited | dhammatalks.org. (2025). Dhammatalks.org. https://www.dhammatalks.org/books/uncollected/NotSelfRevisited.html
 
-3. Bodhi, B. (2017). Anattā as Strategy and Ontology. In Investigating the Dhamma: A Collection of Papers. Pariyatti Publishing. 
+3. Bodhi, B. (2017). Anattā as Strategy and Ontology. In Investigating the Dhamma: A Collection of Papers. Pariyatti Publishing.
 https://buddhistuniversity.net/content/excerpts/anatta-as-ontology_bodhi
 
 ## Further Reading

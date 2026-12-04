@@ -1,6 +1,6 @@
 ---
 Question: Whether faith is propositional?
-Category: Saddhā    
+Category: Saddhā
 Tags: faith; propositional
 Sutta References: AN 10.11
 Date Entered: 07-12-2025

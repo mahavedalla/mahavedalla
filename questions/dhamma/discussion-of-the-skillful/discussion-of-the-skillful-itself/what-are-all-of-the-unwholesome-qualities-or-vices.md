@@ -24,7 +24,7 @@ AN 10.77
 dhaṃsī
 pagabbho
 tintiṇo
-mahagghaso 
+mahagghaso
 luddo
 akāruṇiko
 dubbalo
@@ -58,9 +58,9 @@ saṅgaṇikārāmo
 
 AN 10.87
 khaḷuṅka
-sāṭheyyāni 
-kūṭeyyāni 
-jimheyyāni 
+sāṭheyyāni
+kūṭeyyāni
+jimheyyāni
 vaṅkeyyāni
 
 10.88
@@ -71,7 +71,7 @@ thambhassa
 sārambha
 māna
 atimāna
-mada 
+mada
 pamāda
 
  -->

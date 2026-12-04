@@ -21,6 +21,6 @@ Draft: true
 Notes:
 
 DHP 395: "paṃsukūladharaṃ jantuṃ, kisaṃ dhamanisanthataṃ, ekaṃ vanasmiṃ jhāyantaṃ, tamahaṃ brūmi brāhmaṇaṃ."
- 
+
 
 -->

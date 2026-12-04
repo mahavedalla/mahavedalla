@@ -30,7 +30,7 @@ Doug: "The sutta, as we've seen, that describes Nirvāṇa as...uh....an element
 
 Potential Rejoinder:
 
-For instance, the morning star is just Venus at sunrise, and the evening star is just Venus at sunset. Both references have the same referent—namely, Venus—but they are distinguished by the different positions of Venus relative to the earth, or something like that. Similarly, perhaps the rejoinder would go, the sa-upādisesā Nibbāna-dhātu is just the one Nibbāna-dhātu, but while the aggregates are still intact; and the an-upādisesā Nibbāna-dhātu is the very same Nibbāna-dhātu, but with aggregates once and for all ceased. In other words, the two uses of 'dhātu' in UD (8.1?) are distinguished not by the referent, but by extrinsic relations therewith, or something like that. 
+For instance, the morning star is just Venus at sunrise, and the evening star is just Venus at sunset. Both references have the same referent—namely, Venus—but they are distinguished by the different positions of Venus relative to the earth, or something like that. Similarly, perhaps the rejoinder would go, the sa-upādisesā Nibbāna-dhātu is just the one Nibbāna-dhātu, but while the aggregates are still intact; and the an-upādisesā Nibbāna-dhātu is the very same Nibbāna-dhātu, but with aggregates once and for all ceased. In other words, the two uses of 'dhātu' in UD (8.1?) are distinguished not by the referent, but by extrinsic relations therewith, or something like that.
 
 Further:
 

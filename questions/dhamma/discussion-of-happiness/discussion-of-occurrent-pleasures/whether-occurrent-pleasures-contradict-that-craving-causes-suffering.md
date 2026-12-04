@@ -20,7 +20,7 @@ Draft: true
 
 Notes:
 
-Borrowed from phil/scientific literature. "occurrent pleasure" here is one that arises seemingly without prior craving. E.g., I experience something sensually pleasurable that I had never experienced before nor knew about. 
+Borrowed from phil/scientific literature. "occurrent pleasure" here is one that arises seemingly without prior craving. E.g., I experience something sensually pleasurable that I had never experienced before nor knew about.
 
 If part of the claim is that most of the pleasure of sensuality is a negative reinforcement pleasure (a pleasure of relief from craving), then it might seem like occurrent pleasures challenge this, since, if they exist, there was no prior craving for the object. Moreover, it seems plausible that some occurrent pleasures are clearly sensual, not mere pleasant feeling.
 

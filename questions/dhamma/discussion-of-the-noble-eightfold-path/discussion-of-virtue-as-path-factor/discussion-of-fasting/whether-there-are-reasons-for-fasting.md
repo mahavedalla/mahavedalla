@@ -50,9 +50,9 @@ Monks, even though that monk, having eaten that alms, having dispelled hunger an
 
 ## 2. Physical reasons for fasting
 
-The second family of reasons for fasting concern physical health. Albeit less noble, fasting can improve the health and vitality of one fit to undertake it. The Buddha himself describes three different physical reasons for undertaking a regular practice of fasting: 
+The second family of reasons for fasting concern physical health. Albeit less noble, fasting can improve the health and vitality of one fit to undertake it. The Buddha himself describes three different physical reasons for undertaking a regular practice of fasting:
 1. Improved immunity to illness
-2. Greater lightness of body 
+2. Greater lightness of body
 3. Increased energy
 
 ## 3. Practical

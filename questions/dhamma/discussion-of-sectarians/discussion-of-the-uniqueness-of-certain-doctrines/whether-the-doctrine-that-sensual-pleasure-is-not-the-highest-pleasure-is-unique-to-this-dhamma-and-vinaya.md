@@ -42,7 +42,7 @@ Judaism:
 
 Islam:
 1. Al Ghazali
-2. 
+2.
 
 Manicheism:
 

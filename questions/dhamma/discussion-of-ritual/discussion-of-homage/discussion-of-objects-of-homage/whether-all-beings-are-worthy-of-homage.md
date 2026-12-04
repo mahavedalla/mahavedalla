@@ -25,6 +25,6 @@ Notes:
 One might be inclined to think that the question is not to be answered categorically, but analytically, following the above quotation, taking "añjali-karaṇīyo" to be more or less equivalent to "worthy of homage": namely, something like, whatever beings are endowed with virtue, concentration, and discernment, are worthy of homage, and whatever are not, etc.
 
 The question does call for clarity about what homage is: is it mere physical gestures of respect, like material offerings and prostration, or is it a mental or cardiological attitude?
- 
+
 
 -->

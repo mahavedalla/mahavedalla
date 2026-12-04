@@ -1,801 +1,28 @@
 # Trailing Whitespace Audit and Repair
 
-- Mode: **SAMPLE APPLICATION**
+- Mode: **READ-ONLY**
 - Directory scanned: `questions`
 - Markdown files scanned: 2341
 
 ## Summary
 
-- Files with trailing whitespace: 83
-- Files with repairable whitespace: 80
-- Files containing only preserved double spaces: 3
-- Files without trailing whitespace: 2258
+- Files with trailing whitespace: 0
+- Files with repairable whitespace: 0
+- Files containing only preserved double spaces: 0
+- Files without trailing whitespace: 2341
 - Files with errors: 0
-- Lines with trailing whitespace: 188
-- Repairable trailing-whitespace lines: 184
-- Double-space lines preserved for manual review: 4
-- Blank lines with whitespace: 15
-- Possible intentional Markdown line breaks: 4
+- Lines with trailing whitespace: 0
+- Repairable trailing-whitespace lines: 0
+- Double-space lines preserved for manual review: 0
+- Blank lines with whitespace: 0
+- Possible intentional Markdown line breaks: 0
 - Lines with trailing tabs: 0
-- Files successfully repaired: 3
+- Files successfully repaired: 0
 - Repair errors: 0
-
-## Backup
-
-- Backup location: `backups/questions_backup_20261204_214115_998149`
-- Files backed up and verified: 2343
-- Verification: successful
 
 ## Files Requiring Repair or Review
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-still-strives-even-after-attaining-arahantship.md`
-
-- Status: REPAIRED
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-delight.md`
-
-- Status: REPAIRED
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 21 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-acts-of-the-buddha/whether-a-buddha-can-physically-strike-a-living-being.md`
-
-- Status: REPAIRED
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-a-question.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 25 | Trailing space | 1 (space) | Remove |
-| 27 | Trailing space | 1 (space) | Remove |
-| 29 | Trailing space | 1 (space) | Remove |
-| 31 | Trailing space | 1 (space) | Remove |
-| 34 | Trailing space | 1 (space) | Remove |
-| 36 | Trailing space | 1 (space) | Remove |
-| 38 | Trailing space | 1 (space) | Remove |
-| 46 | Trailing space | 1 (space) | Remove |
-| 54 | Trailing space | 1 (space) | Remove |
-| 62 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-ever-nap.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-| 26 | Whitespace on blank line | 1 (space) | Remove |
-| 31 | Trailing space | 1 (space) | Remove |
-| 32 | Trailing space | 1 (space) | Remove |
-| 33 | Whitespace on blank line | 1 (space) | Remove |
-| 34 | Trailing space | 1 (space) | Remove |
-| 35 | Trailing space | 1 (space) | Remove |
-| 36 | Trailing space | 1 (space) | Remove |
-| 37 | Trailing space | 1 (space) | Remove |
-| 38 | Trailing space | 1 (space) | Remove |
-| 39 | Trailing space | 1 (space) | Remove |
-| 42 | Trailing space | 1 (space) | Remove |
-| 43 | Trailing space | 1 (space) | Remove |
-| 49 | Trailing space | 1 (space) | Remove |
-| 70 | Whitespace on blank line | 1 (space) | Remove |
-| 75 | Trailing space | 1 (space) | Remove |
-| 77 | Whitespace on blank line | 1 (space) | Remove |
-| 84 | Trailing space | 1 (space) | Remove |
-| 85 | Trailing space | 1 (space) | Remove |
-| 87 | Trailing space | 1 (space) | Remove |
-| 88 | Trailing space | 1 (space) | Remove |
-| 89 | Trailing space | 1 (space) | Remove |
-| 92 | Trailing space | 1 (space) | Remove |
-| 94 | Trailing space | 1 (space) | Remove |
-| 95 | Trailing space | 1 (space) | Remove |
-| 96 | Trailing space | 1 (space) | Remove |
-| 99 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-is-identical-to-nibbana.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 39 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-unqualified.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 27 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-hair/whether-there-are-reasons-for-shaving-the-head.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 5 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-occurrent-pleasures-contradict-that-craving-causes-suffering.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-there-are-occurrent-pleasures.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-knowledge-and-vision-is-superior-to-samadhi.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 4 | Trailing space | 1 (space) | Remove |
-| 8 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-beneficial-without-respect-to-individual-awakening.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-expedient.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 15 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-practically-necessary.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 24 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-learning.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 6 | Whitespace on blank line | 1 (space) | Remove |
-| 26 | Trailing space | 1 (space) | Remove |
-| 45 | Trailing space | 1 (space) | Remove |
-| 51 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-much-learning.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 19 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-liberation/discussion-of-the-attributes-of-liberation/whether-liberation-is-conditioned.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 27 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-a-defilement.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-love/discussion-of-particular-forms-of-love/whether-self-love-is-a-defilement.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 31 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-stress-and-suffering-are-an-effect-of-love.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-doctrines-of-nibbana/discussion-of-unconditionalism/whether-references-to-nibbana-as-a-dhatu-is-evidence-for-unconditionalism.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 33 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-vimutti-is-identical-to-nibbana.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/whether-it-is-permissible-to-commemorate-the-dead-with-material-goods.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 2 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-all-beings-are-worthy-of-homage.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 28 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-impersonal-things-themselves-such-as-skillful-qualities-or-liberation-can-be-paid-homage-to.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 40 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-there-are-different-kinds-of-seclusion.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 43 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-there-are-prerequisites-for-living-in-seclusion.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 38 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-outsiders-can-attain-nibbana.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 31 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-the-doctrine-that-sensual-pleasure-is-not-the-highest-pleasure-is-unique-to-this-dhamma-and-vinaya.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 45 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-sentient-life/whether-all-life-is-precious.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-the-object-of-violation-of-the-seventh-precept/whether-the-seventh-precept-only-prohibits-public-entertainment.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 27 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-sixth-precept/whether-there-are-reasons-for-observing-the-sixth-precept.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 47 | Trailing space | 1 (space) | Remove |
-| 48 | Trailing space | 1 (space) | Remove |
-| 49 | Trailing space | 1 (space) | Remove |
-| 50 | Trailing space | 1 (space) | Remove |
-| 51 | Trailing space | 1 (space) | Remove |
-| 52 | Trailing space | 1 (space) | Remove |
-| 53 | Trailing space | 1 (space) | Remove |
-| 54 | Trailing space | 1 (space) | Remove |
-| 59 | Trailing space | 1 (space) | Remove |
-| 70 | Trailing space | 1 (space) | Remove |
-| 73 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-objects/what-are-all-the-meditation-objects-described-in-the-canon.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 41 | Trailing space | 1 (space) | Remove |
-| 55 | Trailing space | 1 (space) | Remove |
-| 62 | Trailing space | 1 (space) | Remove |
-| 68 | Trailing space | 1 (space) | Remove |
-| 71 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-effects-of-metta/whether-the-practice-of-metta-is-beneficial.md`
-
-- Status: REQUIRES MANUAL REVIEW
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 41 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-path-involves-bodily-development.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-the-observance-of-the-thirteen-dhutanga-is-necessary-for-the-attainment-arahatta.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 37 | Trailing space | 1 (space) | Remove |
-| 43 | Trailing space | 1 (space) | Remove |
-| 61 | Trailing space | 1 (space) | Remove |
-| 63 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-fasting/whether-there-are-reasons-for-fasting.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 53 | Trailing space | 1 (space) | Remove |
-| 55 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/whether-a-monastic-should-be-slender.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 24 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-the-optimal-state-for-the-pursuit-of-the-noble-search.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 25 | Trailing space | 1 (space) | Remove |
-| 31 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-distinct-kinds-of-right-view.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 47 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-multiple-levels-of-right-view.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 40 | Whitespace on blank line | 1 (space) | Remove |
-| 44 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-life-is-suffering.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 31 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-suffering-is-caused-by-oneself.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-sorrow-is-an-appropriate-response-to-the-suffering-of-others.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-is-essential-to-conscience-and-compunction.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 25 | Trailing space | 1 (space) | Remove |
-| 27 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/what-is-wisdom.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 19 | Trailing space | 1 (space) | Remove |
-| 31 | Trailing space | 1 (space) | Remove |
-| 48 | Whitespace on blank line | 1 (space) | Remove |
-| 49 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-propositional.md`
-
-- Status: REQUIRES MANUAL REVIEW
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 3 | Possible intentional Markdown line break | 4 (spacespacespacespace) | PRESERVED — manual review |
-
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-all-of-the-unwholesome-qualities-or-vices.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 27 | Trailing space | 1 (space) | Remove |
-| 61 | Trailing space | 1 (space) | Remove |
-| 62 | Trailing space | 1 (space) | Remove |
-| 63 | Trailing space | 1 (space) | Remove |
-| 74 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-abhijjha.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 17 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-expedient-to-the-abandonment-of-all-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-necessary-for-the-abandonment-of-all-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 37 | Trailing space | 1 (space) | Remove |
-| 61 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-are-the-highest-pleasure.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-| 25 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-it-is-necessary-to-claim-that-stress-and-suffering-are-essential-to-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-sensual-pleasures-on-the-part-of-lay-people-is-an-objection-to-the-doctrine-of-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 24 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-there-is-a-trade-off-between-sensual-pleasure-and-the-stress-and-suffering-of-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-| 27 | Trailing space | 1 (space) | Remove |
-| 29 | Trailing space | 1 (space) | Remove |
-| 31 | Trailing space | 1 (space) | Remove |
-| 33 | Trailing space | 1 (space) | Remove |
-| 47 | Trailing space | 1 (space) | Remove |
-| 48 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-once-craving-is-abandoned-some-sensual-pleasures-actually-appear-unpleasant.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 27 | Trailing space | 1 (space) | Remove |
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-abandonment-of-craving-is-repressive.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-renunciation-of-sensual-pleasures-is-life-negating.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-a-scientific-claim.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desirelessness/whether-in-the-absence-of-all-desires-there-is-any-happiness.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 33 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-objections-to-the-doctrine-of-desire/whether-there-is-a-paradox-of-desire.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 30 | Trailing space | 1 (space) | Remove |
-| 32 | Trailing space | 1 (space) | Remove |
-| 34 | Trailing space | 1 (space) | Remove |
-| 50 | Trailing space | 1 (space) | Remove |
-| 52 | Trailing space | 1 (space) | Remove |
-| 62 | Trailing space | 1 (space) | Remove |
-| 66 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
-| 81 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-abstinence-from-sensuality/whether-sensuality-is-to-be-renounced.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 31 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-immoral-conduct-is-a-drawback-of-sensual-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-sensual-craving-has-drawbacks.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 30 | Trailing space | 1 (space) | Remove |
-| 42 | Trailing space | 1 (space) | Remove |
-| 44 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-stress-and-suffering-is-a-drawback-of-sensual-craving.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 72 | Trailing space | 1 (space) | Remove |
-| 79 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-there-are-methods-by-which-the-drawbacks-of-sensuality-can-be-known.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-drawbacks-of-sensual-stimulation/whether-sensual-stimulation-is-the-fetter.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-all-sensual-stimulation-is-not-to-be-cultivated.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 30 | Trailing space | 1 (space) | Remove |
-| 32 | Trailing space | 1 (space) | Remove |
-| 44 | Whitespace on blank line | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-it-is-permissible-to-enjoy-some-sensual-pleasures.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 22 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-there-is-any-pleasure-in-the-absence-of-sensual-pleasure.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-the-renunciation-of-sensual-pleasures-is-a-loss.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-| 29 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-knowledge-of-the-defilements/whether-the-defilements-are-to-be-understood.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 8 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-entrants-into-heaven/whether-outsiders-can-enter-heaven.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 35 | Trailing space | 1 (space) | Remove |
-| 42 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-it-is-permissible-to-cite-verse-in-controversial-doctrinal-matters.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 19 | Trailing space | 1 (space) | Remove |
-| 24 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-logic/whether-logic-is-appropriately-applied-to-doctrine.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-status-of-the-science/whether-higher-doctrine-is-nobler-than-other-sciences.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 23 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-commentarial.md`
-
-- Status: REQUIRES MANUAL REVIEW
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 25 | Possible intentional Markdown line break | 2 (spacespace) | PRESERVED — manual review |
-
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-suitability-of-debate/whether-debate-is-appropriate-to-doctrinal-study.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 33 | Trailing space | 1 (space) | Remove |
-| 47 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/discussion-of-wealth/whether-acceptance-of-gold-and-silver-is-unbecoming-of-a-bhikkhu.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 25 | Trailing space | 1 (space) | Remove |
-| 26 | Trailing space | 1 (space) | Remove |
-| 35 | Trailing space | 1 (space) | Remove |
-
-### `questions/dhamma/sort/whether-it-is-permissible-to-renounce-social-affairs.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 29 | Trailing space | 1 (space) | Remove |
-| 53 | Trailing space | 1 (space) | Remove |
-
-### `questions/vinaya/discussion-of-the-eight-precepts/what-is-the-purpose-of-observing-the-sixth-precept.md`
-
-- Status: REQUIRES REPAIR
-
-| Line | Finding | Trailing characters | Action |
-|---:|---|---|---|
-| 44 | Trailing space | 1 (space) | Remove |
-| 45 | Trailing space | 1 (space) | Remove |
-| 46 | Trailing space | 1 (space) | Remove |
-| 47 | Trailing space | 1 (space) | Remove |
-| 48 | Trailing space | 1 (space) | Remove |
-| 49 | Trailing space | 1 (space) | Remove |
-| 50 | Trailing space | 1 (space) | Remove |
-| 51 | Trailing space | 1 (space) | Remove |
-| 58 | Trailing space | 1 (space) | Remove |
-| 69 | Trailing space | 1 (space) | Remove |
-| 74 | Whitespace on blank line | 1 (space) | Remove |
+No files with trailing whitespace were found.
 
 ## Files Already Conforming
 
@@ -945,6 +172,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-has-motivations.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-has-preferences.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-has-values.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-habits-of-the-arahant/whether-an-arahant-still-strives-even-after-attaining-arahantship.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant-still-has-right-view.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahants-knowledge-vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-arahantship-is-empircally-verifiable-by-scientific-means.md`
@@ -981,6 +209,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/whether-a-living-arahant-is-subject-to-kamma.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/whether-an-arahant-can-be-conceptually-confused.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/whether-an-arahant-can-be-mentally-displeased.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-delight.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-experience-goosebumps-from-fear.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-experience-sexual-desire-in-any-respect.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-two/whether-an-arahant-can-experience-the-five-hindrances.md`
@@ -1006,6 +235,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/whether-a-buddha-is-necessary-for-our-enlightenment.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/whether-a-fully-awakened-one-necessarily-teaches.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/whether-buddhahood-can-be-foreknown.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-acts-of-the-buddha/whether-a-buddha-can-physically-strike-a-living-being.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-acts-of-the-buddha/whether-the-buddha-abided-in-the-world.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-acts-of-the-buddha/whether-the-buddhas-claims-to-attainment-were-conceited.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-bodhisatta/did-the-buddha-ever-listen-to-music.md`
@@ -1042,6 +272,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/was-the-buddha-the-best-of-all-beings.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-appointed-a-successor.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-could-contact-living-beings.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-a-question.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-is-included-in-the-sangha.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-is-worthy-of-homage-respect-and-veneration.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-is-worthy-of-worship.md`
@@ -1053,6 +284,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-eat-honey.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-eat-one-meal-a-day.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-ever-become-sick.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-ever-nap.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/how-tall-was-the-buddha.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddha-experienced-physical-ailments.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddhas-body-was-an-emanation.md`
@@ -1078,6 +310,7 @@
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-relationships/discussion-of-the-buddhas-relations-to-disciples/whether-disciples-are-children-of-the-buddha.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-relationships/whether-it-is-suitable-for-a-lay-person-to-attend-to-a-buddha.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-called-blessed-because-of-his-awakening.md`
+- `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-one/did-the-buddha-endorse-property-rights.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-one/did-the-buddha-ever-encourage-sensuality.md`
 - `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-one/did-the-buddha-praise-all-meditation.md`
@@ -1178,6 +411,7 @@
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-attributes-of-dispassion/whether-dispassion-is-depression.md`
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-attributes-of-dispassion/whether-dispassion-is-reversible-or-can-be-lost.md`
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-is-identical-to-equanimity.md`
+- `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-is-identical-to-nibbana.md`
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-pertains-only-to-passion-or-other-defilements.md`
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-ontology-of-dispassion/whether-dispassion-is-a-positive-phenomenon.md`
 - `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-ontology-of-dispassion/whether-dispassion-is-a-property-of-nibbana.md`
@@ -1223,6 +457,7 @@
 - `questions/dhamma/discussion-of-fetters/whether-the-three-lower-fetters-are-abandoned-incrementally.md`
 - `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-bodily.md`
 - `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-conceit.md`
+- `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-unqualified.md`
 - `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-limits-opportunities-to-practice-generosity.md`
 - `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-one-should-never-associate-with-fools.md`
 - `questions/dhamma/discussion-of-friendship/discussion-of-friendship-itself/whether-relationships-are-a-good.md`
@@ -1244,6 +479,7 @@
 - `questions/dhamma/discussion-of-government/discussion-of-the-morality-of-government/whether-all-forms-of-government-are-equal-before-the-dhamma.md`
 - `questions/dhamma/discussion-of-government/discussion-of-the-morality-of-government/whether-the-state-or-government-is-compatible-with-the-dhamma.md`
 - `questions/dhamma/discussion-of-government/discussion-of-the-morality-of-government/whether-the-states-usage-of-coercion-is-compatible-with-the-precepts-of-non-violence.md`
+- `questions/dhamma/discussion-of-hair/whether-there-are-reasons-for-shaving-the-head.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-approaches-to-happiness/whether-the-perpetual-fulfillment-of-desire-is-equal-to-the-abandonment-of-desire-as-regards-happiness.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-itself-part-one/whether-any-conditioned-good-constitutes-true-happiness.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-itself-part-one/whether-happiness-consists-in-bodily-goods.md`
@@ -1262,6 +498,8 @@
 - `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-all-beings-desire-happiness-intrinsically.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma-vinaya.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-the-buddha-disapproved-of-all-pleasure.md`
+- `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-occurrent-pleasures-contradict-that-craving-causes-suffering.md`
+- `questions/dhamma/discussion-of-happiness/discussion-of-occurrent-pleasures/whether-there-are-occurrent-pleasures.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-particular-pleasures/whether-sensual-craving-partly-fabricates-the-pleasure-of-sensuality.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-particular-pleasures/whether-the-pleasure-of-jhana-surpasses-divine-pleasure.md`
 - `questions/dhamma/discussion-of-happiness/discussion-of-particular-pleasures/whether-the-pleasure-of-jhana-surpasses-sensual-pleasure.md`
@@ -1319,6 +557,7 @@
 - `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-direct-knowledge-is-identical-to-knowledge-and-vision.md`
 - `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-direct-knowledge-is-intuitive.md`
 - `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-direct-knowledge-is-perceptual.md`
+- `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-knowledge-and-vision-is-superior-to-samadhi.md`
 - `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-one-can-have-direct-knowledge-of-anothers-mind.md`
 - `questions/dhamma/discussion-of-knowledge/discussion-of-knowledge-in-relation-to-other-qualities/whether-there-is-ever-any-conflict-between-knowledge-and-happiness.md`
 - `questions/dhamma/discussion-of-knowledge/discussion-of-knowledge-itself/whether-knowledge-is-a-mode-of-the-intellect-or-mind.md`
@@ -1364,8 +603,13 @@
 - `questions/dhamma/discussion-of-learning/discussion-of-interdisciplinary-learning/whether-non-dhamma-learning-can-be-justified.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learners/whether-eventually-one-exhausts-all-to-be-learned-or-there-always-remains-more-to-learn.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learners/whether-there-is-a-term-for-a-scholar.md`
+- `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-beneficial-without-respect-to-individual-awakening.md`
+- `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-expedient.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-intellectual.md`
+- `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-practically-necessary.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-should-be-enjoyed.md`
+- `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-learning.md`
+- `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-much-learning.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/whether-learning-includes-analysis.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-divisions-of-learning/whether-bahussuta-and-pariyatti-are-identical.md`
 - `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-effects-of-learning/whether-learning-is-directly-conducive-to-nibbana.md`
@@ -1403,6 +647,7 @@
 - `questions/dhamma/discussion-of-liberation/discussion-of-liberation-itself/whether-vimutti-is-from-the-defilements.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-partial-liberation/whether-partial-liberation-is-possible.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-partial-liberation/whether-partial-liberation-is-reversible.md`
+- `questions/dhamma/discussion-of-liberation/discussion-of-the-attributes-of-liberation/whether-liberation-is-conditioned.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-the-attributes-of-liberation/whether-liberation-is-reversible.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-the-divisions-of-liberation/what-are-the-kinds-of-deliverance-vimutti.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-the-divisions-of-liberation/whether-there-is-a-distinction-between-liberation-and-the-attainment-of-liberation.md`
@@ -1411,6 +656,7 @@
 - `questions/dhamma/discussion-of-liberation/discussion-of-the-knowledge-of-liberation/whether-liberation-is-knowledge.md`
 - `questions/dhamma/discussion-of-liberation/discussion-of-those-liberated/whether-liberation-is-different-among-the-liberated.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-for-another-is-largely-love-for-pleasant-feelings-induced-by-another.md`
+- `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-a-defilement.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-bodily.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-fundamentally-stressful.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-identical-to-or-a-form-of-metta.md`
@@ -1418,6 +664,7 @@
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-one-or-many.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-subjective-or-must-pertain-to-a-subject.md`
 - `questions/dhamma/discussion-of-love/discussion-of-love-itself/whether-love-is-to-be-abandoned.md`
+- `questions/dhamma/discussion-of-love/discussion-of-particular-forms-of-love/whether-self-love-is-a-defilement.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-attributes-of-love/whether-love-is-pleasant.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-causes-of-love/whether-knowledge-is-a-cause-of-love.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-causes-of-love/whether-likeness-is-a-cause-of-love.md`
@@ -1433,6 +680,7 @@
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-hatred-is-an-effect-of-love.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-love-is-the-cause-of-all-the-lover-does.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-rivalry-is-an-effect-of-love.md`
+- `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-on-the-lover/whether-stress-and-suffering-are-an-effect-of-love.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-outside-the-lover/whether-discord-between-lover-and-beloved-is-an-effect-of-love.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-outside-the-lover/whether-discord-between-lover-and-those-outside-of-the-loving-relationship-is-an-effect-of-love.md`
 - `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-outside-the-lover/whether-love-is-unitive-or-union-is-an-effect-of-love.md`
@@ -1477,6 +725,7 @@
 - `questions/dhamma/discussion-of-mental-illness/whether-victims-of-severe-mental-illnesses-should-meditate.md`
 - `questions/dhamma/discussion-of-mistakes/what-is-the-proper-way-to-respond-to-mistakes.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-doctrines-of-nibbana/discussion-of-the-divisions-of-doctrines-of-nibbana/whether-doctrines-of-nibbana-are-aptly-divided-into-inflationary-deflationary-and-apophatic.md`
+- `questions/dhamma/discussion-of-nibbana/discussion-of-doctrines-of-nibbana/discussion-of-unconditionalism/whether-references-to-nibbana-as-a-dhatu-is-evidence-for-unconditionalism.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-as-an-end/what-is-the-purpose-of-nibbana.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-as-an-end/whether-nibbana-has-an-end.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-as-an-end/whether-nibbana-is-the-foremost-and-ultimate-end.md`
@@ -1502,6 +751,7 @@
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-destruction-of-the-defilements-is-conditioned.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-dhamma-is-the-same-as-nibbana.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-the-signless-liberation-is-nibbana.md`
+- `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-in-relation-to-other-qualities-part-two/whether-vimutti-is-identical-to-nibbana.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/is-nibbana-a-mere-absence.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/is-nibbana-a-substance.md`
 - `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/what-is-nibbana.md`
@@ -1773,12 +1023,15 @@
 - `questions/dhamma/discussion-of-resort/whether-it-is-impermissible-to-refrain-from-resorting-to-certain-places-because-this-limits-opportunities-to-practice-generosity.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-customs-regarding-dhamma-talks/was-it-appropriate-to-listen-to-the-buddhas-dhamma-on-a-high-seat.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/is-it-appropriate-for-a-monk-to-die-in-an-inhabited-area.md`
+- `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/whether-it-is-permissible-to-commemorate-the-dead-with-material-goods.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/whether-it-is-permissible-to-dedicate-acts-of-merit-to-the-deceased.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-devotion/whether-devotion-is-encouraged.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-devotion/whether-devotion-is-necessary.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-divine-rituals/whether-the-buddha-made-offerings-to-gods.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-homage-itself/whether-paying-homage-is-holy.md`
+- `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-all-beings-are-worthy-of-homage.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-arahants-besides-the-buddha-are-worthy-of-homage.md`
+- `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-impersonal-things-themselves-such-as-skillful-qualities-or-liberation-can-be-paid-homage-to.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-in-paying-homage-the-being-worthy-of-homage-or-their-qualities-are-paid-homage-to.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-it-is-permissible-to-pay-homage-to-a-form.md`
 - `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-one-who-has-attained-parinibbana-can-even-be-paid-homage-to.md`
@@ -1840,6 +1093,7 @@
 - `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-seclusion-can-be-an-expression-of-love-for-all-beings.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-seclusion-is-a-good-in-itself.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-seclusion-is-unnatural.md`
+- `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-there-are-different-kinds-of-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-danger-of-seclusion/whether-there-are-dangers-in-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-effects-of-seclusion/whether-madness-is-an-effect-of-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-effects-of-seclusion/whether-seclusion-conduces-to-concord.md`
@@ -1851,6 +1105,7 @@
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-not-being-able-to-find-a-suitable-co-resident-is-grounds-for-living-in-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-stream-entry-is-necessary-for-living-in-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-the-abandonment-of-the-hindrances-is-necessary-for-living-in-seclusion.md`
+- `questions/dhamma/discussion-of-seclusion/discussion-of-the-prerequisites-for-seclusion/whether-there-are-prerequisites-for-living-in-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/what-is-the-purpose-of-seclusion.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/whether-seclusion-has-a-purpose.md`
 - `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/whether-the-company-of-others-has-drawbacks.md`
@@ -1858,6 +1113,7 @@
 - `questions/dhamma/discussion-of-sectarians/discussion-of-sectarian-doctrines/whether-if-god-existed-buddhist-disciples-would-go-to-hell-or-heaven.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-sectarian-doctrines/whether-there-is-a-foremost-doctrine-among-other-sects.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-an-outsider-can-possess-mundane-right-view.md`
+- `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-outsiders-can-attain-nibbana.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-outsiders-can-enter-the-attainment-of-cessation.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-the-noble-eightfold-path-could-be-found-among-outsiders.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-the-noble-eightfold-path-is-found-among-outsiders.md`
@@ -1867,6 +1123,7 @@
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-renunciation-is-a-practice-unique-to-this-dhamma-and-vinaya.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-restraint-of-desire-and-indulgence-is-unique-to-this-dhamma-and-vinaya.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-silence-is-a-practice-unique-to-this-dhamma-and-vinaya.md`
+- `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-the-doctrine-that-sensual-pleasure-is-not-the-highest-pleasure-is-unique-to-this-dhamma-and-vinaya.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-the-extent-of-fasting-enjoined-by-the-sixth-precept-is-unique-to-this-dhamma-and-vinaya.md`
 - `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-the-regard-of-lust-greed-and-passion-as-defilements-is-unique-to-this-dhamma-and-vinaya.md`
 - `questions/dhamma/discussion-of-secular-sciences/whether-academic-buddhist-studies-are-of-mundane-benefit-to-the-dispensation.md`
@@ -1874,6 +1131,7 @@
 - `questions/dhamma/discussion-of-secular-sciences/whether-comparative-buddhology-should-not-be-pursued.md`
 - `questions/dhamma/discussion-of-secular-sciences/whether-independent-academic-study-is-incompatible-with-the-holy-life.md`
 - `questions/dhamma/discussion-of-secular-sciences/whether-professorship-is-incompatible-with-the-holy-life.md`
+- `questions/dhamma/discussion-of-sentient-life/whether-all-life-is-precious.md`
 - `questions/dhamma/discussion-of-sexuality/discussion-of-particular-sexual-acts/whether-it-is-worse-to-indulge-lust-with-graphic-sexual-imagery-without-physical-stimulation-or-by-physical-stimulation-alone.md`
 - `questions/dhamma/discussion-of-sexuality/discussion-of-particular-sexual-acts/whether-it-is-worse-to-indulge-temptation-to-lust-by-solitary-masturbation-or-with-another-person.md`
 - `questions/dhamma/discussion-of-sexuality/discussion-of-romance/whether-romantic-relationships-although-ultimately-to-be-abandoned-are-a-necessary-step-to-grow-on-the-path.md`
@@ -2056,6 +1314,7 @@
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-pasture-of-one-observing-the-eight-precepts/whether-it-is-permissible-for-disciples-observing-the-eight-precepts-to-attend-social-events.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-beautification/whether-there-is-a-distinction-between-beautification-and-presentability.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-intention-in-relation-to-the-seventh-precept/whether-the-intention-to-be-entertained-is-necessary-to-violate-the-seventh-precept.md`
+- `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-the-object-of-violation-of-the-seventh-precept/whether-the-seventh-precept-only-prohibits-public-entertainment.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/what-is-prohibited-by-the-seventh-precept.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/whether-a-floral-pocket-square-violates-the-seventh-precept.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/whether-application-of-shampoo-to-the-body-is-prohibited-by-the-seventh-precept.md`
@@ -2073,6 +1332,7 @@
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-two/whether-wearing-a-watch-visibly-such-as-on-the-wrist-or-hanging-from-a-pocket-violates-the-seventh-precept.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-two/whether-wearing-blessed-or-consecrated-religious-bracelets-or-necklaces-violates-the-seventh-precept.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-sixth-precept/whether-illness-is-an-exception-to-the-sixth-precept.md`
+- `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-sixth-precept/whether-there-are-reasons-for-observing-the-sixth-precept.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-third-of-the-eight-precepts/whether-a-brahmacari-may-avoid-women.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-third-of-the-eight-precepts/whether-a-massage-from-a-member-of-the-opposite-sex-violates-brahmacariya.md`
 - `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-third-of-the-eight-precepts/whether-administering-a-massage-to-a-member-of-the-opposite-sex-violates-brahmacariya.md`
@@ -2185,6 +1445,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-the-stages-of-jhana/whether-there-is-an-intermediate-jhana-between-the-first-and-second-jhanas.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-itself/what-is-bhavana.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-itself/whether-meditation-is-a-craft.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-objects/what-are-all-the-meditation-objects-described-in-the-canon.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-objects/whether-meditation-objects-can-be-misused-for-management-of-stress-and-suffering-rather-than-for-uprooting-or-as-a-cure.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-objects/whether-there-are-meditation-themes-for-dispelling-illness.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-meditation-practice-of-meditation-objects/is-it-appropriate-to-take-up-and-put-down-different-themes-of-meditation.md`
@@ -2253,6 +1514,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-attributes-of-metta/whether-metta-is-meritorious.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-causes-of-metta/whether-metta-can-be-cultivated-without-prior-ethical-development.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-causes-of-metta/whether-metta-is-conditioned-by-pleasant-feeling-or-is-independent-of-it.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-effects-of-metta/whether-the-practice-of-metta-is-beneficial.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-object-of-metta/whether-metta-can-be-extended-to-an-arahant.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-object-of-metta/whether-metta-can-be-extended-to-one-who-has-attained-parinibbana.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-object-of-metta/whether-metta-extends-equally-to-all-beings.md`
@@ -2293,6 +1555,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-noble-eightfold-path-is-conditioned.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-noble-eightfold-path-is-linear.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-noble-eightfold-path-is-the-ultimate-end.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-path-involves-bodily-development.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-there-are-separate-meditative-and-intellectual-paths.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-there-are-separate-paths-for-laypeople-and-renunciates.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-there-are-two-paths.md`
@@ -2307,6 +1570,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/discussion-of-asceticism-itself/what-are-the-thirteen-ascetic-practices-dhutanga.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/discussion-of-asceticism-itself/whether-asceticism-consists-in-physical-austerities.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-it-is-necessary-to-eat-one-meal-per-day.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-the-observance-of-the-thirteen-dhutanga-is-necessary-for-the-attainment-arahatta.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-there-is-a-distinction-between-asceticism-and-self-mortification.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-debate/whether-flaws-should-be-sought-in-debate-and-discussion.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-debate/whether-inter-religious-debate-is-permissible.md`
@@ -2314,6 +1578,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-etiquette/whether-yawning-should-be-restrained.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-fasting/whether-abstinence-from-eating-at-the-wrong-time-is-necessary-for-the-attainment-of-nibbana.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-fasting/whether-fasting-is-instrumentally-or-intrinsically-good.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-fasting/whether-there-are-reasons-for-fasting.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-giving/discussion-of-givers/whether-a-donation-made-by-an-immoral-person-is-fruitful.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-giving/discussion-of-giving-itself/what-is-the-ultimate-form-of-generosity.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-giving/discussion-of-giving-itself/whether-generosity-is-identical-to-altruism.md`
@@ -2394,6 +1659,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-it-is-a-bhikkhus-duty-to-teach.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-the-bhikkhus-role-is-as-a-dhamma-scholar.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-the-bhikkhus-role-is-as-a-legal-scholar.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/whether-a-monastic-should-be-slender.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/whether-it-is-permissible-for-monastics-to-use-cell-phones.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/whether-the-potency-of-an-action-is-heightened-by-monkhood.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-moral-agency/whether-animals-are-moral-agents.md`
@@ -2473,7 +1739,9 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-exclusively-for-monastics.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-found-outside-of-the-this-dhamma-vinaya.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-inherently-renunciation-of-something.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-renunciation-is-the-optimal-state-for-the-pursuit-of-the-noble-search.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-seeking-renunciation-is-to-be-adandoned.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-buddha-instructed-to-laity-in-renunciation-nekkhamma.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-renunciation-of-sensuality-is-rationally-acceptable.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-true-renunciation-is-a-mode-of-being-or-state-of-mind.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-true-renunciation-is-in-the-act-of-renunciation.md`
@@ -2485,16 +1753,22 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-supramundane-right-view-supersedes-mundane-right-view.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-the-distinct-kinds-of-right-view-are-hierarchical.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-the-right-view-of-a-trainee-sekha-is-the-same-as-that-of-one-beyond-training-asekha.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-distinct-kinds-of-right-view.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-right-view/whether-there-are-multiple-levels-of-right-view.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-beings-afflicated-by-stress-and-suffering/who-produces-suffering.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-a-reductive-and-precise-definition-of-suffering-is-necessary.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-dukkha-inheres-in-phenomena.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-dukkha-is-existential-anxiety-or-samsaric-existence.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-dukkha-is-relational.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-life-is-suffering.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-samsara-is-suffering.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-suffering-can-have-extrinsic-value.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-suffering-is-caused-by-oneself.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-stress-and-suffering-itself/whether-suffering-is-reductivley-and-precisely-defined-in-the-suttas.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/discussion-of-stress-and-suffering-in-relation-to-virtue/whether-it-is-better-to-suffer-righteously-than-to-rejoice-unrighteously.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-sorrow-is-an-appropriate-response-to-the-suffering-of-others.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-engulfs-all-other-goods.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-is-essential-to-conscience-and-compunction.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-is-necessary-for-the-acquisition-of-virtue.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-suffering-is-necessary-for-the-production-of-greater-goods.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-stess-and-suffering/discussion-of-suffering-in-relation-to-other-qualities/whether-the-cessation-of-suffering-is-the-highest-good.md`
@@ -2558,6 +1832,7 @@
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-the-subject-of-wisdom/whether-wisdom-can-be-present-in-someone-with-defilement.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-the-wise/with-what-qualities-is-someone-described-as-a-great-man.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-in-relation-to-other-qualities/whether-there-is-a-distinction-between-wisdom-and-consciousness.md`
+- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/what-is-wisdom.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/whether-wisdom-exists-in-the-body-or-mind.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/whether-wisdom-is-a-faculty.md`
 - `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-itself/whether-wisdom-is-worldly-or-mundane.md`
@@ -2606,6 +1881,7 @@
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-an-emotion.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-intrinsically-pleasant.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-praiseworthy.md`
+- `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-propositional.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-remains-after-this-life.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-relation-to-other-qualities/whether-faith-is-incompatible-with-rational-and-empirical-inquiry.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-relation-to-other-qualities/whether-faith-is-the-counterpart-of-fear.md`
@@ -2688,6 +1964,7 @@
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-causes-of-the-unskillful/what-is-the-cause-of-all-evil.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-causes-of-the-unskillful/what-is-the-kusalamula.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-maxim-of-skillfulness/what-is-the-maxim-of-skillfulness.md`
+- `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-all-of-the-unwholesome-qualities-or-vices.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-all-of-the-wholesome-qualities-or-virtues.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-the-kusala-dhamma.md`
 - `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-is-akusala.md`
@@ -2702,6 +1979,7 @@
 - `questions/dhamma/discussion-of-the-unanswered-questions/whether-the-undeclared-points-were-so-because-there-is-no-fact-about-them.md`
 - `questions/dhamma/discussion-of-the-unanswered-questions/whether-the-undeclared-points-were-so-because-they-made-false-presumptions.md`
 - `questions/dhamma/discussion-of-the-unanswered-questions/whether-the-undeclared-questions-were-so-because-unanswerable.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-abhijjha.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-non-covetousness-1d8e99d09112816fb10ee003f4174f1d.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-non-covetousness.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-drawbacks/what-is-the-gratification-in-danger-of-and-escape-from-the-world.md`
@@ -2773,7 +2051,9 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-clinging/whether-attachment-is-identical-to-desire-and-lust.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-clinging/whether-it-is-necessary-to-posit-the-innately-luminous-nature-of-the-mind-to-justify-relinquishing-all-attachments.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-clinging/whether-there-is-a-fundamental-attachment.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-expedient-to-the-abandonment-of-all-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-functionally-necessary-for-the-abandonment-of-all-craving.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-all-sensual-pleasures-is-necessary-for-the-abandonment-of-all-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-abstention/whether-abstention-from-the-object-of-a-craving-is-necessary-for-the-abandonment-of-that-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-itself/whether-craving-is-infinite.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-itself/whether-stress-and-suffering-are-intrinsic-or-extrinsic-to-craving.md`
@@ -2782,22 +2062,30 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-indulgence-in-sensual-pleasure-exacerbates-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-are-intrinsically-pleasant.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-are-intrinsically-valuable.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-are-the-highest-pleasure.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-craving-unsorted/whether-sensual-pleasures-provide-little-gratification.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-it-is-necessary-to-claim-that-sensual-pleasures-are-of-little-gratification-or-value.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-it-is-necessary-to-claim-that-stress-and-suffering-are-essential-to-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-it-is-necessary-to-demarcate-a-clear-distinction-between-craving-and-preferences-life-functions-values-and-such-like.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-certain-remaining-sensual-pleasures-such-as-food-nature-crafts-and-so-on-on-the-part-of-renunciates-and-monastics-is-hypocritical.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-certain-sensual-pleasures-such-as-food-nature-crafts-and-so-on-on-the-part-of-renunciates-and-monastics-is-an-objection-to-the-doctrine-of-craving.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-sensual-pleasures-on-the-part-of-lay-people-is-an-objection-to-the-doctrine-of-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-the-enjoyment-of-sensual-pleasures-on-the-part-of-lay-people-is-hypocritical.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-there-is-a-trade-off-between-sensual-pleasure-and-the-stress-and-suffering-of-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-objections-to-the-doctrine-of-craving/whether-there-is-a-trade-off-between-the-gratification-of-craving-and-the-stress-and-suffering-of-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-causes-of-craving/whether-a-first-point-of-craving-is-discerned.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-causes-of-craving/whether-ignorance-directly-causes-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-existence-without-craving-is-boring.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-in-the-absence-of-craving-there-is-any-pleasure-happiness-or-delight.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-once-craving-is-abandoned-some-sensual-pleasures-actually-appear-unpleasant.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-abandonment-of-craving-by-the-renunciation-of-most-sensual-pleasures-is-a-loss-to-the-renunciate.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-abandonment-of-craving-is-repressive.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-mind-absent-craving-is-innately-happy-and-peaceful.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-renunciation-of-sensual-pleasures-is-life-negating.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-cessation-of-craving/whether-the-renunciation-of-sensual-pleasures-is-repressive.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-divisions-of-craving/whether-a-sufficient-distinction-can-be-drawn-between-craving-and-life-functions-such-as-eating-drinking-excreting-and-so-on.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-divisions-of-craving/whether-a-sufficient-distinction-can-be-drawn-between-craving-and-ordinary-wants-and-wishes-and-functional-initiatives.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-a-scientific-claim.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-life-negating.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-scientifically-verifiable.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-doctrine-of-craving/whether-the-doctrine-of-craving-is-undermined-by-widespread-approval-of-sensual-pleasures.md`
@@ -2830,7 +2118,9 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desire-itself/whether-frustrated-desire-not-desire-itself-is-the-cause-of-suffering.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desire-itself/whether-the-distinction-between-wholesome-and-unwholesome-desires-adequately-accounts-for-the-permissibility-of-ordinary-desires.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desire-itself/whether-the-doctrine-of-desire-is-life-negating.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-desirelessness/whether-in-the-absence-of-all-desires-there-is-any-happiness.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-objections-to-the-doctrine-of-desire/whether-that-all-desire-should-be-abandoned-entails-that-generosity-is-of-little-value.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-objections-to-the-doctrine-of-desire/whether-there-is-a-paradox-of-desire.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-the-divisions-of-desire/whether-a-sufficient-distinction-can-be-drawn-between-ordinary-function-and-desire.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-the-divisions-of-desire/whether-a-sufficient-distinction-can-be-drawn-between-wholesome-and-unwholesome-desires.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-the-divisions-of-desire/whether-there-is-a-distinction-between-attachment-and-desire.md`
@@ -2863,6 +2153,7 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-lust/discussion-of-the-knowledge-of-lust/whether-lust-is-to-be-directly-known.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-non-defilements/whether-non-defilements-are-substantial.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-abstinence-from-sensuality/whether-it-is-beneficial-to-abstain-from-fine-foods-to-abandon-sensual-desire.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-abstinence-from-sensuality/whether-sensuality-is-to-be-renounced.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-objections-to-the-doctrine-of-sensuality/whether-it-is-necessary-to-claim-sensuality-is-of-little-value-to-justify-renunciation.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-objections-to-the-doctrine-of-sensuality/whether-it-is-necessary-to-claim-that-sensual-pleasure-is-of-little-pleasure-to-justify-renunciation.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-objections-to-the-doctrine-of-sensuality/whether-it-is-necessary-to-claim-that-sensuality-is-of-little-gratification-to-justify-renunciation.md`
@@ -2877,11 +2168,18 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-sensual-craving-itself/whether-sensual-craving-is-mental.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-sensual-craving-itself/whether-there-is-any-fault-in-sensuality.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-causes-of-sensual-craving/whether-sensual-indulgence-requires-sensual-thoughts.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-immoral-conduct-is-a-drawback-of-sensual-craving.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-sensual-craving-has-drawbacks.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-stress-and-suffering-is-a-drawback-of-sensual-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-the-drawbacks-of-sensual-craving-are-self-evident.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-drawbacks-of-sensual-craving/whether-there-are-methods-by-which-the-drawbacks-of-sensuality-can-be-known.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-effects-of-sensual-craving/whether-suffering-is-a-necessary-consequence-of-sensual-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-the-escape-from-sensual-craving/whether-it-is-better-to-learn-to-cope-with-the-stress-of-frustrated-craving-than-to-abandon-craving-through-renunciation.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-drawbacks-of-sensual-stimulation/whether-sensual-stimulation-has-drawbacks.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-drawbacks-of-sensual-stimulation/whether-sensual-stimulation-is-intrinsically-or-extrinsically-unskillful.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-drawbacks-of-sensual-stimulation/whether-sensual-stimulation-is-the-fetter.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-all-sensual-stimulation-is-not-to-be-cultivated.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-duty-in-relation-to-sensual-stimulation/whether-it-is-permissible-to-enjoy-some-sensual-pleasures.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-gratification-of-sensual-pleasure/did-the-buddha-acknowledge-a-gratification-in-sensual-pleasures.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-stimulation/discussion-of-the-gratification-of-sensual-pleasure/whether-there-is-much-gratification-in-sensual-pleasure.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensuality-itself/what-is-sensuality.md`
@@ -2890,6 +2188,7 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-it-is-necessary-to-abstain-from-fine-foods-to-abandon-sensual-desire.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-it-is-possible-to-eat-fine-foods-without-giving-rise-to-sensual-desire.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-one-can-enjoy-both-sensual-pleasures-and-jhana.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-there-is-any-pleasure-in-the-absence-of-sensual-pleasure.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-divisions-of-sensuality/whether-kama-has-distinct-referents-or-senses.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-divisions-of-sensuality/whether-there-is-a-distinction-between-kama-kamatanha-and-kamachanda.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-divisions-of-sensuality/whether-there-is-a-distinction-between-sensual-pleasure-and-sensual-stimulation.md`
@@ -2897,6 +2196,7 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-one-free-from-sensual-craving-would-choose-or-want-to-enjoy-sensual-pleasures.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-renunciation-of-parenthood-is-a-sacrifice-of-great-value-and-pleasure.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-someone-who-has-seen-the-drawbacks-in-sensual-pleasures-can-still-be-attracted-to-them.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-abandoning-sensuality/whether-the-renunciation-of-sensual-pleasures-is-a-loss.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-indulging-by-sensuality/whether-one-enjoying-sensual-pleasures-can-discern-their-drawbacks.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-those-indulging-by-sensuality/whether-one-is-any-better-of-for-the-satisfaction-of-sensual-craving.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/whether-it-is-necessary-to-posit-the-innately-luminous-nature-of-the-mind-to-justify-the-renunciation-of-sensuality.md`
@@ -2924,12 +2224,14 @@
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-destruction-of-the-defilements/whether-non-defilements-are-identical-to-the-destruction-of-the-defilments.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-destruction-of-the-defilements/whether-some-defilements-are-defeated-by-being-engulfed-by-skillfulness.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-destruction-of-the-defilements/whether-some-defilements-are-defeated-by-being-outgrown.md`
+- `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-knowledge-of-the-defilements/whether-the-defilements-are-to-be-understood.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/discussion-of-the-taints-themselves/what-are-the-asava.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/discussion-of-the-taints-themselves/whether-there-is-any-distinction-between-the-taints-and-the-defilements.md`
 - `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/whether-knowledge-vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
 - `questions/dhamma/discussion-of-the-verification-of-claims-to-attainment/whether-there-are-ways-to-assess-claims-to-attainment.md`
 - `questions/dhamma/discussion-of-the-welfare-of-others/whether-we-should-neglect-our-own-welfare-for-that-of-others.md`
+- `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-entrants-into-heaven/whether-outsiders-can-enter-heaven.md`
 - `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-heaven-itself/whether-heaven-is-a-physical-place.md`
 - `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-heaven-itself/whether-heaven-is-spatio-temporal.md`
 - `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-the-attributes-of-beings-in-heaven/whether-there-are-physical-disabilities-in-heaven.md`
@@ -2954,6 +2256,7 @@
 - `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-etymology-should-be-consulted-in-determining-doctrinal-matters.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-in-the-suttas-there-are-mulitiple-correct-interpretations.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-it-is-impermissible-to-coin-new-terms-and-phrases.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-it-is-permissible-to-cite-verse-in-controversial-doctrinal-matters.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-there-is-a-limit-to-the-ways-of-formulating-a-teaching.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-hermeneutics/whether-this-science-presumes-the-truth-of-the-suttas.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-practitioners-of-this-science/whether-this-science-is-necessary-for-a-trainee-sekha.md`
@@ -2963,6 +2266,7 @@
 - `questions/dhamma/discussion-of-this-science/discussion-of-the-prerequisites-of-undertaking-this-science/whether-knowledge-of-western-philosophy-is-a-prerequisite-of-undertaking-this-science.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-learning/whether-commentary-replaces-learning-the-suttas.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-learning/whether-higher-doctrine-supplements-wisdom.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-logic/whether-logic-is-appropriately-applied-to-doctrine.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-philosophy/whether-existential-philosophy-can-benefit-this-science.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-philosophy/whether-reason-is-subordinate-to-the-suttas.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-philosophy/whether-the-application-of-philosophy-to-doctrine-is-appropriate.md`
@@ -2975,7 +2279,9 @@
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-the-material-sciences/whether-this-science-is-wholly-unrelated-to-the-material-sciences.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-application-of-theology/whether-this-science-rightly-uses-theology.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-similarity-of-this-science-to-others/whether-this-science-is-akin-to-theology.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-in-relation-to-other-sciences/discussion-of-the-status-of-the-science/whether-higher-doctrine-is-nobler-than-other-sciences.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-apologetical.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-commentarial.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-concerned-with-the-internal-consistency-of-dhamma.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-fallible.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-definition-of-this-science/whether-commentary-is-a-science.md`
@@ -2990,6 +2296,7 @@
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-necessity-of-this-science/whether-sacred-doctrine-pariyatti-is-necessary-whether-besides-meditation-sacred-doctrine-is-necessary.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-object-of-this-science/whether-nibbana-is-the-object-of-this-science.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-object-of-this-science/whether-the-dhamma-vinaya-is-the-object-of-this-science.md`
+- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-suitability-of-debate/whether-debate-is-appropriate-to-doctrinal-study.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-suitability-of-debate/whether-there-is-a-proper-method-for-conducting-debates-and-dialectic.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-this-science-in-relation-to-the-canon/whether-besides-the-canon-any-further-science-is-necessary.md`
 - `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-this-science-in-relation-to-the-canon/whether-this-science-suggests-the-canon-is-inadequate.md`
@@ -3027,6 +2334,7 @@
 - `questions/dhamma/discussion-of-vows/discussion-of-the-validity-of-vows/whether-vows-are-permissible.md`
 - `questions/dhamma/discussion-of-vows/discussion-of-the-validity-of-vows/whether-vows-made-solely-to-oneself-are-binding.md`
 - `questions/dhamma/discussion-of-vows/discussion-of-the-validity-of-vows/whether-vows-made-to-others-besides-oneself-can-be-revoked.md`
+- `questions/dhamma/discussion-of-wealth/whether-acceptance-of-gold-and-silver-is-unbecoming-of-a-bhikkhu.md`
 - `questions/dhamma/discussion-of-wealth/whether-all-property-is-precious.md`
 - `questions/dhamma/discussion-of-wealth/whether-in-truth-property-can-even-be-owned-or-is-merely-borrowed.md`
 - `questions/dhamma/discussion-of-wealth/whether-it-is-permissible-to-irrevocably-destroy-ones-property.md`
@@ -3042,6 +2350,7 @@
 - `questions/dhamma/sort/whether-engagement-with-political-affairs-is-orthogonal-or-antithetical-to-the-holy-life.md`
 - `questions/dhamma/sort/whether-evidentiality-is-beneficial-to-this-science.md`
 - `questions/dhamma/sort/whether-evidentiality-is-necessary-for-this-science.md`
+- `questions/dhamma/sort/whether-it-is-permissible-to-renounce-social-affairs.md`
 - `questions/dhamma/sort/whether-samsara-is-limited.md`
 - `questions/dhamma/sort/whether-the-monks-were-ever-confused-or-ignorant.md`
 - `questions/dhamma/sort/whether-the-practice-of-metta-is-inherently-good.md`
@@ -3053,6 +2362,7 @@
 - `questions/vinaya/discussion-of-minor-topics/whether-bhikkhus-may-accept-land.md`
 - `questions/vinaya/discussion-of-minor-topics/whether-bhikkhus-may-accept-raw-food.md`
 - `questions/vinaya/discussion-of-minor-topics/whether-the-application-of-shampoo-to-the-hair-or-body-is-prohibited-by-the-vinaya.md`
+- `questions/vinaya/discussion-of-the-eight-precepts/what-is-the-purpose-of-observing-the-sixth-precept.md`
 - `questions/vinaya/whether-it-is-unbecoming-of-a-bhikkhu-to-express-physical-affection-towards-a-layman-or-by-such-as-by-stroking-the-head-or-hugging.md`
 - `questions/vinaya/whether-nuns-can-be-trained-by-monks-dwelling-in-a-separate-monastery.md`
 - `questions/vinaya/whether-physical-proximity-and-cohabitation-are-essential-to-the-monastic-training.md`
@@ -3060,9 +2370,7 @@
 
 ## Files Requiring Review
 
-- `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-the-brahmaviharas/discussion-of-metta/discussion-of-the-effects-of-metta/whether-the-practice-of-metta-is-beneficial.md`
-- `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-faith-in-itself/discussion-of-the-identity-of-faith/whether-faith-is-propositional.md`
-- `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-attributes-of-this-science/whether-this-science-is-commentarial.md`
+No files containing only preserved double spaces.
 
 ## Files with Errors
 

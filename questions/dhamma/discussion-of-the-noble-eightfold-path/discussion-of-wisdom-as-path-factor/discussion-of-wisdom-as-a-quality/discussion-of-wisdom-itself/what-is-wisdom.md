@@ -16,7 +16,7 @@ Wisdom (or discernment), paññā, is knowledge of the four noble truths.
 
 In Full:
 
-Wisdom (or discerment), paññā, is knowledge of the four noble truths. That wisdom is defined as knowledge of the four noble truths can be known by at least two ways: 
+Wisdom (or discerment), paññā, is knowledge of the four noble truths. That wisdom is defined as knowledge of the four noble truths can be known by at least two ways:
 (1) Explicit statements in the Canon
 (2) Inference
 
@@ -28,7 +28,7 @@ At MN 43<!-- there are more citations available -->, this exchange occurs betwee
 <!-- English translation -->
 
 ekamantaṃ nisinno kho āyasmā mahākoṭṭhiko āyasmantaṃ sāriputtaṃ etadavoca –
-"duppañño duppañño’ti, āvuso, vuccati. kittāvatā nu kho, āvuso, duppaññoti vuccatī"ti. 
+"duppañño duppañño’ti, āvuso, vuccati. kittāvatā nu kho, āvuso, duppaññoti vuccatī"ti.
 "‘nappajānāti nappajānātī’ti kho, āvuso, tasmā duppaññoti vuccati. "kiñca nappajānāti. ‘idaṃ dukkha’nti nappajānāti, ‘ayaṃ dukkhasamudayo’ti nappajānāti, ‘ayaṃ dukkhanirodho’ti nappajānāti, ‘ayaṃ dukkhanirodhagāminī paṭipadā’ti nappajānāti. ‘nappajānāti nappajānātī’ti kho, āvuso, tasmā duppaññoti vuccatī"ti.
 "sādhāvuso’ti kho āyasmā mahākoṭṭhiko āyasmato sāriputtassa bhāsitaṃ abhinanditvā anumoditvā āyasmantaṃ sāriputtaṃ uttariṃ pañhaṃ apucchi –
 "paññavā paññavā’ti, āvuso, vuccati. kittāvatā nu kho, āvuso, paññavāti vuccatī"ti.
@@ -45,8 +45,8 @@ At MN 28, it is said that, just as an elephant's footprint contains all others, 
 "seyyathāpi, āvuso, yāni kānici jaṅgalānaṃ pāṇānaṃ padajātāni sabbāni tāni hatthipade samodhānaṃ gacchanti, hatthipadaṃ tesaṃ aggamakkhāyati yadidaṃ mahantattena, evameva kho, āvuso, ye keci kusalā dhammā sabbete catūsu ariyasaccesu saṅgahaṃ gacchanti. katamesu catūsu. dukkhe ariyasacce, dukkhasamudaye ariyasacce, dukkhanirodhe ariyasacce, dukkhanirodhagāminiyā paṭipadāya ariyasacce".
 
 Then, if anything is to qualify as wisdom, understanding the four noble truths qualifies.
- 
-<!-- Notes 
+
+<!-- Notes
 There is also wisdom as a an aggregate or supercategory (?) of the noble eightfold path.
 -->
 

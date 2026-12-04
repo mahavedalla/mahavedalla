@@ -20,6 +20,6 @@ Draft: true
 
 Notes:
 
-If part of 
+If part of
 
 -->

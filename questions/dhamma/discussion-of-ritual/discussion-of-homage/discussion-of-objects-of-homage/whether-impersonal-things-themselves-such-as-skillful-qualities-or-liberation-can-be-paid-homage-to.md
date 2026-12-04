@@ -37,7 +37,7 @@ A: Yes.
 
 I asked specifically with reference to the Mora Paritta, quoting “Nam’atthu bodhiyā…namo vimuttiyā”. Tan Ajaan responded affirming the question and himself citing that the Buddha venerated (or some similar verb) the Dhamma.
 
-I then questioned about what precisely the object is in the case of awakening and liberation. His response seemed to be that the object is one’s own potential to awakening and liberation and that other’s have awakened and liberated themselves, and that one has respect for that. The latter, as stated, is somewhat unclear, due to my poor recall. Is the object there the person, or their actual awakening/liberations, or their potential? 
+I then questioned about what precisely the object is in the case of awakening and liberation. His response seemed to be that the object is one’s own potential to awakening and liberation and that other’s have awakened and liberated themselves, and that one has respect for that. The latter, as stated, is somewhat unclear, due to my poor recall. Is the object there the person, or their actual awakening/liberations, or their potential?
 
 I also asked explicitly, somewhat rhetorically, if there was an awakening substrate that is the object of veneration, which he denied. He the clarified again that it is your idea of awakening/liberation that is (or is also) the object. I should have asked what the ontological status of that idea is. Is it an abstract object? A type? A useful convention?
 

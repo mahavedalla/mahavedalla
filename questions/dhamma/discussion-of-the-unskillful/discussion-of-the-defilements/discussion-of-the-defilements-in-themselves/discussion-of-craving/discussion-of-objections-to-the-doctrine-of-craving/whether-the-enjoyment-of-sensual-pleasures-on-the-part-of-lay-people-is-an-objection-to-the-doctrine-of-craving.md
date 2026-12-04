@@ -21,7 +21,7 @@ Draft: true
 Notes:
 
 (1) Tu quoque.
-(2) Progressive nature of practice. 
+(2) Progressive nature of practice.
 (3) Strong Abstention Thesis: that all pleasant sensorial experiences must be renounced to abandon craving.
 
 -->

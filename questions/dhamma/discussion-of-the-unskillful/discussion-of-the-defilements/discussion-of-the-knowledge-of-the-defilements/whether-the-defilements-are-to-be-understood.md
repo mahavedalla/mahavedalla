@@ -5,7 +5,7 @@ Tags: defilements; understanding; repression; denial; comprehension; direct_know
 Sutta References: AN 9.93-432
 Date Entered: 07-10-2025
 Last Revised: 07-10-2025
-Review Status: Started 
+Review Status: Started
 Level:
 Priority:
 Number:

@@ -26,7 +26,7 @@ The answer is not entirely clear. A common stock description says:
 
 Also:
 
-Yampissa taṁ, bhikkhave, khayasmiṁ khaye ñāṇaṁ, tampi saupanisaṁ vadāmi, no anupanisaṁ. Kā ca, bhikkhave, khaye ñāṇassa upanisā? ‘Vimuttī’tissa vacanīyaṁ. 
+Yampissa taṁ, bhikkhave, khayasmiṁ khaye ñāṇaṁ, tampi saupanisaṁ vadāmi, no anupanisaṁ. Kā ca, bhikkhave, khaye ñāṇassa upanisā? ‘Vimuttī’tissa vacanīyaṁ.
 
 *Vimuttimpāhaṁ, bhikkhave, saupanisaṁ vadāmi, no anupanisaṁ. Variant: Vimuttimpāhaṁ vimuttimpahaṁ. Kā ca, bhikkhave, vimuttiyā upanisā? ‘Virāgo’tissa vacanīyaṁ.*
 

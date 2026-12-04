@@ -20,7 +20,7 @@ Draft: true
 
 Notes:
 
-Summa Theologica: 
+Summa Theologica:
 
 "Now one speculative science is said to be nobler than another, either by reason of its greater certitude, or by reason of the higher worth of its subject-matter....
 

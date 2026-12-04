@@ -26,7 +26,7 @@ SN 1.3.36:
     snehanvayaṃ dukkhamidaṃ pahoti,
     ādīnavaṃ snehajaṃ pekkhamāno,
     eko care khaggavisāṇakappo.
- 
+
 
 
 -->

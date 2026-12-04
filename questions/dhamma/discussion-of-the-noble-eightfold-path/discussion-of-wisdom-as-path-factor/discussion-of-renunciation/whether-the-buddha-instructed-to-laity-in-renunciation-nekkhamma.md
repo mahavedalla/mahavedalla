@@ -20,6 +20,6 @@ Draft: true
 
 Notes:
 
-Answer: There is substantial Canonical evidence that the Buddha, in fact, instructed the laity, including those leading the household life, in renunciation; for, the Buddha often delivered to the laity a graduated discourse, which included talk on the drawback of sensuality and the blessing of renunciation. 
+Answer: There is substantial Canonical evidence that the Buddha, in fact, instructed the laity, including those leading the household life, in renunciation; for, the Buddha often delivered to the laity a graduated discourse, which included talk on the drawback of sensuality and the blessing of renunciation.
 
 -->

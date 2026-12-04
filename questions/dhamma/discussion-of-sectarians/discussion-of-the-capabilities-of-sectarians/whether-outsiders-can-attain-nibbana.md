@@ -28,7 +28,7 @@ According to Ajaan Geoff, in his treatise <i>Skill in Questions: How the Buddha 
 
 >...it is clear that, from the Buddha’s point of view, there are no awakened teachers outside of his dispensation...
 
-I assume this means or entails that there are no awakened beings outside of the Buddha's dispensation, not just teachers; and thus there are no awakened outsiders; and thus no outsiders who have attained Nibbāna (taking awakening and the attainment of Nibbāna to be at least mutually entailed). If this interpretation is correct, this answers the question of whether an outsider has attained Nibbāna. However, the suttas he cites in support of this interpretation seem to suggest more. Why? 
+I assume this means or entails that there are no awakened beings outside of the Buddha's dispensation, not just teachers; and thus there are no awakened outsiders; and thus no outsiders who have attained Nibbāna (taking awakening and the attainment of Nibbāna to be at least mutually entailed). If this interpretation is correct, this answers the question of whether an outsider has attained Nibbāna. However, the suttas he cites in support of this interpretation seem to suggest more. Why?
 
 >“Furthermore, the monk who is a learner [one who has attained any of the first three levels of awakening] reflects, ‘Is there outside of this [Dhamma & Vinaya] any contemplative or brahman who teaches the true, genuine, & accurate Dhamma like the Blessed One?’ And he discerns, ‘No, there is no contemplative or brahman outside of this [Dhamma & Vinaya] who teaches the true, genuine, & accurate Dhamma like the Blessed One.’”
 

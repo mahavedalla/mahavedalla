@@ -69,14 +69,14 @@ the scabs off the openings of his wounds with his nails, his faculties were impa
 of it as pleasant."
 >
 >"So too, Māgandiya, in the past sensual pleasures were painful to touch, hot, and scorching; in the future sensual pleasures will be painful to touch, hot, and scorching; and now at present sensual pleasures are painful to touch, hot, and
-scorching. But these beings who are not free from lust for sensual pleasures, who are devoured by craving for sensual pleasures, who burn with fever for sensual pleasures, have faculties that are impaired; thus, though sensual pleasures are actually painful to touch, they acquire a mistaken perception of them as pleasant." 
+scorching. But these beings who are not free from lust for sensual pleasures, who are devoured by craving for sensual pleasures, who burn with fever for sensual pleasures, have faculties that are impaired; thus, though sensual pleasures are actually painful to touch, they acquire a mistaken perception of them as pleasant."
 >
 >"Suppose, Māgandiya, there was a leper with sores and blisters on his limbs, being devoured by worms, scratching the scabs off the openings of his wounds with his nails, cauterising his body over a burning charcoal pit; the more he scratches the scabs and cauterises his body, the fouler, more evil-smelling and more infected the openings of his wounds would become, yet he would find a certain measure of satisfaction and enjoyment in scratching the openings of his wounds. So too, Māgandiya, beings who are not free from lust for sensual pleasures, who are devoured by craving for sensual pleasures, who burn with fever for sensual pleasures, still indulge in sensual pleasures; the more such beings indulge in sensual pleasures, the more their craving for sensual pleasures increases and the more they are burned by their fever for sensual pleasures, yet they find a certain measure of satisfaction and enjoyment in dependence on the five cords of sensual pleasure." *Let it be noted here that I should hope to proceed with more questions and back and forth on this particular issue.*
 
 Thus, the second mental drawback of sensual craving is the suffering inherent in the experience of sensual craving.
 
 <i>1.3 The unsatisfactoriness of sensual pleasures</i>
- 
+
  The third mental drawback of sensual craving is the unsatisfactoriness of sensual pleasures. Despite their often irresistible seductive charm, sensual pleasures afford a trifling and ephemeral gratification that doesn't ultimately satisfy. *AN 10.46*. For it is said: "Monks, there is no satisfaction of the indulging of three [things]....sleep...drinking liquor and wine...engaging in sexual intercourse" (AN 3.108). This subsection should be removed, as it belongs under the folder regarding sensual stimulation/pleasures.
 
 ## Bibliography
