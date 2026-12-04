@@ -6,9 +6,9 @@ Sutta References: DN 16; AN 3.63
 Date Entered: 03-23-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

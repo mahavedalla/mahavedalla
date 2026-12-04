@@ -14,7 +14,7 @@ Draft: true
 
 # Whether junior bhikkhus should be instructed in mindfulness meditation?
 
-<!-- 
+<!--
 
 Notes:
 

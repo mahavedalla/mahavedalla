@@ -1,14 +1,14 @@
 ---
 Question: Whether a sufficient distinction can be drawn between craving and life functions, such as eating, drinking, excreting, and so on?
 Category: Taṇhā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 12-27-2025
 Last Revised: 12-27-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

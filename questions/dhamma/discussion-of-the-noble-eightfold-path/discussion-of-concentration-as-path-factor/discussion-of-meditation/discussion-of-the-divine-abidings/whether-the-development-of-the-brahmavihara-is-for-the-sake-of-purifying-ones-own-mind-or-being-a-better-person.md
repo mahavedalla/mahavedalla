@@ -6,7 +6,7 @@ Tags: Brahmavihāra
 Date Entered: March 19, 2025
 Last Revised:
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: t

@@ -8,13 +8,13 @@ Last Revised: 07-15-2025
 Review Status: Not started
 Level: 2
 Priority: 1
-Number: 
+Number:
 Draft: true
 ---
 
 # Whether a living Arahant can suffer?
 
-<!-- 
+<!--
 Notes:
 
 The Buddha often speaks of one, presumably the Arahant, if it is anyone at all, who is an end-maker of suffering in the present life.

@@ -1,14 +1,14 @@
 ---
 Question: Whether Nibbāna is that than which there is nothing greater?
 Category: Nibbāna
-Tags: 
+Tags:
 Sutta References: SNP 1099-1101
 Date Entered: 01-18-2026
 Last Revised: 01-18-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

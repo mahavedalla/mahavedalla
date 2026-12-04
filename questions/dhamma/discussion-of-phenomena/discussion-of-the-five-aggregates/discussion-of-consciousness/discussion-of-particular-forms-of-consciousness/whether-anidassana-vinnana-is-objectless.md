@@ -1,14 +1,14 @@
 ---
 Question: Whether anidassana viññāṇa is objectless?
-Category: 
+Category:
 Tags: consciousness; object; anidassana; vinnana
-Sutta References: 
+Sutta References:
 Date Entered: 08-23-2025
 Last Revised: 08-23-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -17,7 +17,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

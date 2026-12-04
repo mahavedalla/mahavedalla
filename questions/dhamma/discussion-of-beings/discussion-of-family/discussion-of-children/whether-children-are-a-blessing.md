@@ -1,14 +1,14 @@
 ---
 Question: Whether children are a blessing?
 Category: Dahara
-Tags: 
+Tags:
 Sutta References: SNP 1.2.34; SNP 1.3.35
 Date Entered: 10-25-2025
 Last Revised: 10-25-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

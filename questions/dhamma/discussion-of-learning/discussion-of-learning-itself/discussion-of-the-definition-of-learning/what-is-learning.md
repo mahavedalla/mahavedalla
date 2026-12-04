@@ -38,7 +38,7 @@ Let us examine each in turn.
 
 AN 4.186
 
-<!-- 
+<!--
 
 Notes:
 

@@ -8,13 +8,13 @@ Last Revised: 10-27-2026
 Review Status: Not started
 Level: 1
 Priority: 1
-Number: 
+Number:
 Draft: true
 ---
 
 # Whether outsiders can attain Nibbāna?
 
-<!-- 
+<!--
 
 Notes:
 

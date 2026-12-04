@@ -1,14 +1,14 @@
 ---
 Question: Whether there is a paradox of desire?
 Category: Chanda
-Tags: 
+Tags:
 Sutta References: SN 51.15; AN 4.159
 Date Entered: 10-27-2026
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

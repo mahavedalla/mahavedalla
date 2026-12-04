@@ -1,14 +1,14 @@
 ---
 Question: Whether the establishments of mindfulness are necessary?
 Category: Satipaṭṭhāna
-Tags: 
+Tags:
 Sutta References: AN 10.90
 Date Entered: 09-05-2025
 Last Revised: 09-05-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

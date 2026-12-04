@@ -1,14 +1,14 @@
 ---
 Question: Whether the noble eightfold path is an end?
 Category: Magga
-Tags: 
+Tags:
 Sutta References: MN 22; AN 10.117; AN 10.137
 Date Entered: 09-15-2025
 Last Revised: 09-15-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

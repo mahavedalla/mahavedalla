@@ -1,14 +1,14 @@
 ---
 Question: Whether an Arahant is impassible?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References:
 Date Entered: 07-28-2025
 Last Revised: 07-28-2025
 Review Status: Not started
 Level: 2
 Priority: 3
-Number: 
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

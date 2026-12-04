@@ -3,9 +3,9 @@ Question: Whether sīla is the same as observing precepts?
 Category: Sīla
 Tags: Precepts, Virtue
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -13,7 +13,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether an Arahant can delight?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References: MN 75; DHP 187
 Date Entered: 09-19-2025
 Last Revised: 09-19-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -45,7 +45,7 @@ Thus, the aforementioned quote, when referring to "delight", is to be understood
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

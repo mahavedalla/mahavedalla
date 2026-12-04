@@ -1,14 +1,14 @@
 ---
 Question: Whether there are dangers in seclusion?
 Category: Viveka
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 09-08-2026
 Last Revised: 09-08-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

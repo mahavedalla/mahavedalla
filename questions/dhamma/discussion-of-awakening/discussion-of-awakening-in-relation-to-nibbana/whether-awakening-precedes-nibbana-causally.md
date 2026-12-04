@@ -1,21 +1,21 @@
 ---
 Question: Whether awakening precedes Nibbāna causally?
 Category: Bodhi
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 09-06-2025
 Last Revised: 09-06-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 # Whether awakening precedes Nibbāna causally?
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

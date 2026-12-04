@@ -1,14 +1,14 @@
 ---
 Question: Whether the usage of terms such as "internal", "interior", "external", and "exterior" is aptly applied to various qualities being developed on the path, such as virtue, happiness, and so on?
 Category: questions
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 03-22-2026
 Last Revised: 03-22-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

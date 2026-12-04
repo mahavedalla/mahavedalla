@@ -6,9 +6,9 @@ Sutta References: AN 9.37
 Date Entered: 03-19-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 

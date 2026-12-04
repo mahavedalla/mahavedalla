@@ -6,15 +6,15 @@ Sutta References: SN 1.55; SN 12:12; SN 12.34
 Date Entered: 03-18-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
 # What is reborn?
 
-<!-- 
+<!--
 
 Notes:
 

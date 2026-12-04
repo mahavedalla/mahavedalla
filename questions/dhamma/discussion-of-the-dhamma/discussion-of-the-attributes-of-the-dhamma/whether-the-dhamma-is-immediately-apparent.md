@@ -6,9 +6,9 @@ Sutta References: SN 35.70, AN 9.46
 Date Entered: 03-29-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

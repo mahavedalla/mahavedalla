@@ -1,14 +1,14 @@
 ---
 Question: Whether mettā is loving-kindness?
 Category: Mettā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 05-22-2026
 Last Revised: 05-22-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

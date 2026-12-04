@@ -47,7 +47,7 @@ The canon infrequently, however, mentions one more level of right view: the righ
 
 1. Bhikkhu, Ṭ. (2017). On the Path: An Anthology on the Noble Eightfold Path Drawn from the Pāli Canon. https://www.dhammatalks.org/Archive/Writings/Ebooks/OnThePath210213.pdf
 
-<!-- 
+<!--
 
 Notes:
 

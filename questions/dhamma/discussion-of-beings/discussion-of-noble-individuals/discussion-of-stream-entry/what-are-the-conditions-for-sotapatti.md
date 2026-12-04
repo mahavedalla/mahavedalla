@@ -6,9 +6,9 @@ Sutta References: SN 55.5
 Date Entered: 03-11-2025
 Last Revised: 12-03-26
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 

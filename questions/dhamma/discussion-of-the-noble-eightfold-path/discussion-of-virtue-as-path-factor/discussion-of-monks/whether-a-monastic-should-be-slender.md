@@ -1,14 +1,14 @@
 ---
 Question: Whether a monastic should be slender?
 Category: Bhikkhu
-Tags: 
+Tags:
 Sutta References: DHP 395
 Date Entered: 01-24-2026
 Last Revised: 01-24-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -3,9 +3,9 @@ Question: Whether Nibbāna is dukkhanirodhā?
 Category: Nibbāna
 Tags: Cessation, Dukkha, Dukkhanirodhā, Suffering
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -13,7 +13,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

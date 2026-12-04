@@ -6,9 +6,9 @@ Sutta References: MN 71??
 Date Entered: 03-14-2025
 Last Revised: 06-30-2025
 Review Status: Started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 In Brief:
 

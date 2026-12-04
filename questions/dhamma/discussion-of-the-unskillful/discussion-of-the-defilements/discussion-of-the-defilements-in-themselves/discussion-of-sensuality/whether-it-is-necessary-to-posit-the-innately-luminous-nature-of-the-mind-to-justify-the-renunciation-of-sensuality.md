@@ -1,14 +1,14 @@
 ---
 Question: Whether it is necessary to posit the innately luminous nature of the mind to justify the renunciation of sensuality?
 Category: Kāma
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 04-30-2026
 Last Revised: 04-30-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

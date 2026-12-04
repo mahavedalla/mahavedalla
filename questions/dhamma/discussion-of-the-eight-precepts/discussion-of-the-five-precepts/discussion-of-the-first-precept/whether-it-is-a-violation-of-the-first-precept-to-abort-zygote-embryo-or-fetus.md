@@ -48,7 +48,7 @@ Draft: true
 
 16. Groves, J. R. (2000). Buddhism and Abortion. Journal of Indian Philosophy and Religion, 5, 147-151.
 
-<!-- 
+<!--
 
 Notes:
 

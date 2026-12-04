@@ -1,14 +1,14 @@
 ---
 Question: Whether intoxication is identical to heedlessness?
 Category: Pamāda
-Tags: 
+Tags:
 Sutta References: MN 25
 Date Entered: 02-01-2026
 Last Revised: 02-01-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

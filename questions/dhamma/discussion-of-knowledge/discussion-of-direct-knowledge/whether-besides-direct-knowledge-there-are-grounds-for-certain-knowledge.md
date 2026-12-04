@@ -4,9 +4,9 @@ Category: Ñāṇa
 Tags:
 Sutta References: DN 16
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -14,7 +14,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

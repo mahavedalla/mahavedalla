@@ -51,7 +51,7 @@ atha dutiyassa bhikkhuno evamassa –
 so taṃ piṇḍapātaṃ bhuñjitvā jighacchādubbalyaṃ paṭivinodetvā evaṃ taṃ rattindivaṃ vītināmeyya. 
 <i>kiñcāpi so, bhikkhave, bhikkhu taṃ piṇḍapātaṃ bhuñjitvā jighacchādubbalyaṃ paṭivinodetvā evaṃ taṃ rattindivaṃ vītināmeyya, atha kho asuyeva me purimo bhikkhu pujjataro ca pāsaṃsataro ca. taṃ kissa hetu? tañhi tassa, bhikkhave, bhikkhuno dīgharattaṃ appicchatāya santuṭṭhiyā sallekhāya subharatāya vīriyārambhāya saṃvattissati.</i> tasmātiha me, bhikkhave, dhammadāyādā bhavatha, mā āmisadāyādā. atthi me tumhesu anukampā – ‘kinti me sāvakā dhammadāyādā bhaveyyuṃ, no āmisadāyādā"’ti. (italics added<!-- Citation -->)
 
-<!-- 
+<!--
 
 Notes:
 

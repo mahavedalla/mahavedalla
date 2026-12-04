@@ -1,14 +1,14 @@
 ---
 Question: Whether right knowledge is identical to right wisdom?
 Category: Ñāṇa
-Tags: 
+Tags:
 Sutta References: AN 10.103
 Date Entered: 09-13-2025
 Last Revised: 09-13-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -3,9 +3,9 @@ Question: Whether devotion is necessary?
 Category: Devotion
 Tags: Devotionalism, Worship
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -13,7 +13,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

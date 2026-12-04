@@ -5,10 +5,10 @@ Tags:
 Sutta References:
 Date Entered: 10-26-2026
 Last Revised: 10-26-2026
-Review Status: 
-Level: 
-Priority: 
-Number: 
+Review Status:
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

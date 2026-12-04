@@ -1,14 +1,14 @@
 ---
 Question: Whether happiness is the ultimate end of living beings?
 Category: Sukha
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 02-05-2026
 Last Revised: 02-05-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -18,7 +18,7 @@ Draft: true
 
 1. https://www.ecatholic2000.com/aquinas/untitled-136.shtml#_Toc378195142
 
-<!-- 
+<!--
 
 Notes:
 

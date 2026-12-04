@@ -50,7 +50,7 @@ Whether or not this is a distinct kind is a matter of controversy. Bhante Bodhi 
 
 1. Bhikkhu, Ṭ. (2017). On the Path: An Anthology on the Noble Eightfold Path Drawn from the Pāli Canon. https://www.dhammatalks.org/Archive/Writings/Ebooks/OnThePath210213.pdf
 
-<!-- 
+<!--
 
 Notes:
 

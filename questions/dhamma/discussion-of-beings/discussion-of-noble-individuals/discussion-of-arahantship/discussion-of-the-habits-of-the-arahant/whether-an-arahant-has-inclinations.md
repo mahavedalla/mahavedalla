@@ -1,14 +1,14 @@
 ---
 Question: Whether an Arahant has inclinations?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References: MN 56
 Date Entered: 01-02-2026
 Last Revised: 01-02-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,7 +1,7 @@
 ---
 Question: Whether sexuality is unethical?
 Category: Methuna
-Tags: 
+Tags:
 Sutta References: MN 114; AN 3.71; AN 7.49; AN 7.50
 Date Entered: 08-16-2025
 Last Revised: 08-16-2025
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

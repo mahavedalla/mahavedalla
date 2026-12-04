@@ -6,9 +6,9 @@ Sutta References: AN 10.2
 Date Entered: 07-10-2025
 Last Revised: 07-10-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether no-self continuity interpretations of the tetralemma affirm the fourth member?
 Category: Anattā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 10-12-2026
 Last Revised: 10-12-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether an Arahant still strives even after attaining Arahantship?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References: MN 70
 Date Entered: 02-09-2026
 Last Revised: 02-09-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

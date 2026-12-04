@@ -1,14 +1,14 @@
 ---
 Question: Whether an Arahant can experience the five hindrances?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References: SN 54.12
 Date Entered: 12-03-2025
 Last Revised: 12-03-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

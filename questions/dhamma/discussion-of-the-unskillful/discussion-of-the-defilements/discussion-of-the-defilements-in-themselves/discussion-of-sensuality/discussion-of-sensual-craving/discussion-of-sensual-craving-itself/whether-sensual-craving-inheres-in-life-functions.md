@@ -8,13 +8,13 @@ Last Revised: 10-27-2026
 Review Status: Not started
 Level:
 Priority:
-Number: 
+Number:
 Draft: true
 ---
 
 # Whether sensual craving inheres in life functions?
 
-<!-- 
+<!--
 
 Notes:
 

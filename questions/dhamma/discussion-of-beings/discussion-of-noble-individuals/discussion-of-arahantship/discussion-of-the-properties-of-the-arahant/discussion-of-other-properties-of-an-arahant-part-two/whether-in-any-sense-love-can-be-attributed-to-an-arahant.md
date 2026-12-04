@@ -1,14 +1,14 @@
 ---
 Question: Whether in any sense love can be attributed to an Arahant?
 Category: Arahatta
-Tags: 
+Tags:
 Sutta References: SN 46.30
 Date Entered: 10-10-2025
 Last Revised: 10-10-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

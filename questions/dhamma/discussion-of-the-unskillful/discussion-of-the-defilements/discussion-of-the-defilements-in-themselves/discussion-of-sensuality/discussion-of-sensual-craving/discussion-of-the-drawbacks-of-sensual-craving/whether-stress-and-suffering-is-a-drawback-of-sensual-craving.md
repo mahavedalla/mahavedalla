@@ -1,14 +1,14 @@
 ---
 Question: Whether stress and suffering is a drawback of sensual craving?
 Category: Kāma
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 11-10-2025
 Last Revised: 11-10-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -81,7 +81,7 @@ Thus, the second mental drawback of sensual craving is the suffering inherent in
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

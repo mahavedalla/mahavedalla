@@ -1,7 +1,7 @@
 ---
 Question: What is wisdom?
 Category: Paññā
-Tags: 
+Tags:
 Sutta References:
 Date Entered: 07-04-2025
 Last Revised: 07-04-2025

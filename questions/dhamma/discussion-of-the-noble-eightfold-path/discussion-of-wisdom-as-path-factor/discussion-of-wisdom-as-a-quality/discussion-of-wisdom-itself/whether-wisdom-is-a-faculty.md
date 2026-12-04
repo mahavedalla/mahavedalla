@@ -1,8 +1,8 @@
 ---
 Question: Whether wisdom is a faculty?
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -10,7 +10,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

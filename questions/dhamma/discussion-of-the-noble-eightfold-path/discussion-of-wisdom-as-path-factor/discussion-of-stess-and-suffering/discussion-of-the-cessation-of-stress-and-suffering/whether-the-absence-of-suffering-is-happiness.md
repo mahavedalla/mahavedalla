@@ -1,14 +1,14 @@
 ---
 Question: Whether the absence of suffering is happiness?
 Category: Dukkha
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 09-02-2025
 Last Revised: 09-02-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

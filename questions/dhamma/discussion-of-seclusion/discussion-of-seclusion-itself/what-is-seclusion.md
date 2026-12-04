@@ -2,7 +2,7 @@
 Question: What is seclusion?
 Category: Viveka
 Tags: seclusion; solitude
-Sutta References: 
+Sutta References:
 Date Entered: 08-13-2025
 Last Revised: 08-13-2025
 Review Status: Not started
@@ -14,7 +14,7 @@ Draft: true
 
 # What is seclusion?
 
-<!-- 
+<!--
 
 Notes:
 

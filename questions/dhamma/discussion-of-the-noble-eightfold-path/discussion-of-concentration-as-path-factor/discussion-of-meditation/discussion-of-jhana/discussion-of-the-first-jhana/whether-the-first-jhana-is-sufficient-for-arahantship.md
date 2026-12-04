@@ -6,15 +6,15 @@ Sutta References: AN 9.36; SN 43.3
 Date Entered: 04-04-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
 # Whether the first jhāna is sufficient for the Arahantship?
 
-<!-- 
+<!--
 
 "Sufficient" is perhaps a misnomer. The question does not ask if the first jhāna is a sufficient cause for Arahatta (if first jhāna, then Arahatta), but whether or not it is possible to attain Arahatta without any of the jhānas except the first, or something like that : i.e., is it enough?
 

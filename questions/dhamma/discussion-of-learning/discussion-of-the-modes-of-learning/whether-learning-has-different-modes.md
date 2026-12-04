@@ -8,7 +8,7 @@ Last Revised: 08-07-2025
 Review Status: Not started
 Level: 1
 Priority: 3
-Number: 
+Number:
 Draft: true
 ---
 
@@ -28,7 +28,7 @@ For, it is said:
 >‘Am I very learned [bahussuto], remembering and keeping what I’ve learned? These teachings are good in the beginning, good in the middle, and good in the end, meaningful and well-phrased, describing a spiritual practice that’s entirely full and pure. Am I very learned in such teachings, remembering them, rehearsing them, mentally scrutinizing them, and comprehending them theoretically?
 
 
-<!-- 
+<!--
 
 Notes:
 

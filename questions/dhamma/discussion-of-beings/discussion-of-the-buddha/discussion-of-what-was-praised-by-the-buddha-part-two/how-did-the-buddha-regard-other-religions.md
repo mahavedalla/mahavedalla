@@ -4,9 +4,9 @@ Category: Aññatitthiya
 Tags: Non-Buddhist, Religions, Sects
 Sutta References: AN 10.78
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -14,7 +14,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

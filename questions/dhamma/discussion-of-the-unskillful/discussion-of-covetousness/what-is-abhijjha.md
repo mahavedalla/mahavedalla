@@ -6,9 +6,9 @@ Sutta References: MN 41
 Date Entered: 03-14-2025
 Last Revised: 10-27-2026
 Review Status: In progress
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 

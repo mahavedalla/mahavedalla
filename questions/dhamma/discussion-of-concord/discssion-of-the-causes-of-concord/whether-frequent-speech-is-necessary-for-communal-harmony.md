@@ -4,9 +4,9 @@ Category: Samaggī
 Sutta References: MN 31
 Tags: Harmony, Speech
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -14,7 +14,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

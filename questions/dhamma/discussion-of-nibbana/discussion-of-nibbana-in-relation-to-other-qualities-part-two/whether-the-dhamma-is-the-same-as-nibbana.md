@@ -1,9 +1,9 @@
 ---
 Question: Whether the Dhamma is the same as Nibbāna?
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -11,7 +11,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

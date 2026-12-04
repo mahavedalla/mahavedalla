@@ -1,14 +1,14 @@
 ---
 Question: Whether impersonal things themselves, such as skillful qualities or liberation, can be paid homage to?
 Category: Pūjā
-Tags: 
+Tags:
 Sutta References: DN 16; MN 3; AN 4.137; AN 6.33; AN 7.32; AN 7.33; JA 159
 Date Entered: 01-20-2026
 Last Revised: 01-20-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

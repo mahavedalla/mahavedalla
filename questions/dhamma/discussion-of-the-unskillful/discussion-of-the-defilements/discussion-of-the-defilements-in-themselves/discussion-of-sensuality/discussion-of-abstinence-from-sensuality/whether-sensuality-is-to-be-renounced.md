@@ -1,14 +1,14 @@
 ---
 Question: Whether sensuality is to be renounced?
 Category: Kāma
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 03-01-2026
 Last Revised: 03-01-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

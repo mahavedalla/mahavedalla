@@ -1,14 +1,14 @@
 ---
 Question: Whether dissociation from fools is unqualified?
 Category:
-Tags: 
+Tags:
 Sutta References: AN 3.26
 Date Entered: 10-27-2026
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

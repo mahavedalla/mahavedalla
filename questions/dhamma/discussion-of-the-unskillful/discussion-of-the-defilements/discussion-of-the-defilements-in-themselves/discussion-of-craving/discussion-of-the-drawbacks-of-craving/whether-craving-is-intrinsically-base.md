@@ -1,14 +1,14 @@
 ---
 Question: Whether craving is intrisically base?
 Category: Taṇhā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 05-24-2026
 Last Revised: 05-24-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

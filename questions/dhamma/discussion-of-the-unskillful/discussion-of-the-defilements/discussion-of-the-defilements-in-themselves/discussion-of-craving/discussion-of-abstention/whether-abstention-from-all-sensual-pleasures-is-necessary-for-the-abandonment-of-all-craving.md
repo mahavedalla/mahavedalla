@@ -1,14 +1,14 @@
 ---
 Question: Whether abstention from all sensual pleasures is necessary for the abandonment of all craving?
 Category: Taṇhā
-Tags: 
+Tags:
 Sutta References: PC 34; Cv.V.14.1; DN 3; DN 4; DN 5; MN 26; Mn 55; MN 91; SN 16.5; AN 5.208; ITI 22; MN-a 26
 Date Entered: 12-28-2025
 Last Revised: 12-28-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -20,7 +20,7 @@ Draft: true
 
 2. https://www.dhammatalks.org/books/Meditations8/Section0035.html
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether there are reasons for shaving the head?
 Category: Kesa
-Tags: 
+Tags:
 Sutta References: Mln. 
 Date Entered: 11-20-2025
 Last Revised: 11-20-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

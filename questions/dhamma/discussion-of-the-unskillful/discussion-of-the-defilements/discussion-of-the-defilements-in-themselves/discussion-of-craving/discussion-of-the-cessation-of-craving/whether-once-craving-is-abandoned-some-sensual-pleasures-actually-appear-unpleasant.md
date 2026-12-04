@@ -1,14 +1,14 @@
 ---
 Question: Whether, once craving is abandoned, some sensual pleasures actually appear unpleasant?
 Category: Taṇhā
-Tags: 
+Tags:
 Sutta References: MN 75; AN 6.42; AN 7.49
 Date Entered: 12-28-2025
 Last Revised: 12-28-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -6,9 +6,9 @@ Sutta References:
 Date Entered: 07-13-2025
 Last Revised: 07-13-2025
 Review Status: Not started
-Level: 
+Level:
 Priority: 1
-Number: 
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

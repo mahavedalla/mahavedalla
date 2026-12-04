@@ -1,14 +1,14 @@
 ---
 Question: Whether certain crafts are conducive to the development of virtue?
 Category: Sippā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 12-09-2025
 Last Revised: 12-09-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

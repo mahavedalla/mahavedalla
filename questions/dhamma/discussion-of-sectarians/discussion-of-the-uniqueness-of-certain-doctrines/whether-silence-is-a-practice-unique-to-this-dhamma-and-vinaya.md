@@ -1,14 +1,14 @@
 ---
 Question: Whether silence is a practice unique to this Dhamma and Vinaya?
 Category: Aññatitthiya
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 04-30-2026
 Last Revised: 04-30-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

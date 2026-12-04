@@ -1,14 +1,14 @@
 ---
 Question: Whether the practice of generosity is nourishing to a practitioner incapable of devoting all of their time to meditation?
 Category: Dāna
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 02-10-2026
 Last Revised: 02-10-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -18,7 +18,7 @@ Draft: true
 
 1. Tan Ajaan Geoff Merit as Medicine 9-5-14
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether all steps of the instructions on mindfulness of breathing are to be developed?
 Category: Ānāpāṇasati
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 04-10-2026
 Last Revised: 04-10-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

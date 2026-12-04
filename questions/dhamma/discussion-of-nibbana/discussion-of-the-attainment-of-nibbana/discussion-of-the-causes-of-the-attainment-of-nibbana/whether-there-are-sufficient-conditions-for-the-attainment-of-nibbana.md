@@ -8,12 +8,12 @@ Last Revised: 07-19-2025
 Review Status: Not started
 Level: 2
 Priority: 3
-Number: 
+Number:
 Draft: true
 ---
 
 # Whether there are sufficient conditions for the attainment of Nibbāna?
 
-<!-- 
+<!--
 Notes:
 Buddhism: A Very Short Introduction by Keown -->

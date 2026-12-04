@@ -3,9 +3,9 @@ Question: Whether the Buddha was a Brahmin?
 Category: Buddha
 Tags: Brahman, Brahmin, Brāhmaṇa, Hindu, Hinduism
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -13,7 +13,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

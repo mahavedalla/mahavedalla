@@ -1,14 +1,14 @@
 ---
 Question: Whether right effort includes generating desire for the development of skillful states and so on?
 Category: Sammāvāyamo
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 05-29-2026
 Last Revised: 05-29-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,7 +1,7 @@
 ---
 Question: Whether suicide is permissible?
 Category: Sīla
-Tags: 
+Tags:
 Sutta References: SN 4.23; SN 54.9
 Date Entered: 03-28-2025
 Last Revised: 08-21-2025

@@ -8,7 +8,7 @@ Last Revised: 10-27-2026
 Review Status: Not started
 Level:
 Priority:
-Number: 
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 Notes:
 
 I have in mind a nice vista or a healthy meal and the like, such as we see the Buddha and the Ariyas clearly enjoying in the Canon. 

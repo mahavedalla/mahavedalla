@@ -6,9 +6,9 @@ Sutta References: AN 10.175
 Date Entered: 03-18-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -18,7 +18,7 @@ Draft: true
 
 1. https://suttas.github.io/seeds/index.html#n1
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether the Buddha ever disparaged someone for asking a question?
-Category: 
-Tags: 
+Category:
+Tags:
 Sutta References: MN 109; MN 136; AN 6.44
 Date Entered: 09-06-2026
 Last Revised: 09-06-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

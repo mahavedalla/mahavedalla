@@ -1,14 +1,14 @@
 ---
 Question: Whether a sufficient distinction can be drawn between ordinary function and desire?
 Category: Chanda
-Tags: 
+Tags:
 Sutta References: MN 39; MN 75; SN 54.12
 Date Entered: 08-29-2025
 Last Revised: 08-29-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

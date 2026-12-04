@@ -8,7 +8,7 @@ Last Revised: 07-08-2025
 Review Status: Started
 Level:
 Priority:
-Number: 
+Number:
 Draft: true
 ---
 
@@ -23,7 +23,7 @@ In Brief:
 (5) Sañcaya Belaṭṭhaputta
 (6) Nigaṇṭha Nāṭaputta
 
-<!-- 
+<!--
 Further Reading:
 
 Citations for actual historical works about these gentlemen would be good; I know there should be some for Nigaṇṭha Nātaputta and the Ājīvakas.

@@ -1,14 +1,14 @@
 ---
 Question: Whether there is a trade-off between the gratification of craving and the stress and suffering of craving?
 Category: Taṇhā
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 12-28-2025
 Last Revised: 12-28-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

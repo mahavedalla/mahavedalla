@@ -8,7 +8,7 @@ Last Revised: 07-05-2025
 Review Status: Started
 Level: 2
 Priority: 1
-Number: 
+Number:
 Draft: true
 ---
 
@@ -45,7 +45,7 @@ Let us examine each family and its constituents in turn.
 
 3. Fink, C. K. (2013). Better to Be a Renunciant: Buddhism, Happiness, and the Good Life. Journal of Philosophy of Life, 3(2), 127-144.
 
-<!-- 
+<!--
 
 Notes:
 

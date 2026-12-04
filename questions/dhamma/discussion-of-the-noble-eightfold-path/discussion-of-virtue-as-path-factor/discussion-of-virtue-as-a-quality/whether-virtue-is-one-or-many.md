@@ -3,9 +3,9 @@ Question: Whether virtue is one or many?
 Category: Sīla
 Tags: Vsm. Sīlappabedhakathā
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -13,7 +13,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

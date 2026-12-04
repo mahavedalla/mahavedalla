@@ -1,8 +1,8 @@
 ---
 Question: Whether wisdom exists in the body or mind?
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -10,7 +10,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

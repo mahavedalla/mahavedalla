@@ -1,14 +1,14 @@
 ---
 Question: Whether a Buddha can physically strike a living being?
 Category: Buddha
-Tags: 
+Tags:
 Sutta References: DHP-a 15
 Date Entered: 02-16-2026
 Last Revised: 02-16-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

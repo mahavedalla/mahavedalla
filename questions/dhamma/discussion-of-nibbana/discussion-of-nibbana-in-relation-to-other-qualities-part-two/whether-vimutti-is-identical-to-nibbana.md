@@ -8,13 +8,13 @@ Last Revised: 07-15-2025
 Review Status: Started
 Level: 2
 Priority: 2
-Number: 
+Number:
 Draft: true
 ---
 
 # Whether vimutti is identical to Nibbāna?
 
-<!-- 
+<!--
 
 Notes:
 

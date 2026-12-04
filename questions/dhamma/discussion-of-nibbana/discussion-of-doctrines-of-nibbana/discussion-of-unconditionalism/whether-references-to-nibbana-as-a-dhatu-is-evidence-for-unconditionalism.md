@@ -1,14 +1,14 @@
 ---
 Question: Whether references to Nibbāna as a 'dhātu' is evidence for unconditionalism?
 Category: Nibbāna
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 09-11-2025
 Last Revised: 09-11-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -20,7 +20,7 @@ Draft: true
 
 2. Daniel Aitken. (2023, December 28). Bhikkhu Bodhi’s surprising and profound description of Nibbana! YouTube. https://www.youtube.com/watch?v=C14mPtYQres
 
-<!-- 
+<!--
 
 Notes:
 

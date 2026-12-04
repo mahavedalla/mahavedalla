@@ -1,14 +1,14 @@
 ---
 Question: Whether the practice of mettā is beneficial?
 Category: Mettā
-Tags: 
+Tags:
 Sutta References: AN 3.69; AN 11:15
 Date Entered: 04-10-2026
 Last Revised: 04-10-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

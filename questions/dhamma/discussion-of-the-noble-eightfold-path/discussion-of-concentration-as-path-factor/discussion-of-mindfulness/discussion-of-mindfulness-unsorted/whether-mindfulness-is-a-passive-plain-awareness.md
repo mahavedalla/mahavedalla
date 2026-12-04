@@ -1,14 +1,14 @@
 ---
 Question: Whether mindfulness is a passive, plain awareness?
 Category: Sati
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 02-10-2026
 Last Revised: 02-10-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -24,7 +24,7 @@ Draft: true
 
 4. https://suttas.hillsidehermitage.org/?q=mn10#comment1
 
-<!-- 
+<!--
 
 Notes:
 

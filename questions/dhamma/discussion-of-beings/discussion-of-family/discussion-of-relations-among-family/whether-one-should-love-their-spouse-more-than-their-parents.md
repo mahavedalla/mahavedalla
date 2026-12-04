@@ -1,14 +1,14 @@
 ---
 Question: Whether one should love their spouse more than their parents?
 Category: Kula
-Tags: 
-Sutta References: 
+Tags:
+Sutta References:
 Date Entered: 10-17-2025
 Last Revised: 10-17-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

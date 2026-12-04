@@ -4,9 +4,9 @@ Category: Vācā
 Sutta References: MN 31
 Tags: Sign_Language
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -14,7 +14,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

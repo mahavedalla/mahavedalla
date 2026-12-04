@@ -1,14 +1,14 @@
 ---
 Question: Whether suffering and stress can touch one whose mind is developed in mettā?
 Category: Mettā
-Tags: 
+Tags:
 Sutta References: AN 10.219
 Date Entered: 10-11-2025
 Last Revised: 10-11-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

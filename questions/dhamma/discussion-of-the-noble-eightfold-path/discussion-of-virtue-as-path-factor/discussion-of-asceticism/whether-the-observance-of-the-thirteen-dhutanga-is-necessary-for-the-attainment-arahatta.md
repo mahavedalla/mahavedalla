@@ -6,9 +6,9 @@ Sutta References: MN 113, Mv.1.??, SN 38.1
 Date Entered: 03-23-2025
 Last Revised: 04-21-2025
 Review Status: In progress
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 

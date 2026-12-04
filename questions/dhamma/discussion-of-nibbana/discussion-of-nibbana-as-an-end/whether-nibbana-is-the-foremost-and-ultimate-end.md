@@ -1,14 +1,14 @@
 ---
 Question: Whether Nibbāna is the foremost and ultimate end?
 Category: Nibbāna
-Tags: 
+Tags:
 Sutta References: SN 23.1
 Date Entered: 08-31-2025
 Last Revised: 08-31-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

@@ -1,14 +1,14 @@
 ---
 Question: Whether liberation is conditioned?
 Category: Vimutti
-Tags: 
+Tags:
 Sutta References: AN 10.107
 Date Entered: 09-15-2025
 Last Revised: 09-15-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 

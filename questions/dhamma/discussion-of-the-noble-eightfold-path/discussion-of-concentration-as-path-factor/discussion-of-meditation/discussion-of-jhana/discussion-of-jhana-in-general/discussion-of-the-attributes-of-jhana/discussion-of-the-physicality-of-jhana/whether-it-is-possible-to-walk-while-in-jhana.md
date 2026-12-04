@@ -6,15 +6,15 @@ Sutta References: AN 3.63
 Date Entered: 03-23-2025
 Last Revised: 10-27-2026
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
 # Whether it is possible to walk while in jhāna?
 
-<!-- 
+<!--
 
 Notes:
 

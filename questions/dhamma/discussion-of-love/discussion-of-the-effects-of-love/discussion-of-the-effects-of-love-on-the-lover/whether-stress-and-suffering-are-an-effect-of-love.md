@@ -1,14 +1,14 @@
 ---
 Question: Whether stress and suffering are an effect of love?
 Category: Pema
-Tags: 
+Tags:
 Sutta References: SNP 1.3.36
 Date Entered: 10-10-2025
 Last Revised: 10-10-2025
 Review Status: Not started
-Level: 
-Priority: 
-Number: 
+Level:
+Priority:
+Number:
 Draft: true
 ---
 
@@ -16,7 +16,7 @@ Draft: true
 
 ## Bibliography
 
-<!-- 
+<!--
 
 Notes:
 
