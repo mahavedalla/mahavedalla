@@ -13,7 +13,9 @@ All other content and whitespace are preserved.
 - Files requiring repair: 2326
 - Already conforming files: 15
 - Files with read errors: 0
-- Files repaired in this run: 0
+- Files repaired in this run: 3
+
+- Verified backup: `backups/questions_backup_20261204_212456_511021`
 
 ---
 
@@ -21,7 +23,7 @@ All other content and whitespace are preserved.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
 
-- Status: NOT APPLIED - outside selected sample
+- Status: REPAIRED
 
 | Line | Repair type | Before | After |
 |---:|---|---|---|
@@ -34,7 +36,7 @@ All other content and whitespace are preserved.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md`
 
-- Status: NOT APPLIED - outside selected sample
+- Status: REPAIRED
 
 | Line | Repair type | Before | After |
 |---:|---|---|---|
@@ -46,7 +48,7 @@ All other content and whitespace are preserved.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md`
 
-- Status: NOT APPLIED - outside selected sample
+- Status: REPAIRED
 
 | Line | Repair type | Before | After |
 |---:|---|---|---|
