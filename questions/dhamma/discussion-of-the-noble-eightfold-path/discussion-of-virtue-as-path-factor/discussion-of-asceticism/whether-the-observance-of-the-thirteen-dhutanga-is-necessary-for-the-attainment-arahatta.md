@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether the observance of the thirteen dhutaṅgā is necessary for the attainment Arahatta?
+
 The observance of the thirteen dhutaṅgā is not necessary for the attainment of Arahatta, for it is said:
 
 Puna caparaṁ, bhikkhave, asappuriso

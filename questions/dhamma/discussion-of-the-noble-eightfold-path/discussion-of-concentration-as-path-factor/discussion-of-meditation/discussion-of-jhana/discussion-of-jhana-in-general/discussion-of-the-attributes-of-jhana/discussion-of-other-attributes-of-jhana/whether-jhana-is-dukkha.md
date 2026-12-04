@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether jhāna is dukkha?
+
 <!-- 
 
 Mistaken ideas about nibbana kr norman

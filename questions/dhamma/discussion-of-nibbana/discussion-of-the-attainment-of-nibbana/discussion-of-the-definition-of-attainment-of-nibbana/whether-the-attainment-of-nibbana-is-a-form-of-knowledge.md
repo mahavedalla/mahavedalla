@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether the attainment of Nibbāna is a form of knowledge?
+
 <!-- 
 
 Notes:

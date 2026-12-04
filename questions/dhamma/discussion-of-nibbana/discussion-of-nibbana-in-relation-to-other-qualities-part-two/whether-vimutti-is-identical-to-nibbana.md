@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether vimutti is identical to Nibbāna?
+
 <!-- 
 
 Notes:

@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether competition in learning is permissible to induce motivation?
+
 #
 
 ## Bibliography

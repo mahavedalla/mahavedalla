@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether Nibbāna has multiple referents?
+
 ## Bibliography
 
 <!-- 

@@ -14,6 +14,8 @@ Number:
 Draft: true
 ---
 
+# Whether dispassion is identical to Nibbāna?
+
 **Notes:**
 
 There are a couple of stock descriptions that I feel are relevant to this discussion. One, which appears in the famous Fire Sermon:

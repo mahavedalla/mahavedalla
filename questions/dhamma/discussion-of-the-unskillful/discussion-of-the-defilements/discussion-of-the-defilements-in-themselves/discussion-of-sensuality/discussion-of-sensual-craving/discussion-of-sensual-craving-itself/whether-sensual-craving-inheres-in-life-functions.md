@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether sensual craving inheres in life functions?
+
 <!-- 
 
 Notes:

@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Who were the six sectarian teachers?
+
 In Brief:
 
 (1) Pūraṇa Kassapa

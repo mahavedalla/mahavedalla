@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether one can extinguish or cause another to attain Nibbāna (parinibbāpeti) another?
+
 <!-- 
 
 Notes:

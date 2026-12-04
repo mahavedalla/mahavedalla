@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether a trainee misconceives Nibbāna?
+
 ## Bibliography
 
 <!-- 

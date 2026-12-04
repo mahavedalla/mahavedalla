@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether there are sufficient conditions for the attainment of Nibbāna?
+
 <!-- 
 Notes:
 Buddhism: A Very Short Introduction by Keown -->

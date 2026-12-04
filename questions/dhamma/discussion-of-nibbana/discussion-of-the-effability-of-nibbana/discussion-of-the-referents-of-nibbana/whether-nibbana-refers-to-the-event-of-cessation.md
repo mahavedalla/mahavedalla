@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether Nibbāna refers to the event of cessation?
+
 ## Bibliography
 <!-- 
 

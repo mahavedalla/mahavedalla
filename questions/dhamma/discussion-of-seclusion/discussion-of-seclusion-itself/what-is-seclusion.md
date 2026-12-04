@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# What is seclusion?
+
 <!-- 
 
 Notes:

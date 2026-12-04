@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether one in the first jhāna still experiences physical perceptions?
+
 ## Bibliography
 
 1. https://www.leighb.com/jhanantp.htm

@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether the teaching on not-self is strategic?
+
 ## Bibliography
 
 1. Anderson, T. (1975). Anattā: A Reply to Richard Taylor. Philosophy East and West, 25(2), 187–193. https://doi.org/10.2307/1397939

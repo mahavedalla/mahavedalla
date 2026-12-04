@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether it is possible to walk while in jhāna?
+
 <!-- 
 
 Notes:

@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Whether the first jhāna is sufficient for the Arahantship?
+
 <!-- 
 
 "Sufficient" is perhaps a misnomer. The question does not ask if the first jhāna is a sufficient cause for Arahatta (if first jhāna, then Arahatta), but whether or not it is possible to attain Arahatta without any of the jhānas except the first, or something like that : i.e., is it enough?

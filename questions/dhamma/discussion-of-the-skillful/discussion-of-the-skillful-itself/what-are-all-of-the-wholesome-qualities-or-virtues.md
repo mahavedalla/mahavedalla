@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# What are all of the wholesome qualities or virtues?
+
 <!-- 
 
 Notes:

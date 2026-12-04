@@ -12,6 +12,8 @@ Number:
 Draft: true
 ---
 
+# Is Nibbāna attained gradually or suddenly?
+
 <!-- 
 
 Notes:
