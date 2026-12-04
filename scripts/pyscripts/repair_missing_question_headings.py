@@ -88,10 +88,26 @@ def add_heading(text, closing_index, question):
     # Preserve the file's existing newline convention.
     newline = "\r\n" if "\r\n" in text else "\n"
 
+    # Ensure the closing YAML delimiter ends with a newline.
     if not lines[closing_index].endswith(("\n", "\r")):
         lines[closing_index] += newline
 
-    insertion = [f"# {question}{newline}", newline]
+    # Check whether the original body already begins with a blank line.
+    body_lines = lines[closing_index + 1:]
+    body_starts_with_blank = (
+        bool(body_lines) and not body_lines[0].strip()
+    )
+
+    # Insert one blank line before the heading.
+    # Preserve an existing blank line after the heading, if present.
+    insertion = [
+        newline,
+        f"# {question}{newline}",
+    ]
+
+    if not body_starts_with_blank:
+        insertion.append(newline)
+
     lines[closing_index + 1:closing_index + 1] = insertion
 
     return "".join(lines)
