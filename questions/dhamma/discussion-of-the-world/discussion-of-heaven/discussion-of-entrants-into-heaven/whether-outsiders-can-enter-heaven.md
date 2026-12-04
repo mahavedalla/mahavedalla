@@ -14,6 +14,10 @@ Draft: true
 
 # Whether outsiders can enter heaven?
 
+## Bibliography
+
+<!-- 
+
 In Brief:
 
 Yes, outsiders can enter heaven. Whether or not it is probable, or whether or not they can attain Nibbāna, is another matter<!-- insert link to article on this -->.
@@ -67,7 +71,7 @@ At MN 41, the Buddha lists the ten conditions (dasakusalakammapatha<!-- three fo
  "evaṃ dhammacariyāsamacariyāhetu kho, gahapatayo, evamidhekacce sattā kāyassa bhedā paraṃ maraṇā sugatiṃ saggaṃ lokaṃ upapajjanti.
 
  Here, it can be seen that the conditions the Buddha listed for a heavenly rebirth do not include being a sāvaka. Now, we must not indulge the facile assumption that this sutta definitively proves that these conditions are sufficient for a heavenly rebirth; and thus it is definitive evidence that outsiders can be reborn in heaven. <!-- For instance, MN 135 or 136 where the Buddha talks about good and bad people having bad and good destinations -->However, it seems prima facie reasonable to defeasibly assume from this list that an outsider who fulfills these conditions can be reborn in heaven, in the absense of defeating evidence; and thus, this is the second way by which it can be known that outsiders can enter heaven.
- 
 
+-->
 
 

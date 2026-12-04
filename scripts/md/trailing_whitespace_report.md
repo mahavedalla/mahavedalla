@@ -7,44 +7,13 @@ This report is read-only: no question files were modified.
 
 ## Summary
 
-- Files with trailing whitespace: 2330
-- Lines with trailing whitespace: 12598
-- Blank lines with whitespace: 18
+- Files with trailing whitespace: 2328
+- Lines with trailing whitespace: 12586
+- Blank lines with whitespace: 17
 - Possible intentional Markdown line breaks: 5
 - Lines with trailing tabs: 0
 
 ## Findings
-
-### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-an-act-performed-under-the-influence-of-the-defilements-is-free.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 4 | Trailing space | 1 (space) |
-| 5 | Trailing space | 1 (space) |
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
-### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 4 | Trailing space | 1 (space) |
-| 5 | Trailing space | 1 (space) |
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
-### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-consequences-of-action-is-deserved.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 21 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
 
@@ -55,7 +24,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md`
 
@@ -161,7 +130,7 @@ This report is read-only: no question files were modified.
 |---:|---|---|
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-actions-are-disposed-to-produce-certain-fruits.md`
+### `questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -170,7 +139,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/What causes being to be reborn inferior and superi 1d8e99d0911281b09ef1d238b05281af.md`
+### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -219,12 +188,12 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-the-doctrine-of-kamma-is-categorial.md`
+### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-the-doctrine-of-kamma-is-categorical.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-the-effect-of-an-action-depends-on-the-qualities-of-the-person-to-whom-it-is-directed.md`
 
@@ -276,6 +245,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-alms/whether-alms-should-be-given-in-abundance.md`
 
@@ -561,7 +531,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-awakening/discussion-of-awakening-in-relation-to-nibbana/whether-awakening-precedes-nibbana-structurally.md`
 
@@ -681,7 +651,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-awakening/discussion-of-the-causes-of-awakening/whether-awakening-can-be-attained-without-a-teacher,-but-through-individual-study-and-implementation-of-the-suttas.md`
+### `questions/dhamma/discussion-of-awakening/discussion-of-the-causes-of-awakening/whether-awakening-can-be-attained-without-a-teacher-but-through-individual-study-and-implementation-of-the-suttas.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -745,10 +715,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-brahmans/did-the-buddha-ever-show-deference-to-brahmins.md`
 
@@ -766,7 +736,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-demons/did-the-buddha-acknowledge-the-existence-of-demons.md`
 
@@ -786,14 +756,14 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallana's-lay-name.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-mogallana/what-was-venerable-moggallanas-lay-name.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-disciples/discussion-of-venerable-sariputta/on-what-occasion-did-the-venerable-sariputta-attain-arahatta.md`
 
@@ -849,7 +819,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-family-duties/whether-it-is-permissible-to-abandon-one's-duties-to-family-for-the-noble-search.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-family/discussion-of-family-duties/whether-it-is-permissible-to-abandon-ones-duties-to-family-for-the-noble-search.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -944,7 +914,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-gods/discussion-of-heavenly-gods/whether-heavenly-devas-have-defilements.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-gods/discussion-of-heavenly-gods/whether-devas-have-defilements.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -953,7 +923,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-gods/discussion-of-incorporeal-devas/whether-incorporeal-devas-are-capable-of-assuming-a-corporeal-form.md`
 
@@ -1189,7 +1159,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-individuals/was-this-assaji-the-same-as-the-one-belonging-to-the-bhikkhu-pancavaggiya-the-group-of-five-monks-who-received-the-buddha's-first-discourse.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-individuals/was-this-assaji-the-same-as-the-one-belonging-to-the-bhikkhu-pancavaggiya-the-group-of-five-monks-who-received-the-buddhas-first-discourse.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -1220,14 +1190,14 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-individuals/who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddha's-first-discourse,-the-dhammacakkappavattana-sutta.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-individuals/who-were-the-monks-belonging-to-the-pancavaggiya-the-group-of-five-monks-taught-the-buddhas-first-discourse-the-dhammacakkappavattana-sutta.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-arahantship-itself/whether-arahantship-is-a-form-of-knowledge.md`
 
@@ -1545,7 +1515,7 @@ This report is read-only: no question files were modified.
 | 19 | Trailing space | 1 (space) |
 | 23 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant's-knowledge--vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant-still-has-right-view.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -1554,7 +1524,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahant-still-has-right-view.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-knowledge-of-arahantship/whether-an-arahants-knowledge-vision-of-the-destruction-of-the-taints-is-continuous-and-constant.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -1680,21 +1650,22 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahant-will-take-up-another-body-at-death.md.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahant-will-take-up-another-body-after-death.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-an-arahants-ordinary-desires-contradict-their-nature.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 10 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-arahants-are-reborn.md`
 
@@ -1722,7 +1693,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
+| 21 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-properties-of-the-arahant/discussion-of-other-properties-of-an-arahant-part-two/whether-the-five-aggregates-have-ceased-for-a-living-arahant.md`
 
@@ -1828,7 +1799,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/can-an-arahant-experience-greed,-hatred,-and-delusion.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/can-an-arahant-experience-greed-hatred-and-delusion.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -1869,7 +1840,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/whether-a-living-arahant-is-subject-to-kamma.md`
 
@@ -1955,7 +1926,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-is-capable-of/is-it-possible-that-an-arahant-could-not-possess-the-dibbacakkhu-divine-eye,-the-ability-to-see-beings-passing-away-and-being-reborn-according-to-their-kamma.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-is-capable-of/is-it-possible-that-an-arahant-could-not-possess-the-dibbacakkhu-divine-eye-the-ability-to-see-beings-passing-away-and-being-reborn-according-to-their-kamma.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -1996,7 +1967,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-non-return/whether-an-anagami-can-engage-in-sexuality.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-non-return/whether-an-anagami-can-engage-in-sexual-activity.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2048,12 +2019,11 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 6 | Trailing space | 1 (space) |
-| 7 | Trailing space | 1 (space) |
-| 8 | Trailing space | 1 (space) |
 | 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/what-are-the-different-means-e.g.,-teachings-by-which-sotapatti-can-be-attained.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/what-are-the-different-means-eg-teachings-by-which-sotapatti-can-be-attained.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2062,12 +2032,12 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-a-sotapatti-can-violate-the-five-precepts.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-a-sotapanna-can-violate-the-five-precepts.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-stream-entry/whether-one-glimpses-nibbana-with-the-attainment-of-stream-entry.md`
 
@@ -2100,10 +2070,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/how-many-buddhas-are-mentioned-in-the-canon.md`
 
@@ -2118,10 +2088,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-buddhahood-generally/whether-a-buddha-is-necessary-for-our-enlightenment.md`
 
@@ -2207,7 +2177,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-bodhisatta/what-were-the-circumstances-surrounding-the-buddha's-birth.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-bodhisatta/what-were-the-circumstances-surrounding-the-buddhas-birth.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2428,13 +2398,13 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 2 | Trailing space | 1 (space) |
 | 3 | Trailing space | 1 (space) |
 | 4 | Trailing space | 1 (space) |
 | 5 | Trailing space | 1 (space) |
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-himself-part-two/whether-the-buddha-was-detached-from-material-things.md`
 
@@ -2454,7 +2424,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/did-the-buddha-call-people-immoral-or-moral,-bad-or-evil,-etc..md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/did-the-buddha-call-people-immoral-or-moral-bad-or-evil-etc.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2476,10 +2446,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-appointed-a-successor.md`
 
@@ -2501,7 +2471,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-question.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddha-in-relation-to-other-beings/whether-the-buddha-ever-disparaged-someone-for-asking-a-question.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2573,7 +2543,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddha's-omniscience-was-gained-before,-on,-or-after-his-attainment-of-nibbana.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddha-developed-mindfulness-of-breathing-to-attain-nibbana.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2582,7 +2552,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddha-developed-mindfulness-of-breathing-to-attain-nibbana.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-awakening/whether-the-buddhas-omniscience-was-gained-before-on-or-after-his-attainment-of-nibbana.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2606,10 +2576,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/did-the-buddha-eat-one-meal-a-day.md`
 
@@ -2633,11 +2603,11 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 6 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+| 23 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/how-tall-was-the-buddha.md`
 
@@ -2648,7 +2618,13 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddha's-body-was-an-emanation.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddha-experienced-physical-ailments.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 19 | Trailing space | 1 (space) |
+
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddhas-body-was-an-emanation.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2657,12 +2633,6 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddha-experienced-physical-ailments.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
 | 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-bodily-life/whether-the-buddhas-physical-body-or-part-thereof-was-permanent.md`
@@ -2680,10 +2650,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-parinibbana/how-did-the-buddha-die.md`
 
@@ -2774,10 +2744,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-powers/whether-the-buddha-possessed-psychic-powers.md`
 
@@ -2841,7 +2811,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-relationships/discussion-of-the-buddhas-family/who-were-the-buddha's-parents.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-buddhas-relationships/discussion-of-the-buddhas-family/who-were-the-buddhas-parents.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -2883,7 +2853,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic-following-his-awakening.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-the-designations-of-the-buddha/whether-the-buddha-is-suitably-called-an-ascetic.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3038,7 +3008,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 17 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/what-is-the-buddha's-advice-for-fear.md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/what-is-the-buddhas-advice-for-fear.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3073,10 +3043,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-encouraged-his-disciples-to-only-sleep-four-hours.md`
 
@@ -3087,19 +3057,11 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith copy.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
-
 ### `questions/dhamma/discussion-of-beings/discussion-of-the-buddha/discussion-of-what-was-praised-by-the-buddha-part-two/whether-the-buddha-ever-encouraged-faith.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 10 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 | 20 | Trailing space | 1 (space) |
 
@@ -3134,7 +3096,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-beings/discussion-of-the-gandhabba/when-does-life-begin..md`
+### `questions/dhamma/discussion-of-beings/discussion-of-the-gandhabba/when-does-life-begin.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3351,6 +3313,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-birth/discussion-of-the-merits-of-birth/whether-birth-is-a-good-thing.md`
 
@@ -3566,7 +3529,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-calm/whether-the-jhanas-are-necesary-for-full-tranquility-or-whether-access-concentration-suffices.md`
+### `questions/dhamma/discussion-of-calm/whether-the-jhanas-are-necesary-for-full-calm-or-whether-access-concentration-suffices.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3593,7 +3556,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-chronicles/who-was-the-first-to-go-forth.md`
 
@@ -3602,7 +3565,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-chronicles/who-were-the-first-followers-of-the-buddha.md`
 
@@ -3611,9 +3574,9 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-complete-understanding/whether-the-full-understanding-of-sensual-pleasures,-form,-and-feelings-is-the-same.md`
+### `questions/dhamma/discussion-of-complete-understanding/whether-the-full-understanding-of-sensual-pleasures-form-and-feelings-is-the-same.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3803,7 +3766,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-crafts/whether-craftsmanship-can-be-hindrance.md`
+### `questions/dhamma/discussion-of-crafts/whether-craftsmanship-can-be-a-hindrance.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -3833,7 +3796,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-delight/whether-delight-is-a-defilement.md`
 
@@ -3925,7 +3888,8 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 12 | Trailing space | 1 (space) |
 | 13 | Trailing space | 1 (space) |
-| 35 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+| 39 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-dispassion/discussion-of-dispassion-itself/discussion-of-the-identity-of-dispassion/whether-dispassion-pertains-only-to-passion-or-other-defilements.md`
 
@@ -4306,7 +4270,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-exhortation/what-is-the-buddha's-advice-for-loneliness.md`
+### `questions/dhamma/discussion-of-exhortation/what-is-the-buddhas-advice-for-loneliness.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -4414,7 +4378,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-qualified.md`
+### `questions/dhamma/discussion-of-friendship/discussion-of-association-with-fools/whether-dissociation-from-fools-is-unqualified.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -4464,7 +4428,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-friendship/discussion-of-the-discernment-of-friends/how-does-one-come-to-learn-of-another's-qualities.md`
+### `questions/dhamma/discussion-of-friendship/discussion-of-the-discernment-of-friends/how-does-one-come-to-learn-of-anothers-qualities.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -4813,7 +4777,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma--vinaya.md`
+### `questions/dhamma/discussion-of-happiness/discussion-of-happiness-in-relation-to-beings/whether-happiness-is-in-some-sense-the-ultimate-end-of-this-dhamma-vinaya.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5019,7 +4983,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-another's-happiness-can-be-known-directly.md`
+### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-anothers-happiness-can-be-known-directly.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5030,7 +4994,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-another's-happiness-can-be-known-inferentially.md`
+### `questions/dhamma/discussion-of-happiness/discussion-of-the-knowledge-of-happiness/whether-anothers-happiness-can-be-known-inferentially.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5471,7 +5435,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-one-can-have-direct-knowledge-of-another's-mind.md`
+### `questions/dhamma/discussion-of-knowledge/discussion-of-direct-knowledge/whether-one-can-have-direct-knowledge-of-anothers-mind.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5641,7 +5605,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-knowledge/discussion-of-particular-forms-of-knowledge/whether-knowledge--vision-is-conditioned.md`
+### `questions/dhamma/discussion-of-knowledge/discussion-of-particular-forms-of-knowledge/whether-knowledge-vision-is-conditioned.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5832,59 +5796,50 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-lay-discipleship/Who was the first to become a lay follower by mean 1d8e99d0911281b5a176da4907727e66.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
-
 ### `questions/dhamma/discussion-of-lay-discipleship/how-does-one-become-an-lay-follower-upasaka.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/what-rules-is-a-lay-follower-expected-to-keep.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-an-upasaka-become-a-anagami.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-an-upasaka-become-a-sakadagami.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-an-upasaka-become-a-sotapanna.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-it-is-permissible-for-a-lay-disciple-to-participate-in-a-religious-ceremony-of-another-religion.md`
 
@@ -5896,6 +5851,15 @@ This report is read-only: no question files were modified.
 | 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-lay-discipleship/whether-lay-people-are-justified-in-indulging-in-sensual-pleasures.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+
+### `questions/dhamma/discussion-of-lay-discipleship/who-was-the-first-to-become-a-lay-follower-by-means-of-the-triple-refuge.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -5940,7 +5904,7 @@ This report is read-only: no question files were modified.
 | 19 | Trailing space | 1 (space) |
 | 23 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-beneficial.md`
+### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-attributes-of-learning/whether-learning-is-expedient.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -6181,7 +6145,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-learning/discussion-of-the-modes-of-learning/whether-there-are-different-aspects-of-learning.md`
+### `questions/dhamma/discussion-of-learning/discussion-of-the-modes-of-learning/whether-learning-has-different-modes.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -6207,7 +6171,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
+| 21 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-learning/whether-there-is-an-upper-limit-to-the-amount-of-study.md`
 
@@ -6308,7 +6272,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-liberation/discussion-of-liberation-itself/whether-vimutti-is-from-the-defilments.md`
+### `questions/dhamma/discussion-of-liberation/discussion-of-liberation-itself/whether-vimutti-is-from-the-defilements.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -7442,8 +7406,8 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
-| 27 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
+| 29 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/is-nibbana-a-mere-absence.md`
 
@@ -7472,7 +7436,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/whether-nibbana-is-a-state,-dimension,-or-place.md`
+### `questions/dhamma/discussion-of-nibbana/discussion-of-nibbana-itself/discussion-of-the-ontology-of-nibbana-part-one/whether-nibbana-is-a-state-dimension-or-place.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -7573,7 +7537,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-relations-to-nibbana/does-one-become-united-with-nibbana.md`
 
@@ -7584,7 +7548,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-relations-to-nibbana/is-nibbana-collective,-i.e.,-is-there-one-nibbana-that-a-multitude-attain.md`
+### `questions/dhamma/discussion-of-nibbana/discussion-of-relations-to-nibbana/is-nibbana-collective-ie-is-there-one-nibbana-that-a-multitude-attain.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -7651,7 +7615,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-causes-of-the-attainment-of-nibbana/whether-nibbana-can-be-obtained-while-quarreling-isn't-abandoned.md`
+### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-causes-of-the-attainment-of-nibbana/whether-nibbana-can-be-obtained-while-quarreling-isnt-abandoned.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -7685,7 +7649,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-definition-of-attainment-of-nibbana/whether-the-attainment-of-nibbana-is-a-form-of-knowledge.md`
 
@@ -7694,7 +7658,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-definition-of-attainment-of-nibbana/whether-the-attainment-of-nibbana-is-a-good-in-itself.md`
 
@@ -7734,7 +7698,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-gradualness-of-the-attainment-of-nibbana/whether-nibbana-can-be-partially-attained.md`
 
@@ -7787,7 +7751,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/whether-nibbana-is-limitless,-infinite,-or-immeasurable.md`
+### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/whether-nibbana-is-limitless-infinite-or-immeasurable.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -8082,7 +8046,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 17 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-effability-of-nibbana/discussion-of-the-referents-of-nibbana/whether-nibbana-refers-to-the-event-of-cessation.md`
 
@@ -8093,16 +8057,16 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 16 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-existence-or-possibility-of-nibbana/does-nibbana-exist.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-existence-or-possibility-of-nibbana/whether-belief-in-the-existence-of-nibbana-requires-justification.md`
 
@@ -8182,7 +8146,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-knowledge-of-nibbana/whether-knowledge-of-nibbana-is-identical-to-knowledge-of-the-attainment-of-nibbana.md`
 
@@ -8285,7 +8249,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 17 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-those-who-attain-nibbana/whether-one-can-extinguish-or-cause-another-to-attain-nibbana-parinibbapeti-another.md`
 
@@ -8294,7 +8258,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-those-who-attain-nibbana/why-do-some-not-attain-nibbana.md`
 
@@ -8566,7 +8530,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-phenomena/discussion-of-causality/discussion-of-dependent-origination/where-is-dependent-origination-ended-e.g.,-between-feeling-and-craving.md`
+### `questions/dhamma/discussion-of-phenomena/discussion-of-causality/discussion-of-dependent-origination/where-is-dependent-origination-ended-eg-between-feeling-and-craving.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -9036,28 +9000,28 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 8 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-are-the-three-feelings.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-is-feeling.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 8 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 18 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-feelings/what-is-the-highest-gratification-of-feelings.md`
 
@@ -9235,10 +9199,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-phenomena/discussion-of-the-five-aggregates/discussion-of-the-ontology-of-the-five-aggregates/do-the-five-aggregates-have-any-essence.md`
 
@@ -9289,7 +9253,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-phenomena/whether-some-things-exist-and-do-not-exist.md`
+### `questions/dhamma/discussion-of-phenomena/whether-some-things-exist-and-some-do-not.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -9756,7 +9720,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-a-threshold-of-questions-that-could-be-asked-about-the-dhamma--vinaya-beyond-which-no-further-questions-are-necessary.md`
+### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-a-threshold-of-questions-that-could-be-asked-about-the-dhamma-vinaya-beyond-which-no-further-questions-are-necessary.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -9767,7 +9731,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma--vinaya.md`
+### `questions/dhamma/discussion-of-questions-and-answers/whether-there-is-any-limit-to-the-number-of-legitimate-questions-that-could-be-asked-about-the-dhamma-vinaya.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -10211,14 +10175,14 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-ritual/discussion-of-customs-regarding-dhamma-talks/was-it-appropriate-to-listen-to-the-buddha's-dhamma-on-a-high-seat.md`
+### `questions/dhamma/discussion-of-ritual/discussion-of-customs-regarding-dhamma-talks/was-it-appropriate-to-listen-to-the-buddhas-dhamma-on-a-high-seat.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-death-rituals/is-it-appropriate-for-a-monk-to-die-in-an-inhabited-area.md`
 
@@ -10374,7 +10338,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-homage/discussion-of-objects-of-homage/whether-the-sangha-is-more-worthy-of-homage-than-the-buddha.md`
 
@@ -10503,14 +10467,14 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-ritual/discussion-of-meal-blessings/did-bhikkhus-in-the-buddha's-time-offer-meal-blessings.md`
+### `questions/dhamma/discussion-of-ritual/discussion-of-meal-blessings/did-bhikkhus-in-the-buddhas-time-offer-meal-blessings.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-ritual/discussion-of-ritual-as-purification/whether-rituals-can-purify-one-with-impure-conduct.md`
 
@@ -10930,7 +10894,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 5 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-seclusion-itself/whether-desire-for-seclusion-is-a-defilement.md`
 
@@ -11091,6 +11055,12 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 38 | Trailing space | 1 (space) |
 
+### `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/what-is-the-purpose-of-seclusion.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 13 | Trailing space | 1 (space) |
+
 ### `questions/dhamma/discussion-of-seclusion/discussion-of-the-purpose-of-seclusion/whether-seclusion-has-a-purpose.md`
 
 | Line | Finding | Trailing characters |
@@ -11148,9 +11118,9 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 12 | Trailing space | 1 (space) |
-| 18 | Trailing space | 1 (space) |
-| 32 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
+| 31 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-sectarians/discussion-of-the-capabilities-of-sectarians/whether-outsiders-can-enter-the-attainment-of-cessation.md`
 
@@ -11198,7 +11168,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 24 | Trailing space | 1 (space) |
+| 26 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-sectarians/discussion-of-the-uniqueness-of-certain-doctrines/whether-fasting-is-a-practice-unique-to-this-dhamma-and-vinaya.md`
 
@@ -12383,7 +12353,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-beneficial/what-is-the-meaning-of-this-statement:-"only-suffering-arises,-only-suffering-ceases.".md`
+### `questions/dhamma/discussion-of-the-beneficial/what-is-the-meaning-of-this-statement-only-suffering-arises-only-suffering-ceases.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -12397,7 +12367,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-beneficial/whether-there-is-a-distinction-between-the-purpose-of-life-and-the-purpose-of-the-holy-life.md`
 
@@ -12550,6 +12520,15 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
+### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-attributes-of-the-dhamma/whether-the-dhamma-is-immaterial.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+
 ### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-attributes-of-the-dhamma/whether-the-dhamma-is-immediately-apparent.md`
 
 | Line | Finding | Trailing characters |
@@ -12564,15 +12543,6 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 4 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
-### `questions/dhamma/discussion-of-the-dhamma/discussion-of-the-attributes-of-the-dhamma/whether-the-dhamma-is-material.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
@@ -13287,7 +13257,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/whether-attending-an-event-wherein-there-is-music-singing-dancing-etc.-such-as-a-party-or-wedding-violates-the-seventh-precept.md`
+### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-seventh-precept/discussion-of-violations-of-the-seventh-precept-part-one/whether-attending-an-event-wherein-there-is-music-singing-dancing-etc-such-as-a-party-or-wedding-violates-the-seventh-precept.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -13940,7 +13910,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-holy-life/discussion-of-the-purpose-of-the-holy-life/whether-the-foremost-goal-of-the-holy-life-is-one's-own-awakening.md`
+### `questions/dhamma/discussion-of-the-holy-life/discussion-of-the-purpose-of-the-holy-life/whether-the-foremost-goal-of-the-holy-life-is-ones-own-awakening.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -14174,7 +14144,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-attributes-of-jhana/discussion-of-other-attributes-of-jhana/whether-jhana-is-mundane-or-supramundane.md`
 
@@ -14202,7 +14172,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-attributes-of-jhana/discussion-of-the-physicality-of-jhana/whether-jhana-is-bodily-or-mental.md`
 
@@ -14352,7 +14322,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-ontology-of-jhana/What is jhāna 1d8e99d09112811e80f5d9081e063e10.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-jhana-in-general/discussion-of-the-ontology-of-jhana/what-is-jhana-1d8e99d09112811e80f5d9081e063e10.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -14560,7 +14530,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-jhana/discussion-of-the-first-jhana/whether-there-is-a-distinction-between-applied-and-sustained-thought.md`
 
@@ -14799,7 +14769,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-contemplation-of-loathsomeness/discussion-of-the-contemplation-of-loathsomeness-itself/whether-the-contemplation-of-loathsomeness-is-unique-to-this-dhamma--vinaya.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-contemplation-of-loathsomeness/discussion-of-the-contemplation-of-loathsomeness-itself/whether-the-contemplation-of-loathsomeness-is-unique-to-this-dhamma-vinaya.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -14935,7 +14905,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-one's-own-mind-or-being-a-better-person.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-ones-own-mind-or-being-a-better-person.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -15045,13 +15015,13 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 16 | Trailing space | 1 (space) |
+| 15 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sensual-desire-affects-recollection.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 15 | Trailing space | 1 (space) |
+| 14 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-the-establishments-of-mindfulness/whether-all-establishments-of-mindfulness-are-to-be-developed-or-is-it-necessary-only-to-develop-some.md`
 
@@ -15730,10 +15700,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-the-noble-eightfold-path-itself/whether-the-noble-eightfold-path-is-linear.md`
 
@@ -15878,10 +15848,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/discussion-of-asceticism-itself/whether-asceticism-consists-in-physical-austerities.md`
 
@@ -15910,10 +15880,10 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 35 | Trailing space | 1 (space) |
-| 41 | Trailing space | 1 (space) |
-| 59 | Trailing space | 1 (space) |
+| 37 | Trailing space | 1 (space) |
+| 43 | Trailing space | 1 (space) |
 | 61 | Trailing space | 1 (space) |
+| 63 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-asceticism/whether-there-is-a-distinction-between-asceticism-and-self-mortification.md`
 
@@ -16557,7 +16527,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-a-monks-duties/whether-a-bhikkhu's-duties-are-hierarchical.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-a-monks-duties/whether-a-bhikkhu-has-duties.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -16568,7 +16538,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-a-monks-duties/whether-a-bhikkhu-has-duties.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-a-monks-duties/whether-a-bhikkhus-duties-are-hierarchical.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -16743,15 +16713,6 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhu's-role-is-priestly.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhu-has-a-role.md`
 
 | Line | Finding | Trailing characters |
@@ -16785,7 +16746,16 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma--vinaya.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-priestly.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-preserve-the-expressed-dhamma-vinaya.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -16796,7 +16766,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma--vinaya.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-a-bhikkhus-role-is-to-transmit-the-expressed-dhamma-vinaya.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -16818,7 +16788,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-it-is-a-bhikkhu's-duty-to-teach.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-monks/discussion-of-the-role-of-a-monk/whether-it-is-a-bhikkhus-duty-to-teach.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -17287,7 +17257,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/discussion-of-the-purpose-of-virtue/whether-virtue-is-practiced-for-one's-own-sake-or-that-of-others.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-virtue-as-path-factor/discussion-of-virtue-as-a-quality/discussion-of-the-purpose-of-virtue/whether-virtue-is-practiced-for-ones-own-sake-or-that-of-others.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -17712,11 +17682,11 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 5 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+| 23 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-renunciation/whether-the-renunciation-of-sensuality-is-rationally-acceptable.md`
 
@@ -18336,7 +18306,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-impermanence/whether-the-development-of-the-perception-of-impermanence-alt:-inconstancy;-anicca-is-directly-conducive-to-nibbana.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-impermanence/whether-the-development-of-the-perception-of-impermanence-alt-inconstancy-anicca-is-directly-conducive-to-nibbana.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -18420,7 +18390,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-not-self/discussion-of-the-sense-of-self/what-is-the-sense-of-self,-i.e.,-is-it-a-perception,-formation,-or-feeling.md`
+### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-the-three-characteristics/discussion-of-not-self/discussion-of-the-sense-of-self/what-is-the-sense-of-self-ie-is-it-a-perception-formation-or-feeling.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -18637,7 +18607,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 15 | Trailing space | 1 (space) |
+| 13 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-wisdom-as-path-factor/discussion-of-wisdom-as-a-quality/discussion-of-wisdom-in-relation-to-other-qualities/whether-there-is-a-distinction-between-wisdom-and-consciousness.md`
 
@@ -19398,7 +19368,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-the-purpose-of-faith/whether-faith-in-the-buddha's-disciples-is-necessary.md`
+### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-faith/discussion-of-the-purpose-of-faith/whether-faith-in-the-buddhas-disciples-is-necessary.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -19632,7 +19602,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-non-ill-will/what-is-non–ill-will.md`
+### `questions/dhamma/discussion-of-the-skillful/discussion-of-particular-skillful-qualities/discussion-of-non-ill-will/what-is-nonill-will.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -20006,10 +19976,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-causes-of-the-unskillful/what-is-the-cause-of-all-evil.md`
 
@@ -20024,10 +19994,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-maxim-of-skillfulness/what-is-the-maxim-of-skillfulness.md`
 
@@ -20057,7 +20027,7 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/what-are-the-kusala-dhamma.md`
 
@@ -20090,10 +20060,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-skillful/discussion-of-the-skillful-itself/whether-evil-and-unskillfulness-are-identical.md`
 
@@ -20190,15 +20160,6 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/What is non-covetousness 1d8e99d09112816fb10ee003f4174f1d.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-abhijjha.md`
 
 | Line | Finding | Trailing characters |
@@ -20206,7 +20167,16 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
+
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-non-covetousness-1d8e99d09112816fb10ee003f4174f1d.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-covetousness/what-is-non-covetousness.md`
 
@@ -20217,7 +20187,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-drawbacks/what-is-the-gratification-in,-danger-of,-and-escape-from-the-world.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-drawbacks/what-is-the-gratification-in-danger-of-and-escape-from-the-world.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -20811,7 +20781,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-ignorance/discussion-of-the-knowledge-of-ignorance/whether-ignorance-is-ignorant-of-itself-i.e.-reflexive.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-ignorance/discussion-of-the-knowledge-of-ignorance/whether-ignorance-is-ignorant-of-itself-ie-reflexive.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -20882,7 +20852,7 @@ This report is read-only: no question files were modified.
 | 7 | Trailing space | 1 (space) |
 | 15 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/whether-upadhi-is-the-same-as-the-asava,-kilesa,-and-upadana.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-acquisitions/whether-upadhi-is-the-same-as-the-asava-kilesa-and-upadana.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -21203,10 +21173,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-craving/discussion-of-the-causes-of-craving/whether-ignorance-directly-causes-craving.md`
 
@@ -21771,7 +21741,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-the-effects-of-desire/whether-the-indulgence-of-desire-can-ever-extinguish-that-desire.md`
 
@@ -21784,7 +21754,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-those-who-desire/whether-one's-desires-are-as-alien-to-them-as-another's.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-desire/discussion-of-those-who-desire/whether-ones-desires-are-as-alien-to-them-as-anothers.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -22031,7 +22001,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 10 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-abstinence-from-sensuality/whether-sensuality-is-to-be-renounced.md`
@@ -22142,7 +22112,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-sensual-craving/discussion-of-sensual-craving-itself/whether-sensual-craving-is-bodily.md`
 
@@ -22356,7 +22326,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
-| 10 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-sensuality/discussion-of-the-abandonment-of-sensuality/whether-it-is-possible-to-eat-fine-foods-without-giving-rise-to-sensual-desire.md`
@@ -22500,21 +22470,21 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-defilements-in-general/What are the kilesā 1d8e99d09112817680c3d80948ae0f2b.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 9 | Trailing space | 1 (space) |
-| 10 | Trailing space | 1 (space) |
-| 11 | Trailing space | 1 (space) |
-| 19 | Trailing space | 1 (space) |
-
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-defilements-in-general/discussion-of-the-destruction-of-the-defilements/whether-hypothetically-freedom-from-defilement-without-restraint-is-superior-to-freedom-with.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 4 | Trailing space | 1 (space) |
 | 5 | Trailing space | 1 (space) |
+| 9 | Trailing space | 1 (space) |
+| 10 | Trailing space | 1 (space) |
+| 11 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-defilements-in-themselves/discussion-of-the-defilements-in-general/what-are-the-kilesa-1d8e99d09112817680c3d80948ae0f2b.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
@@ -22700,10 +22670,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-the-destruction-of-the-defilements/whether-extinguishment-of-the-defilements-is-through-lack-of-sustenance-or-an-act-of-extinguishment.md`
 
@@ -22754,14 +22724,14 @@ This report is read-only: no question files were modified.
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/What is afflicted by the defilements 1d8e99d091128119bce3fc291d3d0ad1.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-defilements/discussion-of-those-afflicted-by-the-defilements/what-is-afflicted-by-the-defilements-1d8e99d091128119bce3fc291d3d0ad1.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/discussion-of-the-taints-themselves/what-are-the-asava.md`
 
@@ -22783,7 +22753,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/whether-knowledge--vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
+### `questions/dhamma/discussion-of-the-unskillful/discussion-of-the-taints/whether-knowledge-vision-of-the-destruction-of-the-taints-khinasava-is-the-same-as-the-destruction-of-the-taints.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -22815,9 +22785,9 @@ This report is read-only: no question files were modified.
 | 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 31 | Trailing space | 1 (space) |
-| 38 | Trailing space | 1 (space) |
-| 70 | Whitespace on blank line | 1 (space) |
+| 19 | Trailing space | 1 (space) |
+| 35 | Trailing space | 1 (space) |
+| 42 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-world/discussion-of-heaven/discussion-of-heaven-itself/whether-heaven-is-a-physical-place.md`
 
@@ -22958,7 +22928,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/How did the cosmos originate 1d8e99d0911281688c51c32c32d4b64b.md`
+### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-origins-of-the-world/how-did-the-cosmos-originate-1d8e99d0911281688c51c32c32d4b64b.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -22971,10 +22941,10 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 9 | Trailing space | 1 (space) |
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
-| 12 | Trailing space | 1 (space) |
-| 20 | Trailing space | 1 (space) |
+| 19 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-the-world/discussion-of-the-world-itself/discussion-of-the-world-in-relation-to-other-phenomena/whether-samsara-is-identical-to-the-world.md`
 
@@ -23478,7 +23448,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-necessity-of-this-science/whether-sacred-doctrine-pariyatti-is-necessary-whether,-besides-meditation,-sacred-doctrine-is-necessary.md`
+### `questions/dhamma/discussion-of-this-science/discussion-of-this-science-itself/discussion-of-the-necessity-of-this-science/whether-sacred-doctrine-pariyatti-is-necessary-whether-besides-meditation-sacred-doctrine-is-necessary.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -23699,7 +23669,7 @@ This report is read-only: no question files were modified.
 | Line | Finding | Trailing characters |
 |---:|---|---|
 | 11 | Trailing space | 1 (space) |
-| 15 | Trailing space | 1 (space) |
+| 17 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/discussion-of-truth/whether-there-is-more-than-one-truth.md`
 
@@ -23744,7 +23714,7 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
-### `questions/dhamma/discussion-of-vernacular/whether-the-usage-of-terms-such-as-"internal"-"interior"-"external"-and-"exterior"-is-aptly-applied-to-various-qualities-being-developed-on-the-path-such-as-virtue-happiness-and-so-on.md`
+### `questions/dhamma/discussion-of-vernacular/whether-the-usage-of-terms-such-as-internal-interior-external-and-exterior-is-aptly-applied-to-various-qualities-being-developed-on-the-path-such-as-virtue-happiness-and-so-on.md`
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
@@ -24061,6 +24031,12 @@ This report is read-only: no question files were modified.
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
 
+### `questions/dhamma/sort/whether-engagement-with-political-affairs-is-orthogonal-or-antithetical-to-the-holy-life.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 19 | Trailing space | 1 (space) |
+
 ### `questions/dhamma/sort/whether-evidentiality-is-beneficial-to-this-science.md`
 
 | Line | Finding | Trailing characters |
@@ -24082,6 +24058,14 @@ This report is read-only: no question files were modified.
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
+
+### `questions/dhamma/sort/whether-it-is-permissible-to-renounce-social-affairs.md`
+
+| Line | Finding | Trailing characters |
+|---:|---|---|
+| 19 | Trailing space | 1 (space) |
+| 29 | Trailing space | 1 (space) |
+| 53 | Trailing space | 1 (space) |
 
 ### `questions/dhamma/sort/whether-samsara-is-limited.md`
 
@@ -24113,12 +24097,6 @@ This report is read-only: no question files were modified.
 | 10 | Trailing space | 1 (space) |
 | 11 | Trailing space | 1 (space) |
 | 19 | Trailing space | 1 (space) |
-
-### `questions/methodology.md`
-
-| Line | Finding | Trailing characters |
-|---:|---|---|
-| 13 | Trailing space | 1 (space) |
 
 ### `questions/vinaya/discussion-of-confession-offenses/whether-juice-made-from-vegetables-cooked-in-allowables-is-allowable.md`
 
@@ -24206,6 +24184,7 @@ This report is read-only: no question files were modified.
 
 | Line | Finding | Trailing characters |
 |---:|---|---|
+| 44 | Trailing space | 1 (space) |
 | 45 | Trailing space | 1 (space) |
 | 46 | Trailing space | 1 (space) |
 | 47 | Trailing space | 1 (space) |
@@ -24213,11 +24192,10 @@ This report is read-only: no question files were modified.
 | 49 | Trailing space | 1 (space) |
 | 50 | Trailing space | 1 (space) |
 | 51 | Trailing space | 1 (space) |
-| 52 | Trailing space | 1 (space) |
-| 55 | Trailing space | 1 (space) |
-| 59 | Trailing space | 1 (space) |
-| 70 | Trailing space | 1 (space) |
-| 75 | Whitespace on blank line | 1 (space) |
+| 54 | Trailing space | 1 (space) |
+| 58 | Trailing space | 1 (space) |
+| 69 | Trailing space | 1 (space) |
+| 74 | Whitespace on blank line | 1 (space) |
 
 ### `questions/vinaya/whether-it-is-unbecoming-of-a-bhikkhu-to-express-physical-affection-towards-a-layman-or-by-such-as-by-stroking-the-head-or-hugging.md`
 
