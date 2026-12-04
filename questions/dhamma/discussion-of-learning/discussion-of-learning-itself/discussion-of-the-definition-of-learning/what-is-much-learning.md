@@ -1,5 +1,5 @@
 ---
-Question: What is bahussuta?
+Question: What is much learning?
 Category: Suta
 Tags:
 Sutta References: CV. codakenapaccavekkhitabbadhammā; Pv. attādānavaggo; DN 33; DN 34; MN 32; AN 10.17; AN 10.44; AN 10.50; AN 11.14
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# What is bahussuta?
+# What is much learning?
 
 ## Introduction
 

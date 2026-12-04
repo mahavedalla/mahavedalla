@@ -1,5 +1,5 @@
 ---
-Question: Whether there is a reason why monks, priests, and other religious fight with one another?
+Question: Whether there is a reason why monks, priests, and other religious quarrel?
 Category: Diṭṭhi
 Tags:
 Sutta References: AN 2.37
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether there is a reason why monks, priests, and other religious fight with one another?
+# Whether there is a reason why monks, priests, and other religious quarrel?
 
 ## Bibliography
 

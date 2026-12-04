@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether bahussuta and pariyatti are the same?
+# Whether bahussuta and pariyatti are the identical?
 
 ## Introduction
 

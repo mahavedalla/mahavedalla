@@ -1,5 +1,5 @@
 ---
-Question: Whether there are prerequisites for to be qualified to live in seclusion?
+Question: Whether there are prerequisites for living in seclusion?
 Category: Viveka
 Tags: seclusion; solitude
 Sutta References: DN 1; DN 2; MN 4; MN 27; MN 38; MN 94; MN 101; MN 125; AN 3.93; AN 4.198; AN 4.262; AN 5.114; 6.68; AN 10.99; UD 4.1

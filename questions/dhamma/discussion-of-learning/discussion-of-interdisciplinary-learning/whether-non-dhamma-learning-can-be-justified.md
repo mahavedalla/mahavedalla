@@ -1,5 +1,5 @@
 ---
-Question: Whether non-Dhamma learning justified?
+Question: Whether non-Dhamma learning can be justified?
 Category: Suta
 Tags:
 Sutta References: SN 51.1??
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether non-Dhamma learning justified?
+# Whether non-Dhamma learning can be justified?
 
 ## Bibliography
 

@@ -1,5 +1,5 @@
 ---
-Question: Is belief in rebirth required to be a disciple?
+Question: Whether belief in rebirth is necessary to be a disciple?
 Category: Diṭṭhi
 Tags:
 Sutta References:
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Is belief in rebirth required to be a disciple?
+# Whether belief in rebirth is necessary to be a disciple?
 
 ## Bibliography
 

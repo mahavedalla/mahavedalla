@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether there are different aspects of learning?
+# Whether learning has different modes?
 
 ## Introduction
 

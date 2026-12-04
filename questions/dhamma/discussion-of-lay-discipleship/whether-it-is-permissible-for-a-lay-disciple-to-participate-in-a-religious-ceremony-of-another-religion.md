@@ -1,5 +1,5 @@
 ---
-Question: Is it permissible for a Buddhist to participate in a religious ceremony of another religion?
+Question: Whether it is permissible for a lay disciple to participate in a religious ceremony of another religion?
 Category: Sāvaka
 Tags:
 Sutta References:
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Is it permissible for a Buddhist to participate in a religious ceremony of another religion?
+# Whether it is permissible for a lay disciple to participate in a religious ceremony of another religion?
 
 ## Bibliography
 

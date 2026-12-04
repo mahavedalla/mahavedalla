@@ -1,5 +1,5 @@
 ---
-Question: Whether craftsmanship is can be a hindrance?
+Question: Whether craftsmanship can be a hindrance?
 Category: Sippā
 Tags: 
 Sutta References: 
@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether craftsmanship is can be a hindrance?
+# Whether craftsmanship can be a hindrance?
 
 ## Bibliography
 

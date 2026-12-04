@@ -1,5 +1,5 @@
 ---
-Question: Whether Nibbāna is consciousness?
+Question: Whether Nibbāna is a form of consciousness?
 Category: Nibbāna
 Tags:
 Sutta References:
