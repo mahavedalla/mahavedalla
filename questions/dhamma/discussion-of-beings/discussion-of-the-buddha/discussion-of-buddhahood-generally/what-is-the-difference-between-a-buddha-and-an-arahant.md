@@ -1,8 +1,8 @@
 ---
 Question: What is the difference between a Buddha and an Arahant?
 Category: Buddha
-Sutta References: SN 22.58
 Tags: Arahatta
+Sutta References: SN 22.58
 Date Entered: 03-12-2025
 Last Revised: 10-27-2026
 Review Status: Not started
