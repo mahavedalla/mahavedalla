@@ -9,18 +9,14 @@ Manual review items may be intentional and require human judgment.
 ## Summary
 
 - Markdown files inspected: 2341
-- Files with objective violations: 120
-- Files with manual review items: 284
-- Objective file-level findings: 349
-- Manual review findings: 306
+- Files with objective violations: 119
+- Files with manual review items: 279
+- Objective file-level findings: 351
+- Manual review findings: 302
 - Duplicate filename groups: 0
 - Mixed-content folders: 26
 
 ## Files with Objective Violations or Review Items
-
-### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
-
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md`
 
@@ -409,30 +405,6 @@ Manual review items may be intentional and require human judgment.
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
-### `questions/dhamma/discussion-of-calm/whether-calm-is-a-distinct-path-from-insight-or-only-a-supportive-condition-for-it.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-calm/whether-calm-is-compatible-with-applied-and-sustained-thought-or-demands-their-cessation.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-calm/whether-calm-is-realized-through-suppression-of-the-hindrances-alone-or-requires-their-complete-abandonment.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-calm/whether-calm-pertains-primarily-to-concentration-or-also-to-virtue-and-wisdom.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-calm/whether-calm-precedes-insight-temporally-follows-it-or-may-be-developed-in-tandem.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
-### `questions/dhamma/discussion-of-calm/whether-the-jhanas-are-necesary-for-full-calm-or-whether-access-concentration-suffices.md`
-
-- **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-
 ### `questions/dhamma/discussion-of-chronicles/who-was-the-first-person-to-awaken-following-the-buddha.md`
 
 - **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
@@ -582,7 +554,6 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-liberation/discussion-of-the-divisions-of-liberation/what-are-the-kinds-of-deliverance-vimutti.md`
 
-- **OBJECTIVE — Body structure:** The question heading must be preceded by exactly one blank line after the closing YAML delimiter.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-love/discussion-of-the-effects-of-love/discussion-of-the-effects-of-love-outside-the-lover/whether-discord-between-lover-and-beloved-is-an-effect-of-love.md`
@@ -984,9 +955,12 @@ Manual review items may be intentional and require human judgment.
 
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
-### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-five-precepts/discussion-of-the-first-precept/whether-it-is-a-violation-of-the-first-precept-to-abort-zygote-embryo-or-fetus.md`
+### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-five-precepts/discussion-of-the-first-precept/whether-it-is-a-violation-of-the-first-precept-to-abort-a-a-zygote-embryo-or-fetus.md.md`
 
 - **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
+- **OBJECTIVE — Filename:** Duplicated Markdown extension (.md.md).
+- **OBJECTIVE — Filename:** Filename contains a period within its stem.
+- **OBJECTIVE — Filename:** Filename contains unsupported punctuation or characters.
 - **REVIEW — Filename and title:** Filename differs from the mechanically normalized YAML Question value (comparison only): 'whether-it-is-a-violation-of-the-first-precept-to-abort-a-a-zygote-embryo-or-fetus.md'.
 
 ### `questions/dhamma/discussion-of-the-eight-precepts/discussion-of-the-five-precepts/discussion-of-the-first-precept/whether-suicide-is-permissible.md`
@@ -1131,8 +1105,11 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-the-divine-abidings/whether-the-development-of-the-brahmavihara-is-for-the-sake-of-purifying-ones-own-mind-or-being-a-better-person.md`
 
-- **OBJECTIVE — Front matter:** Missing closing YAML delimiter.
-- **OBJECTIVE — Body structure:** Body could not be reliably inspected because front matter is incomplete.
+- **OBJECTIVE — Front matter:** Standard metadata fields are not in the prescribed order.
+- **REVIEW — Metadata values:** Required metadata field is blank: Last Revised.
+- **REVIEW — Metadata values:** Required metadata field is blank: Draft.
+- **OBJECTIVE — Metadata values:** Date Entered is not a valid MM-DD-YYYY date: 'March 19, 2025'.
+- **OBJECTIVE — Metadata values:** Draft must be true or false, not ''.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/discussion-of-walking-meditation/what-instructions-does-the-canon-offer-on-walking-meditation.md`
 

@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility is realized through suppression of the hindrances alone, or requires their complete abandonment?
+# Whether calm is realized through suppression of the hindrances alone, or requires their complete abandonment?
 
 ## Bibliography
 

@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility is compatible with applied and sustained thought, or demands their cessation?
+# Whether calm is compatible with applied and sustained thought, or demands their cessation?
 
 ## Bibliography
 

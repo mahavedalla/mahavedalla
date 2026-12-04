@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility pertains primarily to concentration, or also to virtue and wisdom?
+# Whether calm pertains primarily to concentration, or also to virtue and wisdom?
 
 ## Bibliography
 

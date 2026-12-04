@@ -9,4 +9,17 @@ Review Status: Not started
 Level:
 Priority:
 Number:
-Draft: t
+Draft:
+---
+
+# Whether the development of the Brahmavihārā is for the sake of purifying one's own mind or being a better person?
+
+## Bibliography
+
+<!--
+
+Notes:
+
+
+
+-->

@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility precedes insight temporally, follows it, or may be developed in tandem?
+# Whether calm precedes insight temporally, follows it, or may be developed in tandem?
 
 ## Bibliography
 

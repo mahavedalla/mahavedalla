@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether tranquility is a distinct path from insight, or only a supportive condition for it?
+# Whether calm is a distinct path from insight, or only a supportive condition for it?
 
 ## Bibliography
 

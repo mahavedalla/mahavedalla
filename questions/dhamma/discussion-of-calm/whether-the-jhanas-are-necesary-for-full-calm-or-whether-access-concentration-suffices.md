@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether the jhānas are necesary for full tranquility, or whether access concentration suffices?
+# Whether the jhānas are necesary for full calm, or whether access concentration suffices?
 
 ## Bibliography
 
