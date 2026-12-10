@@ -3,15 +3,21 @@
   "files": {
     "questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md": {
       "sha256": "a39492efc44ee1d1defe30d13c78717f5af21f2022a1290446bc10444ee1aa74",
-      "decision": "approved",
-      "last_action": "approved",
-      "updated_at": "2026-12-10T22:20:13+00:00"
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:35:24+00:00",
+      "original_sha256": "a39492efc44ee1d1defe30d13c78717f5af21f2022a1290446bc10444ee1aa74",
+      "repaired_sha256": "629497f4398668344a45e475bcdfac658e424d49b4721469210cd83ff359a88e",
+      "backup_path": "backups/questions_backup_20261210_223523"
     },
     "questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md": {
       "sha256": "4177e91a536b01573bbe67ee0a3f896ae6abcc96206e3c982d46d38e1d688f4d",
-      "decision": "approved",
-      "last_action": "approved",
-      "updated_at": "2026-12-10T22:04:21+00:00"
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:37:28+00:00",
+      "original_sha256": "4177e91a536b01573bbe67ee0a3f896ae6abcc96206e3c982d46d38e1d688f4d",
+      "repaired_sha256": "555f6fccaad14c605360aa9925ae4ee54e8ef83f2a05711c9464cbbca5dc5149",
+      "backup_path": "backups/questions_backup_20261210_223523"
     },
     "questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md": {
       "sha256": "0dc426906841c0e3687080d06b8dd34fdac31f17a6f99335631e3e817b692633",

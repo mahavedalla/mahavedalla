@@ -1,0 +1,25 @@
+---
+Question: What are the three feelings?
+Category: Khanda
+Tags: Vedanā
+Sutta References: MN 44
+Date Entered: 03-22-2025
+Last Revised: 10-27-2026
+Review Status: Not started
+Level:
+Priority:
+Number:
+Draft: true
+---
+
+# What are the three feelings?
+
+## Bibliography
+
+<!--
+
+Notes:
+
+Answer: Anything felt physically or mentally as pleasant or enjoyable, that is pleasant feeling. Anything felt physically or mentally as painful or unpleasant, that is painful feeling. Anything felt physically or mentally as neither pleasurable nor painful, that is neutral feeling.
+
+-->

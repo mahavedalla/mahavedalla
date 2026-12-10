@@ -2,45 +2,46 @@
 #!/usr/bin/env python3
 
 """
-Mahavedalla: Empty Notes Sections Review and Repair
+Mahavedalla: Interactive Empty Notes Section Repair
 
-MODES
------
-
-Preview:
+DEFAULT PREVIEW (READ-ONLY)
     python scripts/pyscripts/repair_empty_notes_sections.py
 
-Interactive review:
-    python scripts/pyscripts/repair_empty_notes_sections.py --review
+INTEGRATED REVIEW AND REPAIR
+    python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --diff --limit 2
 
-Side-by-side review:
-    python scripts/pyscripts/repair_empty_notes_sections.py --review --diff
+INTEGRATED REVIEW WITHOUT SIDE-BY-SIDE COMPARISON
+    python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --limit 2
 
-Side-by-side plus separate original tab:
-    python scripts/pyscripts/repair_empty_notes_sections.py --review --diff --open-original
+REVIEW ALL ELIGIBLE FILES
+    python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --diff
 
-Apply two approved repairs:
-    python scripts/pyscripts/repair_empty_notes_sections.py --apply-sample 2
-
-Apply all approved repairs:
-    python scripts/pyscripts/repair_empty_notes_sections.py --apply
-
-Undo most recent repair:
+UNDO MOST RECENT REPAIR
     python scripts/pyscripts/repair_empty_notes_sections.py --undo
 
-Undo a specified repair:
+UNDO A PARTICULAR REPAIR
     python scripts/pyscripts/repair_empty_notes_sections.py --undo questions/path/to/file.md
 
-IMPORTANT
----------
+DECISIONS DURING REVIEW
+    A = Approve and immediately apply repair
+    M = Flag for manual review; do not modify
+    S = Skip for now; do not modify
+    O = Open the original file for inspection
+    Q = Quit
 
-All write operations require a timestamped backup of the entire
-questions/ directory. The backup must pass verification before
-any question file is modified.
+EDITOR WORKFLOW
+    The comparison remains open while a decision is made.
+    After the decision, the script waits for you to close it.
+    After a successful repair, the repaired original file opens
+    for inspection; the script waits for you to close that tab.
 
-Only files approved during interactive review are eligible.
+SAFETY
+    Before the first modification, the entire questions directory
+    is backed up and verified.
 
-Populated Notes sections are never modified.
+    Only the file receiving an A decision is modified.
+
+    Populated Notes sections are never modified.
 """
 
 from __future__ import annotations
@@ -107,22 +108,25 @@ def relative_path(path):
 
 
 def read_file(path):
-    """Read a file without changing it."""
+    """Read a file without modifying it."""
 
     try:
         raw = path.read_bytes()
         text = raw.decode("utf-8-sig")
-        return text, raw, sha256_bytes(raw), None
+
+        return (
+            text,
+            raw,
+            sha256_bytes(raw),
+            None,
+        )
 
     except (OSError, UnicodeError) as exc:
         return None, None, None, str(exc)
 
 
 def write_bytes_atomic(path, data, original_mode=None):
-    """
-    Write through a temporary file in the same directory,
-    then atomically replace the target.
-    """
+    """Write safely using a temporary file and atomic replacement."""
 
     path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -146,24 +150,16 @@ def write_bytes_atomic(path, data, original_mode=None):
         os.replace(temporary_path, path)
 
     except Exception:
-        try:
-            temporary_path.unlink(missing_ok=True)
-        except OSError:
-            pass
+        temporary_path.unlink(missing_ok=True)
         raise
 
 
 # ============================================================
-# FRONT MATTER AND NOTES INSPECTION
+# NOTES SECTION INSPECTION
 # ============================================================
 
 def find_body(text):
-    """
-    Return the Markdown body after YAML front matter.
-
-    Return None if the opening or closing YAML delimiter
-    cannot be identified.
-    """
+    """Return the body following YAML front matter."""
 
     lines = text.splitlines(keepends=True)
 
@@ -179,9 +175,9 @@ def find_body(text):
 
 def inspect_text(text, file_hash=None, path=""):
     """
-    Classify the Notes section without modifying the file.
+    Classify a Notes section without changing the file.
 
-    Possible classifications:
+    Classifications:
         Eligible
         Already standard
         Populated Notes preserved
@@ -314,10 +310,7 @@ def inspect_file(path):
 
 
 def make_proposed_text(text):
-    """
-    Return proposed text with exactly one empty Notes comment
-    replaced. Refuse to proceed if the file is not eligible.
-    """
+    """Replace the single eligible empty Notes comment."""
 
     result = inspect_text(text)
 
@@ -327,9 +320,8 @@ def make_proposed_text(text):
         )
 
     body = find_body(text)
-    comments = list(COMMENT_RE.finditer(body))
 
-    for comment in comments:
+    for comment in COMMENT_RE.finditer(body):
         content = comment.group(0)[4:-3]
 
         if not re.search(r"\bNotes\s*:", content, re.IGNORECASE):
@@ -379,8 +371,7 @@ def load_state():
         ValueError,
     ) as exc:
         raise RuntimeError(
-            f"Could not safely read review state:\n{exc}\n"
-            "No existing decisions have been overwritten."
+            f"Could not safely read review state: {exc}"
         )
 
 
@@ -430,10 +421,7 @@ def record_decision(state, item, decision, action=None):
 # ============================================================
 
 def directory_manifest(root):
-    """
-    Create a manifest of all files and symlinks beneath root.
-    File contents are represented by SHA-256 hashes.
-    """
+    """Create a content manifest for files, directories, and symlinks."""
 
     manifest = {}
 
@@ -461,17 +449,14 @@ def directory_manifest(root):
 
             elif path.is_dir():
                 manifest[relative] = {
-                    "type": "directory"
+                    "type": "directory",
                 }
 
     return manifest
 
 
 def create_verified_backup():
-    """
-    Back up the complete questions directory and verify it
-    before allowing any write operation.
-    """
+    """Back up and verify the complete questions directory."""
 
     if not QUESTIONS_DIR.is_dir():
         raise RuntimeError(
@@ -505,10 +490,11 @@ def create_verified_backup():
 
         if original_manifest != backup_manifest:
             raise RuntimeError(
-                "Backup verification failed: directory contents differ."
+                "Backup verification failed: contents differ."
             )
 
         print("Backup verification successful.")
+
         return destination
 
     except Exception as exc:
@@ -528,7 +514,7 @@ def markdown_escape(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
-def write_report(items, state, extra_notes=None):
+def write_report(items, state, operation_notes=None):
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
     counts = {}
@@ -569,27 +555,23 @@ def write_report(items, state, extra_notes=None):
         "",
         f"Report generated: {timestamp()}",
         "",
-        "## Purpose and conventions",
+        "## Purpose",
         "",
-        "Empty Notes sections are standardized as:",
-        "",
-        f"`{STANDARD_EMPTY}`",
-        "",
+        f"Empty Notes sections are standardized as `{STANDARD_EMPTY}`.",
         "Populated Notes sections retain their multiline structure.",
-        "This script changes no populated Notes content.",
         "",
         "## Status Key",
         "",
         "| Status | Meaning |",
         "|---|---|",
-        "| Eligible — awaiting review | Empty multiline Notes section awaiting a decision. |",
-        "| Approved for future repair | Reviewer approved the file; no repair has yet been applied. |",
+        "| Eligible — awaiting review | Awaiting a reviewer decision. |",
+        "| Approved for future repair | Approved but not yet repaired. |",
         "| Flagged for manual review | Reviewer selected M. |",
-        "| Repaired and verified | Repair was applied and the resulting file passed verification. |",
-        "| Already standard | Empty Notes section already uses the standard format. |",
-        "| Populated Notes preserved | Notes contains content and is left untouched. |",
-        "| No Notes section | No Notes comment section was found. |",
-        "| Manual review | Structural issue or ambiguity prevents safe automatic repair. |",
+        "| Repaired and verified | Repair applied and verified. |",
+        "| Already standard | Already uses the required format. |",
+        "| Populated Notes preserved | Contains content; left untouched. |",
+        "| No Notes section | No Notes comment found. |",
+        "| Manual review | Structural ambiguity prevents safe repair. |",
         "| Read error | File could not be read. |",
         "",
         "## Summary",
@@ -603,12 +585,12 @@ def write_report(items, state, extra_notes=None):
     for label in sorted(counts):
         lines.append(f"| {label} | {counts[label]} |")
 
-    if extra_notes:
+    if operation_notes:
         lines.extend([
             "",
             "## Latest operation",
             "",
-            extra_notes,
+            operation_notes,
         ])
 
     lines.extend([
@@ -625,14 +607,9 @@ def write_report(items, state, extra_notes=None):
         "",
         "## Safety information",
         "",
-        "Review decisions are stored in:",
+        f"Review state: `{relative_path(STATE_PATH)}`",
         "",
-        f"`{relative_path(STATE_PATH)}`",
-        "",
-        "Timestamped full-directory backups are stored outside "
-        "the questions directory under:",
-        "",
-        f"`{relative_path(BACKUP_DIR)}`",
+        f"Full-directory backups: `{relative_path(BACKUP_DIR)}`",
         "",
     ])
 
@@ -643,48 +620,26 @@ def write_report(items, state, extra_notes=None):
 
 
 # ============================================================
-# VS CODE REVIEW
+# EDITOR COMPARISON
 # ============================================================
 
-def open_in_codespaces_editor(path):
+def open_diff(original_path, proposed_text):
+    """
+    Open a VS Code side-by-side comparison.
+
+    The CLI's --wait option keeps the process alive until the
+    comparison editor is closed. The command runs in the background,
+    leaving the terminal available for the decision prompt.
+    """
+
     code = shutil.which("code")
 
     if not code:
-        print("\nVS Code command not found.")
-        print(f"Open manually: {path}")
-        return False
-
-    try:
-        subprocess.Popen(
-            [
-                code,
-                "--reuse-window",
-                "--goto",
-                f"{path}:1:1",
-            ],
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
-
-        return True
-
-    except OSError as exc:
-        print(f"Could not open editor: {exc}")
-        return False
-
-
-def open_diff_in_codespaces_editor(
-    original_path,
-    proposed_text,
-    open_original=False,
-):
-    code = shutil.which("code")
-
-    if not code:
-        print("\nVS Code command not found.")
+        print("\nWARNING: VS Code command 'code' was not found.")
+        print("The comparison could not be opened automatically.")
         return None, None
 
-    temp_path = None
+    temporary_path = None
 
     try:
         with tempfile.NamedTemporaryFile(
@@ -697,151 +652,340 @@ def open_diff_in_codespaces_editor(
         ) as temp_file:
 
             temp_file.write(proposed_text)
-            temp_path = Path(temp_file.name)
-
-        if open_original:
-            subprocess.Popen(
-                [
-                    code,
-                    "--reuse-window",
-                    "--goto",
-                    f"{original_path}:1:1",
-                ],
-                stdout=subprocess.DEVNULL,
-                stderr=subprocess.DEVNULL,
-            )
+            temporary_path = Path(temp_file.name)
 
         process = subprocess.Popen(
             [
                 code,
                 "--reuse-window",
+                "--wait",
                 "--diff",
                 str(original_path),
-                str(temp_path),
-                "--wait",
+                str(temporary_path),
             ],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
         )
 
-        return process, temp_path
+        return process, temporary_path
 
     except OSError as exc:
-        print(f"Could not open comparison: {exc}")
+        print(f"\nCould not open comparison: {exc}")
 
-        if temp_path is not None:
-            temp_path.unlink(missing_ok=True)
+        if temporary_path is not None:
+            temporary_path.unlink(missing_ok=True)
 
         return None, None
 
 
+def wait_for_comparison_close(process, temporary_path):
+    """
+    Wait until the user closes the comparison editor, then remove
+    the temporary proposed-version file.
+
+    VS Code's CLI does not provide a reliable supported mechanism
+    for forcibly closing an arbitrary editor tab. Its --wait option
+    lets this script wait for the user's closure instead.
+    """
+
+    if process is not None:
+        print(
+            "\nPlease close the side-by-side comparison tab "
+            "in the editor."
+        )
+
+        try:
+            process.wait()
+
+        except KeyboardInterrupt:
+            print(
+                "\nInterrupted while waiting. Close the comparison "
+                "tab before continuing."
+            )
+            try:
+                process.wait()
+            except Exception:
+                pass
+
+    if temporary_path is not None:
+        temporary_path.unlink(missing_ok=True)
+
+
+def open_file_and_wait(path, description="file"):
+    """
+    Open a file in VS Code and wait until the user closes its tab.
+
+    This returns focus to the terminal workflow without requiring
+    the user to press Enter.
+    """
+
+    code = shutil.which("code")
+
+    if not code:
+        print(
+            f"\nWARNING: VS Code command 'code' was not found. "
+            f"Could not automatically open the {description}."
+        )
+        return False
+
+    print(
+        f"\nOpening {description} for inspection:"
+        f"\n{relative_path(path)}"
+    )
+    print("Close its editor tab when you are finished inspecting it.")
+
+    try:
+        subprocess.run(
+            [
+                code,
+                "--reuse-window",
+                "--wait",
+                str(path),
+            ],
+            check=False,
+        )
+        return True
+
+    except OSError as exc:
+        print(f"\nCould not open {description}: {exc}")
+        return False
+
+
 # ============================================================
-# INTERACTIVE REVIEW
+# APPLY ONE REPAIR
 # ============================================================
 
-def review_files(
-    items,
-    state,
-    show_diff=False,
-    open_original=False,
-):
+def apply_one_repair(item, state, backup_path):
+    """
+    Apply and verify one repair.
+
+    The caller must already have created a verified backup.
+    """
+
+    path = REPO_ROOT / item["path"]
+
+    text, raw, current_hash, error = read_file(path)
+
+    if error:
+        raise RuntimeError(f"Could not read file: {error}")
+
+    if current_hash != item["sha256"]:
+        raise RuntimeError(
+            "File changed after scanning. Repair refused."
+        )
+
+    # Confirm that the backup copy matches the current original.
+    backup_relative_path = Path(item["path"]).relative_to("questions")
+    backup_file = backup_path / backup_relative_path
+
+    if not backup_file.is_file():
+        raise RuntimeError("Original file missing from backup.")
+
+    backup_bytes = backup_file.read_bytes()
+
+    if sha256_bytes(backup_bytes) != current_hash:
+        raise RuntimeError(
+            "Backup copy does not match the original file."
+        )
+
+    original_mode = stat.S_IMODE(path.stat().st_mode)
+
+    proposed_text = make_proposed_text(text)
+
+    has_bom = raw.startswith(b"\xef\xbb\xbf")
+
+    proposed_bytes = (
+        (b"\xef\xbb\xbf" if has_bom else b"")
+        + proposed_text.encode("utf-8")
+    )
+
+    write_bytes_atomic(
+        path,
+        proposed_bytes,
+        original_mode=original_mode,
+    )
+
+    try:
+        verify_text, verify_raw, verify_hash, verify_error = (
+            read_file(path)
+        )
+
+        if verify_error:
+            raise RuntimeError(
+                f"Could not reread repaired file: {verify_error}"
+            )
+
+        verified = inspect_text(
+            verify_text,
+            verify_hash,
+            item["path"],
+        )
+
+        if verified["status"] != "Already standard":
+            raise RuntimeError(
+                "Post-repair verification failed."
+            )
+
+        # Save the successful operation in persistent state.
+        state["files"][item["path"]] = {
+            "sha256": current_hash,
+            "decision": "applied",
+            "last_action": "applied_and_verified",
+            "updated_at": timestamp(),
+            "original_sha256": current_hash,
+            "repaired_sha256": verify_hash,
+            "backup_path": relative_path(backup_path),
+        }
+
+        save_state(state)
+
+        return verify_hash
+
+    except Exception:
+        # Restore the original if verification or state saving fails.
+        write_bytes_atomic(
+            path,
+            backup_bytes,
+            original_mode=original_mode,
+        )
+
+        restored_hash = sha256_bytes(path.read_bytes())
+
+        if restored_hash != current_hash:
+            raise RuntimeError(
+                "Repair failed AND automatic restoration failed. "
+                "Preserve the backup and stop editing this file."
+            )
+
+        raise
+
+
+# ============================================================
+# INTEGRATED REVIEW AND REPAIR
+# ============================================================
+
+def review_and_apply(items, state, show_diff=False, limit=None):
+    """
+    Review files individually and apply each A decision immediately.
+    """
+
     eligible = [
         item for item in items
         if item["status"] == "Eligible"
     ]
 
-    pending = [
-        item for item in eligible
-        if get_saved_decision(state, item) is None
-    ]
-
-    if not pending:
-        print("\nNo eligible files await review.")
-        write_report(items, state)
+    if not eligible:
+        print("\nNo eligible empty Notes sections were found.")
         return
 
-    print("\nInteractive Notes-section review")
-    print("---------------------------------")
+    print("\nInteractive Notes-section review and repair")
+    print("--------------------------------------------")
     print(f"Eligible files: {len(eligible)}")
-    print(f"Awaiting review: {len(pending)}")
 
-    print("\nA = Approve for future repair")
-    print("M = Flag for manual review")
-    print("S = Skip for now")
-    print("Q = Quit")
+    if limit is not None:
+        print(f"Successful repair limit: {limit}")
 
-    print("\nOriginal question files will not be modified.")
+    print("\nDECISION KEY")
+    print("------------")
+    print("A = Approve and immediately apply the repair")
+    print("M = Flag for manual review; leave file unchanged")
+    print("S = Skip for now; leave file unchanged")
+    print("O = Open the original file for inspection")
+    print("Q = Quit the session")
+    print("\nThe original file is not changed until you select A.")
 
-    for index, item in enumerate(pending, start=1):
+    backup_path = None
+    repaired_count = 0
+    manual_count = 0
+    skipped_count = 0
+    errors = []
+
+    for index, item in enumerate(eligible, start=1):
+
+        if limit is not None and repaired_count >= limit:
+            print(
+                f"\nThe limit of {limit} successful repairs has been reached."
+            )
+            break
+
         path = REPO_ROOT / item["path"]
 
-        print("\n" + "=" * 72)
-        print(f"File {index} of {len(pending)}")
+        print("\n" + "=" * 76)
+        print(f"File {index} of {len(eligible)}")
         print(f"Path: {item['path']}")
-        print("=" * 72)
+        print("=" * 76)
 
+        # Re-read the file before presenting it.
         text, raw, current_hash, error = read_file(path)
 
-        if error or current_hash != item["sha256"]:
-            print(
-                "File could not be safely reread or has changed."
+        if error:
+            print(f"Read error: {error}")
+            errors.append(f"{item['path']}: {error}")
+            continue
+
+        if current_hash != item["sha256"]:
+            print("File changed since the scan. Skipping safely.")
+            errors.append(
+                f"{item['path']}: changed since scan."
             )
-            print("It will be deferred for a fresh scan.")
             continue
 
         try:
             proposed_text = make_proposed_text(text)
 
         except ValueError as exc:
-            print(f"Cannot prepare comparison: {exc}")
+            print(f"Cannot prepare proposed version: {exc}")
+            errors.append(f"{item['path']}: {exc}")
             continue
 
-        print("\nProposed replacement:")
-        print(STANDARD_EMPTY)
+        print("\nPROPOSED CHANGE")
+        print("---------------")
+        print(f"Replace the empty multiline Notes section with:")
+        print(f"\n{STANDARD_EMPTY}\n")
 
         diff_process = None
-        preview_path = None
+        temporary_path = None
 
         if show_diff:
-            diff_process, preview_path = (
-                open_diff_in_codespaces_editor(
-                    path,
-                    proposed_text,
-                    open_original=open_original,
-                )
+            diff_process, temporary_path = open_diff(
+                path,
+                proposed_text,
             )
 
-        else:
-            open_in_codespaces_editor(path)
+            if diff_process is None:
+                print(
+                    "Comparison unavailable. You may inspect "
+                    "the original file manually."
+                )
 
         while True:
             try:
                 choice = input(
-                    "\nDecision [A/M/S/Q]: "
+                    "\nYour decision [A/M/S/O/Q]: "
                 ).strip().upper()
 
             except (EOFError, KeyboardInterrupt):
                 choice = "Q"
                 print()
 
+            if choice == "O":
+                open_file_and_wait(path, "original file")
+                continue
+
             if choice in {"A", "M", "S", "Q"}:
                 break
 
-            print("Please enter A, M, S, or Q.")
+            print("Invalid choice. Enter A, M, S, O, or Q.")
 
-        if choice == "A":
-            record_decision(
-                state,
-                item,
-                "approved",
-                "approved",
+        if choice == "Q":
+            wait_for_comparison_close(
+                diff_process,
+                temporary_path,
             )
+            print("\nReview session stopped.")
+            break
 
-            print(
-                "Approved for future repair. Original unchanged."
-            )
-
-        elif choice == "M":
+        if choice == "M":
             record_decision(
                 state,
                 item,
@@ -849,7 +993,8 @@ def review_files(
                 "manual_review",
             )
 
-            print("Flagged for manual review.")
+            manual_count += 1
+            print("Flagged for manual review. File unchanged.")
 
         elif choice == "S":
             record_decision(
@@ -859,244 +1004,99 @@ def review_files(
                 "skipped",
             )
 
-            print("Skipped. Will remain pending.")
+            skipped_count += 1
+            print("Skipped. File unchanged.")
 
-        write_report(items, state)
+        elif choice == "A":
 
-        if diff_process is not None:
-            print(
-                "\nClose the side-by-side comparison tab "
-                "in Codespaces."
-            )
+            # Create the full backup only when the first actual
+            # modification is about to occur.
+            if backup_path is None:
+                try:
+                    backup_path = create_verified_backup()
+
+                except Exception as exc:
+                    print(f"\nRepair session aborted: {exc}")
+                    errors.append(f"Backup failure: {exc}")
+
+                    wait_for_comparison_close(
+                        diff_process,
+                        temporary_path,
+                    )
+                    break
 
             try:
-                input(
-                    "Press Enter after closing it to continue: "
+                repaired_hash = apply_one_repair(
+                    item,
+                    state,
+                    backup_path,
                 )
 
-            except (EOFError, KeyboardInterrupt):
-                print()
+                repaired_count += 1
 
-            diff_process.wait()
+                print("\nREPAIR SUCCESSFUL AND VERIFIED")
+                print(f"File: {item['path']}")
+                print(f"New SHA-256: {repaired_hash[:16]}...")
 
-        if preview_path is not None:
-            preview_path.unlink(missing_ok=True)
+            except Exception as exc:
+                print(f"\nREPAIR FAILED: {exc}")
+                errors.append(f"{item['path']}: {exc}")
 
-        if choice == "Q":
-            break
-
-    write_report(items, state)
-
-    print("\nReview session finished.")
-    print(f"Report: {relative_path(REPORT_PATH)}")
-    print("No question Markdown files were modified.")
-
-
-# ============================================================
-# APPLY APPROVED REPAIRS
-# ============================================================
-
-def get_approved_files(items, state):
-    approved = []
-
-    for item in items:
-        if item["status"] != "Eligible":
-            continue
-
-        if get_saved_decision(state, item) == "approved":
-            approved.append(item)
-
-    return approved
-
-
-def apply_repairs(items, state, sample_count=None):
-    """
-    Apply repairs only to approved files.
-
-    Create and verify the full directory backup before
-    performing the first write.
-    """
-
-    approved = get_approved_files(items, state)
-
-    if sample_count is not None:
-        approved = approved[:sample_count]
-
-    if not approved:
-        print(
-            "\nNo currently approved files are eligible for repair."
+        # Close the comparison before opening the repaired original.
+        # The CLI --wait process lets us detect when its tab is closed.
+        wait_for_comparison_close(
+            diff_process,
+            temporary_path,
         )
+
+        # After a successful repair, open the actual Markdown file.
+        # Wait for the user to close it before continuing to the next
+        # question, so editor tabs do not accumulate.
+        if (
+            choice == "A"
+            and state["files"].get(item["path"], {}).get("decision") == "applied"
+        ):
+            open_file_and_wait(path, "repaired original file")
+
+        # Refresh the report after every decision.
+        refreshed_items = [
+            inspect_file(file_path)
+            for file_path in sorted(QUESTIONS_DIR.rglob("*.md"))
+        ]
 
         write_report(
-            items,
+            refreshed_items,
             state,
-            "No repairs applied.",
+            (
+                f"Repairs applied and verified: {repaired_count}\n"
+                f"Flagged for manual review: {manual_count}\n"
+                f"Skipped: {skipped_count}\n"
+                f"Errors: {len(errors)}"
+            ),
         )
 
-        return
-
-    print("\nApproved files selected for repair:")
-
-    for item in approved:
-        print(f"  {item['path']}")
-
-    print(f"\nNumber selected: {len(approved)}")
-
-    confirmation = input(
-        "\nProceed with these repairs? Type YES to continue: "
-    ).strip()
-
-    if confirmation != "YES":
-        print("Cancelled. No files were modified.")
-        return
-
-    # Full backup must succeed before the first write.
-    backup_path = create_verified_backup()
-
-    applied_count = 0
-    errors = []
-
-    for item in approved:
-        path = REPO_ROOT / item["path"]
-
-        text, raw, current_hash, error = read_file(path)
-
-        if error:
-            errors.append(
-                f"{item['path']}: read error: {error}"
-            )
-            continue
-
-        if current_hash != item["sha256"]:
-            errors.append(
-                f"{item['path']}: file changed since approval; skipped."
-            )
-            continue
-
-        # Obtain original permissions before entering the repair
-        # block, so the recovery procedure can use them if needed.
-        try:
-            original_mode = stat.S_IMODE(path.stat().st_mode)
-
-        except OSError as exc:
-            errors.append(
-                f"{item['path']}: could not read file permissions: {exc}"
-            )
-            continue
-
-        try:
-            proposed_text = make_proposed_text(text)
-
-            # Preserve an existing UTF-8 BOM if present.
-            has_bom = raw.startswith(b"\xef\xbb\xbf")
-
-            proposed_bytes = (
-                (b"\xef\xbb\xbf" if has_bom else b"")
-                + proposed_text.encode("utf-8")
-            )
-
-            write_bytes_atomic(
-                path,
-                proposed_bytes,
-                original_mode=original_mode,
-            )
-
-            # Verify the resulting file.
-            (
-                verify_text,
-                verify_raw,
-                verify_hash,
-                verify_error,
-            ) = read_file(path)
-
-            if verify_error:
-                raise RuntimeError(
-                    f"Could not reread repaired file: {verify_error}"
-                )
-
-            verified = inspect_text(
-                verify_text,
-                verify_hash,
-                item["path"],
-            )
-
-            if verified["status"] != "Already standard":
-                raise RuntimeError(
-                    "Post-repair verification did not identify "
-                    "the standard empty Notes format."
-                )
-
-            state["files"][item["path"]] = {
-                "sha256": item["sha256"],
-                "decision": "applied",
-                "last_action": "applied_and_verified",
-                "updated_at": timestamp(),
-                "original_sha256": current_hash,
-                "repaired_sha256": verify_hash,
-                "backup_path": relative_path(backup_path),
-            }
-
-            save_state(state)
-
-            applied_count += 1
-
-            print(f"Verified: {item['path']}")
-
-        except Exception as exc:
-            errors.append(
-                f"{item['path']}: {exc}"
-            )
-
-            # Attempt immediate restoration from the verified backup.
-            try:
-                backup_file = backup_path / item["path"]
-                original_bytes = backup_file.read_bytes()
-
-                if sha256_bytes(original_bytes) != current_hash:
-                    raise RuntimeError(
-                        "Backup copy does not match original hash."
-                    )
-
-                write_bytes_atomic(
-                    path,
-                    original_bytes,
-                    original_mode=original_mode,
-                )
-
-                print(
-                    "Restored from backup after failed verification: "
-                    f"{item['path']}"
-                )
-
-            except Exception as restore_exc:
-                errors.append(
-                    f"{item['path']}: RESTORATION FAILURE: "
-                    f"{restore_exc}"
-                )
-
-                print(
-                    "\nCRITICAL: Automatic restoration failed. "
-                    "Preserve the backup and do not continue editing."
-                )
-
-    # Refresh the scan after the operation.
+    # Final scan and report.
     refreshed_items = [
-        inspect_file(path)
-        for path in sorted(QUESTIONS_DIR.rglob("*.md"))
+        inspect_file(file_path)
+        for file_path in sorted(QUESTIONS_DIR.rglob("*.md"))
     ]
 
     summary = [
-        f"Repairs successfully applied and verified: {applied_count}",
-        f"Errors or skipped files: {len(errors)}",
-        f"Verified backup: {relative_path(backup_path)}",
+        f"Repairs applied and verified: {repaired_count}",
+        f"Flagged for manual review: {manual_count}",
+        f"Skipped: {skipped_count}",
+        f"Errors: {len(errors)}",
     ]
+
+    if backup_path is not None:
+        summary.append(
+            f"Verified backup: {relative_path(backup_path)}"
+        )
 
     if errors:
         summary.append("")
         summary.append("Issues:")
-        summary.extend(
-            f"- {error}" for error in errors
-        )
+        summary.extend(f"- {error}" for error in errors)
 
     write_report(
         refreshed_items,
@@ -1104,10 +1104,17 @@ def apply_repairs(items, state, sample_count=None):
         "\n".join(summary),
     )
 
-    print("\nRepair operation finished.")
-    print(f"Successfully repaired: {applied_count}")
-    print(f"Issues: {len(errors)}")
-    print(f"Backup: {relative_path(backup_path)}")
+    print("\n" + "=" * 76)
+    print("REVIEW AND REPAIR SESSION COMPLETE")
+    print("=" * 76)
+    print(f"Repairs applied and verified: {repaired_count}")
+    print(f"Manual review flags: {manual_count}")
+    print(f"Skipped: {skipped_count}")
+    print(f"Errors: {len(errors)}")
+
+    if backup_path is not None:
+        print(f"Backup: {relative_path(backup_path)}")
+
     print(f"Report: {relative_path(REPORT_PATH)}")
 
 
@@ -1116,13 +1123,7 @@ def apply_repairs(items, state, sample_count=None):
 # ============================================================
 
 def undo_repair(state, requested_path=None):
-    """
-    Restore the exact original contents of a verified repair.
-
-    Refuses to undo if the file has changed since the repair.
-    Creates and verifies a fresh full questions-directory backup
-    before restoring the file.
-    """
+    """Restore the exact original contents of one verified repair."""
 
     applied = []
 
@@ -1166,35 +1167,27 @@ def undo_repair(state, requested_path=None):
 
     path = REPO_ROOT / target_path
     backup_root = REPO_ROOT / record["backup_path"]
-    backup_file = backup_root / target_path
+    backup_relative_path = Path(target_path).relative_to("questions")
+    backup_file = backup_root / backup_relative_path
 
     if not backup_file.is_file():
         raise RuntimeError(
             f"Original backup file not found: {backup_file}"
         )
 
-    try:
-        current_bytes = path.read_bytes()
-
-    except OSError as exc:
-        raise RuntimeError(
-            f"Could not read the current file: {exc}"
-        )
-
+    current_bytes = path.read_bytes()
     current_hash = sha256_bytes(current_bytes)
 
     if current_hash != record.get("repaired_sha256"):
         raise RuntimeError(
-            "Undo refused: the file no longer matches the verified "
-            "repaired version. It may have been edited since repair."
+            "Undo refused: the file has changed since repair."
         )
 
     original_bytes = backup_file.read_bytes()
 
     if sha256_bytes(original_bytes) != record.get("original_sha256"):
         raise RuntimeError(
-            "Undo refused: the backup file does not match the "
-            "recorded original hash."
+            "Undo refused: backup does not match recorded original."
         )
 
     print("\nFile selected for undo:")
@@ -1208,7 +1201,7 @@ def undo_repair(state, requested_path=None):
         print("Undo cancelled.")
         return
 
-    # Undo is also a write operation, so create a fresh full backup.
+    # Make a fresh full backup before undoing.
     undo_backup = create_verified_backup()
 
     original_mode = stat.S_IMODE(path.stat().st_mode)
@@ -1219,12 +1212,11 @@ def undo_repair(state, requested_path=None):
         original_mode=original_mode,
     )
 
-    restored_bytes = path.read_bytes()
+    restored_hash = sha256_bytes(path.read_bytes())
 
-    if sha256_bytes(restored_bytes) != record["original_sha256"]:
+    if restored_hash != record["original_sha256"]:
         raise RuntimeError(
-            "Undo verification failed. Preserve both backups "
-            "and do not continue editing this file."
+            "Undo verification failed. Preserve both backups."
         )
 
     record["decision"] = "approved"
@@ -1240,16 +1232,16 @@ def undo_repair(state, requested_path=None):
 
     save_state(state)
 
-    items = [
+    refreshed_items = [
         inspect_file(file_path)
         for file_path in sorted(QUESTIONS_DIR.rglob("*.md"))
     ]
 
     write_report(
-        items,
+        refreshed_items,
         state,
         (
-            f"Undo successfully verified for: {target_path}\n"
+            f"Undo successfully verified: {target_path}\n"
             f"Fresh pre-undo backup: {relative_path(undo_backup)}"
         ),
     )
@@ -1270,22 +1262,25 @@ def main():
         )
     )
 
-    modes = parser.add_mutually_exclusive_group()
-
-    modes.add_argument(
-        "--apply-sample",
-        type=int,
-        metavar="N",
-        help="Apply repairs to N previously approved files.",
-    )
-
-    modes.add_argument(
-        "--apply",
+    parser.add_argument(
+        "--review-apply",
         action="store_true",
-        help="Apply repairs to all currently approved files.",
+        help="Review each eligible file and apply A decisions immediately.",
     )
 
-    modes.add_argument(
+    parser.add_argument(
+        "--diff",
+        action="store_true",
+        help="Open a side-by-side comparison during interactive review.",
+    )
+
+    parser.add_argument(
+        "--limit",
+        type=int,
+        help="Maximum number of successful repairs in this session.",
+    )
+
+    parser.add_argument(
         "--undo",
         nargs="?",
         const="__LATEST__",
@@ -1293,46 +1288,19 @@ def main():
         help="Undo the latest repair or a specified repaired file.",
     )
 
-    parser.add_argument(
-        "--review",
-        action="store_true",
-        help="Interactively review eligible files.",
-    )
-
-    parser.add_argument(
-        "--diff",
-        action="store_true",
-        help="Open side-by-side original/proposed comparison.",
-    )
-
-    parser.add_argument(
-        "--open-original",
-        action="store_true",
-        help="Also open the original in a separate editor tab.",
-    )
-
     args = parser.parse_args()
 
-    if (
-        args.apply_sample is not None
-        and args.apply_sample < 1
-    ):
-        parser.error("--apply-sample must be at least 1.")
+    if args.limit is not None and args.limit < 1:
+        parser.error("--limit must be at least 1.")
 
-    if args.diff and not args.review:
-        parser.error("--diff requires --review.")
+    if args.diff and not args.review_apply:
+        parser.error("--diff requires --review-apply.")
 
-    if args.open_original and not args.diff:
-        parser.error("--open-original requires --diff.")
+    if args.limit is not None and not args.review_apply:
+        parser.error("--limit requires --review-apply.")
 
-    if (
-        args.undo is not None
-        and args.undo == "__LATEST__"
-    ):
-        requested_undo = None
-
-    else:
-        requested_undo = args.undo
+    if args.undo is not None and args.review_apply:
+        parser.error("--undo cannot be combined with --review-apply.")
 
     if not QUESTIONS_DIR.is_dir():
         raise SystemExit(
@@ -1345,12 +1313,17 @@ def main():
     except RuntimeError as exc:
         raise SystemExit(str(exc))
 
-    # Undo only needs the saved repair state and selected file.
+    # Undo operation.
     if args.undo is not None:
-        undo_repair(state, requested_undo)
+        requested_path = (
+            None if args.undo == "__LATEST__"
+            else args.undo
+        )
+
+        undo_repair(state, requested_path)
         return
 
-    # Scan before preview, review, or apply.
+    # Initial scan.
     print("Scanning question Markdown files...")
 
     paths = sorted(QUESTIONS_DIR.rglob("*.md"))
@@ -1360,30 +1333,17 @@ def main():
         for path in paths
     ]
 
-    if args.review:
-        review_files(
+    # Integrated interactive review and repair.
+    if args.review_apply:
+        review_and_apply(
             items,
             state,
             show_diff=args.diff,
-            open_original=args.open_original,
+            limit=args.limit,
         )
         return
 
-    if args.apply or args.apply_sample is not None:
-        sample_count = (
-            args.apply_sample
-            if args.apply_sample is not None
-            else None
-        )
-
-        apply_repairs(
-            items,
-            state,
-            sample_count=sample_count,
-        )
-        return
-
-    # Default: strictly read-only preview.
+    # Default: read-only preview.
     write_report(items, state)
 
     eligible = sum(
@@ -1391,16 +1351,22 @@ def main():
         for item in items
     )
 
-    approved = len(
-        get_approved_files(items, state)
+    already_standard = sum(
+        item["status"] == "Already standard"
+        for item in items
+    )
+
+    populated = sum(
+        item["status"] == "Populated Notes preserved"
+        for item in items
     )
 
     print("\nNotes-section audit complete.")
     print(f"Markdown files inspected: {len(items)}")
     print(f"Eligible empty Notes sections: {eligible}")
-    print(f"Approved files ready for repair: {approved}")
+    print(f"Already standard: {already_standard}")
+    print(f"Populated Notes preserved: {populated}")
     print(f"Report: {relative_path(REPORT_PATH)}")
-
     print("\nNo question Markdown files were modified.")
 
 

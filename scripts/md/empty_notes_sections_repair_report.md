@@ -1,28 +1,24 @@
 # Empty Notes Sections — Review and Repair Report
 
-Report generated: 2026-12-10T22:26:25+00:00
+Report generated: 2026-12-10T22:37:33+00:00
 
-## Purpose and conventions
+## Purpose
 
-Empty Notes sections are standardized as:
-
-`<!-- Notes: -->`
-
+Empty Notes sections are standardized as `<!-- Notes: -->`.
 Populated Notes sections retain their multiline structure.
-This script changes no populated Notes content.
 
 ## Status Key
 
 | Status | Meaning |
 |---|---|
-| Eligible — awaiting review | Empty multiline Notes section awaiting a decision. |
-| Approved for future repair | Reviewer approved the file; no repair has yet been applied. |
+| Eligible — awaiting review | Awaiting a reviewer decision. |
+| Approved for future repair | Approved but not yet repaired. |
 | Flagged for manual review | Reviewer selected M. |
-| Repaired and verified | Repair was applied and the resulting file passed verification. |
-| Already standard | Empty Notes section already uses the standard format. |
-| Populated Notes preserved | Notes contains content and is left untouched. |
-| No Notes section | No Notes comment section was found. |
-| Manual review | Structural issue or ambiguity prevents safe automatic repair. |
+| Repaired and verified | Repair applied and verified. |
+| Already standard | Already uses the required format. |
+| Populated Notes preserved | Contains content; left untouched. |
+| No Notes section | No Notes comment found. |
+| Manual review | Structural ambiguity prevents safe repair. |
 | Read error | File could not be read. |
 
 ## Summary
@@ -31,20 +27,29 @@ This script changes no populated Notes content.
 
 | Classification | Files |
 |---|---:|
-| Approved for future repair | 4 |
+| Approved for future repair | 2 |
 | Eligible — awaiting review | 2054 |
 | Manual review | 10 |
 | No Notes section | 32 |
 | Populated Notes preserved | 241 |
+| Repaired and verified | 2 |
+
+## Latest operation
+
+Repairs applied and verified: 2
+Flagged for manual review: 0
+Skipped: 0
+Errors: 0
+Verified backup: backups/questions_backup_20261210_223523
 
 ## File-by-file results
 
 | File | Status | Explanation |
 |---|---|---|
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-an-act-performed-under-the-influence-of-the-defilements-is-free.md | Manual review | Missing or malformed YAML front matter. |
-| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md | Approved for future repair | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-consequences-of-action-is-deserved.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md | Approved for future repair | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md | Populated Notes preserved | Notes contains content; no change proposed. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md | Approved for future repair | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-all-actions-bodily-verbal-and-mental-are-reducible-to-one-kind-of-action.md | Populated Notes preserved | Notes contains content; no change proposed. |
@@ -2385,10 +2390,6 @@ This script changes no populated Notes content.
 
 ## Safety information
 
-Review decisions are stored in:
+Review state: `scripts/md/empty_notes_sections_review_state.json`
 
-`scripts/md/empty_notes_sections_review_state.json`
-
-Timestamped full-directory backups are stored outside the questions directory under:
-
-`backups`
+Full-directory backups: `backups`
