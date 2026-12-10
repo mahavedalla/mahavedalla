@@ -1,4 +1,4 @@
-﻿---
+﻿A---
 Question: Whether an act performed under the influence of the defilements is free?
 Category: Kamma
 Tags:

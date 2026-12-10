@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "files": {
+    "questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md": {
+      "sha256": "a39492efc44ee1d1defe30d13c78717f5af21f2022a1290446bc10444ee1aa74",
+      "decision": "approved",
+      "last_action": "approved",
+      "updated_at": "2026-12-10T22:20:13+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md": {
+      "sha256": "4177e91a536b01573bbe67ee0a3f896ae6abcc96206e3c982d46d38e1d688f4d",
+      "decision": "approved",
+      "last_action": "approved",
+      "updated_at": "2026-12-10T22:04:21+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md": {
+      "sha256": "0dc426906841c0e3687080d06b8dd34fdac31f17a6f99335631e3e817b692633",
+      "decision": "approved",
+      "last_action": "approved",
+      "updated_at": "2026-12-10T22:11:14+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md": {
+      "sha256": "cbdc932ee077c7be60034c1e9cace67aa5683bd64c6a85dd2a9ee5709e0f3fb1",
+      "decision": "approved",
+      "last_action": "approved",
+      "updated_at": "2026-12-10T22:13:09+00:00"
+    }
+  }
+}
