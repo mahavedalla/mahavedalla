@@ -9,9 +9,9 @@ Manual review items may be intentional and require human judgment.
 ## Summary
 
 - Markdown files inspected: 2341
-- Files with objective violations: 84
+- Files with objective violations: 82
 - Files with manual review items: 285
-- Objective file-level findings: 229
+- Objective file-level findings: 222
 - Manual review findings: 309
 - Duplicate filename groups: 0
 - Mixed-content folders: 26
@@ -504,18 +504,11 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-definition-of-learning/what-is-much-learning.md`
 
-- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
-- **OBJECTIVE — Body structure:** Missing exact Notes: label.
-- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-learning-itself/discussion-of-the-divisions-of-learning/whether-bahussuta-and-pariyatti-are-identical.md`
 
 - **REVIEW — Body and metadata:** The level-one heading differs from the YAML Question value.
-- **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
-- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
-- **OBJECTIVE — Body structure:** Missing exact Notes: label.
-- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-learning/discussion-of-the-modes-of-learning/whether-learning-has-different-modes.md`
 
