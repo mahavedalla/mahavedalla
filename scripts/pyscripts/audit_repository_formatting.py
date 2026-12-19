@@ -7,7 +7,7 @@ import unicodedata
 
 ROOT = Path(__file__).resolve().parents[2]
 QUESTIONS_DIR = ROOT / "questions"
-REPORT_PATH = ROOT / "scripts" / "md" / "repository_formatting_audit.md"
+REPORT_PATH = ROOT / "scripts" / "md" / "audit_repository_formatting_report.md"
 
 STANDARD_FIELDS = [
     "Question",

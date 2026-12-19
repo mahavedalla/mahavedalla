@@ -20,10 +20,4 @@ Draft: true
 260206 Compunction & Awe \ \ Thanissaro Bhikkhu \ \ Dhamma Talk
 
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

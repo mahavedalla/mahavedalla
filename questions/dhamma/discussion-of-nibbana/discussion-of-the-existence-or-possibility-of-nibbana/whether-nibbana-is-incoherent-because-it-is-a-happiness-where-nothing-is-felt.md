@@ -17,10 +17,4 @@ Draft: true
 ## Bibliography
 
 1. Regalado, F. O. (2001). Buddhist Nirvana and a Christian Alternative. Journal of Asia Adventist Seminary, 4(1), 9-18.
-<!--
-
-Notes:
-
-
-
- -->
+<!-- Notes: -->

@@ -14,10 +14,4 @@ Draft: true
 
 # Whether the Buddha dispraised all asceticism?
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

@@ -34,10 +34,4 @@ Objection 2: Ajaan Geoff concedes that love, in the ordinary sense, such as the 
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

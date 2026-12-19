@@ -17,10 +17,4 @@ Draft: true
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

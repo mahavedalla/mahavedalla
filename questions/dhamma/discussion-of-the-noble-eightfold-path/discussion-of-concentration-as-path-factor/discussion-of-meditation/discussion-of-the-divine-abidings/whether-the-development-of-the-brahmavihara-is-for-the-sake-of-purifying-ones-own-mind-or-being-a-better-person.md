@@ -16,10 +16,4 @@ Draft:
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

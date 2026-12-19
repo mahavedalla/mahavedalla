@@ -12,14 +12,8 @@ Number:
 Draft: true
 ---
 
-# Whether love unitive, or union is an effect of love?
+# Whether love is unitive, or union is an effect of love?
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

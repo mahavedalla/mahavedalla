@@ -18,10 +18,4 @@ Draft: true
 
 1. Fink, C. K. (2013). Better to Be a Renunciant: Buddhism, Happiness, and the Good Life. Journal of Philosophy of Life, 3(2), 127-144.
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

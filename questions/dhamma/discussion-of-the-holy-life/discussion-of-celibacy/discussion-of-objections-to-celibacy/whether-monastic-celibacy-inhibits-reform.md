@@ -19,10 +19,4 @@ Draft: true
 1. Buswell, R. E. (2020). The Zen monastic experience: Buddhist practice in contemporary Korea.
 (pp. 28-9)
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

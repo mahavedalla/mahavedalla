@@ -18,10 +18,4 @@ Draft: true
 
 1. **A Thinker's Notebook** n.626
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

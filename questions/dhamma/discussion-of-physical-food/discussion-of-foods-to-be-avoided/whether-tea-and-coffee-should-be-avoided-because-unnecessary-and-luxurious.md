@@ -12,14 +12,8 @@ Number:
 Draft: true
 ---
 
-# Whether tea and coffee, should be avoided because unnecessary and luxurious?
+# Whether tea and coffee should be avoided because unnecessary and luxurious?
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->

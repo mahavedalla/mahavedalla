@@ -10,10 +10,4 @@ Review Status: Not started
 
 ## Bibliography
 
-<!--
-
-Notes:
-
-
-
--->
+<!-- Notes: -->
