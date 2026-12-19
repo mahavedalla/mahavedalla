@@ -1,6 +1,6 @@
 # Empty Notes Sections — Review and Repair Report
 
-Report generated: 2026-12-19T22:35:33+00:00
+Report generated: 2026-12-19T22:43:14+00:00
 
 ## Purpose
 
@@ -11,11 +11,14 @@ Populated Notes sections retain their multiline structure.
 
 | Status | Meaning |
 |---|---|
+| Repaired in latest run — verified | This run changed the file and verified its resulting content hash. |
+| Previously repaired — still verified | An earlier repair record exists and the current file still matches its recorded repaired hash. |
+| Previously repaired — file subsequently changed | A prior repair record exists, but the current content no longer matches its recorded repaired hash. |
+| Prior repair record — verification unknown | A legacy repair record exists without a recorded post-repair hash. |
+| Already standard — pre-existing or provenance unknown | Standard format, with no matching successful repair record proving when it was introduced. |
 | Eligible — not yet repaired | Safe to standardize; no repair has yet been applied. |
 | Approved for future repair | Previously approved interactively but not yet repaired. |
 | Flagged for manual review | Reviewer selected M; file was not modified. |
-| Repaired and verified | Repair applied and verified. |
-| Already standard | Already uses the required format. |
 | Populated Notes preserved | Contains content; left untouched. |
 | No Notes section | No Notes comment found. |
 | Manual review | Structural ambiguity prevents safe repair. |
@@ -27,34 +30,56 @@ Populated Notes sections retain their multiline structure.
 
 | Classification | Files |
 |---|---:|
-| Already standard | 4 |
-| Eligible — not yet repaired | 2047 |
+| Already standard — pre-existing or provenance unknown | 4 |
+| Eligible — not yet repaired | 2041 |
 | Manual review | 10 |
 | No Notes section | 32 |
 | Populated Notes preserved | 242 |
-| Repaired and verified | 6 |
+| Previously repaired — still verified | 10 |
+| Repaired in latest run — verified | 2 |
+
+## Latest repair run
+
+- Run ID: `2026-12-19T22:42:43.214554+00:00`
+- Mode: interactive review
+- Started: 2026-12-19T22:42:43+00:00
+- Files selected: 2043
+- Repairs verified in this run: 2
+
+Files repaired in this run:
+
+- `questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md`
+- `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md`
+
+## Latest operation notes
+
+Repairs applied and verified: 2
+Flagged for manual review: 0
+Skipped: 0
+Errors: 0
+Verified backup: backups/questions_backup_20261219_224247
 
 ## File-by-file results
 
 | File | Status | Explanation |
 |---|---|---|
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-an-act-performed-under-the-influence-of-the-defilements-is-free.md | Manual review | Missing or malformed YAML front matter. |
-| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md | Repaired and verified | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-consequences-of-action-is-deserved.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md | Repaired and verified | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md | Repaired and verified | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-all-actions-bodily-verbal-and-mental-are-reducible-to-one-kind-of-action.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md | Repaired and verified | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-every-action-is-for-an-end.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md | Repaired and verified | Empty Notes section already uses the standard format. |
-| questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md | Repaired and verified | Empty Notes section already uses the standard format. |
-| questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-actions-are-specified-by-their-end.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-there-are-divisions-of-action.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-belief-in-the-efficacy-of-action-is-rationally-acceptable.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-desireless-action-is-contradictory.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-actions-are-specified-by-their-end.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-there-are-divisions-of-action.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-belief-in-the-efficacy-of-action-is-rationally-acceptable.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-desireless-action-is-contradictory.md | Previously repaired — still verified | Empty Notes section already uses the standard format. Matches the hash recorded after an earlier successful repair. |
+| questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md | Repaired in latest run — verified | Empty Notes section converted to the standard format; post-write content hash verified. |
+| questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md | Repaired in latest run — verified | Empty Notes section converted to the standard format; post-write content hash verified. |
 | questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-all-feelings-are-the-consequence-of-past-action.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-an-action-born-of-a-defilement-can-yield-a-positive-result.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/whether-everything-experienced-is-the-consequence-of-past-action.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
@@ -167,7 +192,7 @@ Populated Notes sections retain their multiline structure.
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-arahants-physiology/can-an-arahant-experience-an-erection.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-arahants-physiology/can-an-arahant-nap.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-attainment-of-arahantship/whether-arahatta-is-attained-with-intention.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-attainment-of-arahantship/whether-seclusion-from-the-hindrances-is-a-basis-for-arahantship.md | Already standard | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-attainment-of-arahantship/whether-seclusion-from-the-hindrances-is-a-basis-for-arahantship.md | Already standard — pre-existing or provenance unknown | Empty Notes section already uses the standard format. The file is standard now; no matching successful repair record establishes when it became standard. |
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-ethics-of-arahantship/whether-an-arahant-has-reached-the-fruition-of-life.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-ethics-of-arahantship/whether-an-arahant-has-so-fully-understood-all-phenomena-and-reached-the-fruition-of-existence-such-that-continued-existence-is-of-no-value-or-benefit-or-use-to-them.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-ethics-of-arahantship/whether-arahantship-is-akin-to-self-immolation.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
@@ -795,7 +820,7 @@ Populated Notes sections retain their multiline structure.
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-definition-of-attainment-of-nibbana/whether-the-attainment-of-nibbana-is-a-good-in-itself.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-definition-of-attainment-of-nibbana/whether-the-attainment-of-nibbana-is-intellectual.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-definition-of-attainment-of-nibbana/whether-the-attainment-of-nibbana-is-spontaneous.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-gradualness-of-the-attainment-of-nibbana/is-nibbana-attained-gradually-or-suddenly.md | Already standard | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-gradualness-of-the-attainment-of-nibbana/is-nibbana-attained-gradually-or-suddenly.md | Already standard — pre-existing or provenance unknown | Empty Notes section already uses the standard format. The file is standard now; no matching successful repair record establishes when it became standard. |
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-gradualness-of-the-attainment-of-nibbana/whether-nibbana-can-be-partially-attained.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/is-nibbana-composite.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/is-nibbana-in-samsara.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
@@ -1497,11 +1522,11 @@ Populated Notes sections retain their multiline structure.
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/whether-the-scratching-of-itches-should-be-restrained-in-meditation.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-meditation/whether-thought-about-past-and-future-is-to-be-abandoned.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whehter-sati-is-a-function-of-memory.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-mindfulness-and-developing-the-four-foundations-of-mindfulness-are-equivalent.md | Already standard | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-mindfulness-and-developing-the-four-foundations-of-mindfulness-are-equivalent.md | Already standard — pre-existing or provenance unknown | Empty Notes section already uses the standard format. The file is standard now; no matching successful repair record establishes when it became standard. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-mindfulness-is-a-passive-plain-awareness.md | Populated Notes preserved | Notes contains content; no change proposed. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sati-develops-sila.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sensual-desire-affects-recollection.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-the-establishments-of-mindfulness/whether-all-establishments-of-mindfulness-are-to-be-developed-or-is-it-necessary-only-to-develop-some.md | Already standard | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-the-establishments-of-mindfulness/whether-all-establishments-of-mindfulness-are-to-be-developed-or-is-it-necessary-only-to-develop-some.md | Already standard — pre-existing or provenance unknown | Empty Notes section already uses the standard format. The file is standard now; no matching successful repair record establishes when it became standard. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-the-establishments-of-mindfulness/whether-the-establishments-of-mindfulness-are-necessary.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-right-effort/whether-right-effort-includes-generating-desire-for-the-abandonment-of-skillful-states-and-so-on.md | Populated Notes preserved | Notes contains content; no change proposed. |
 | questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-supranormal-powers/whether-psychic-powers-are-skillful.md | Eligible — not yet repaired | Empty multiline Notes section can be converted. |

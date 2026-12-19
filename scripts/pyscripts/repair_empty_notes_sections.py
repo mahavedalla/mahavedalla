@@ -360,7 +360,7 @@ def make_proposed_text(text):
 
 def load_state():
     if not STATE_PATH.exists():
-        return {"version": 2, "files": {}}
+        return {"version": 3, "files": {}, "repair_runs": {}, "latest_repair_run_id": None}
 
     try:
         data = json.loads(
@@ -372,6 +372,12 @@ def load_state():
 
         if not isinstance(data.get("files"), dict):
             raise ValueError("Invalid files collection.")
+
+        data.setdefault("version", 3)
+        data.setdefault("repair_runs", {})
+        data.setdefault("latest_repair_run_id", None)
+        if not isinstance(data["repair_runs"], dict):
+            raise ValueError("Invalid repair-runs collection.")
 
         return data
 
@@ -526,40 +532,70 @@ def markdown_escape(value):
 
 
 def write_report(items, state, operation_notes=None):
+    """Write a report that distinguishes this run from earlier repairs."""
+
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
 
     counts = {}
     rows = []
+    latest_run_id = state.get("latest_repair_run_id")
 
     for item in items:
         path = item["path"]
         status = item["status"]
         detail = item["detail"]
-
         record = state["files"].get(path, {})
 
-        if record.get("decision") == "applied":
-            status = "Repaired and verified"
+        if isinstance(record, dict) and record.get("decision") == "applied":
+            repaired_hash = record.get("repaired_sha256")
+            current_hash = item.get("sha256")
+
+            if not repaired_hash:
+                status = "Prior repair record — verification unknown"
+                detail += " A legacy repair record exists, but it has no recorded repaired-file hash."
+            elif current_hash != repaired_hash:
+                status = "Previously repaired — file subsequently changed"
+                detail += " The current file hash differs from the hash recorded immediately after repair."
+            elif record.get("repair_run_id") == latest_run_id and latest_run_id:
+                status = "Repaired in latest run — verified"
+                detail = "Empty Notes section converted to the standard format; post-write content hash verified."
+            else:
+                status = "Previously repaired — still verified"
+                detail += " Matches the hash recorded after an earlier successful repair."
+
+        elif status == "Already standard":
+            status = "Already standard — pre-existing or provenance unknown"
+            detail += " The file is standard now; no matching successful repair record establishes when it became standard."
 
         elif status == "Eligible":
             decision = get_saved_decision(state, item)
-
             if decision == "approved":
                 status = "Approved for future repair"
-
             elif decision == "manual_review":
                 status = "Flagged for manual review"
-
             else:
                 status = "Eligible — not yet repaired"
 
         counts[status] = counts.get(status, 0) + 1
-
         rows.append(
             f"| {markdown_escape(path)} "
             f"| {markdown_escape(status)} "
             f"| {markdown_escape(detail)} |"
         )
+
+    latest_run = state.get("repair_runs", {}).get(latest_run_id, {}) if latest_run_id else {}
+    # Derive this list from the per-file records and current hashes rather
+    # than trusting a separately maintained counter or stale run summary.
+    repaired_files = sorted(
+        item["path"]
+        for item in items
+        if (
+            isinstance(state["files"].get(item["path"]), dict)
+            and state["files"][item["path"]].get("decision") == "applied"
+            and state["files"][item["path"]].get("repair_run_id") == latest_run_id
+            and state["files"][item["path"]].get("repaired_sha256") == item.get("sha256")
+        )
+    ) if latest_run_id else []
 
     lines = [
         "# Empty Notes Sections — Review and Repair Report",
@@ -575,11 +611,14 @@ def write_report(items, state, operation_notes=None):
         "",
         "| Status | Meaning |",
         "|---|---|",
+        "| Repaired in latest run — verified | This run changed the file and verified its resulting content hash. |",
+        "| Previously repaired — still verified | An earlier repair record exists and the current file still matches its recorded repaired hash. |",
+        "| Previously repaired — file subsequently changed | A prior repair record exists, but the current content no longer matches its recorded repaired hash. |",
+        "| Prior repair record — verification unknown | A legacy repair record exists without a recorded post-repair hash. |",
+        "| Already standard — pre-existing or provenance unknown | Standard format, with no matching successful repair record proving when it was introduced. |",
         "| Eligible — not yet repaired | Safe to standardize; no repair has yet been applied. |",
         "| Approved for future repair | Previously approved interactively but not yet repaired. |",
         "| Flagged for manual review | Reviewer selected M; file was not modified. |",
-        "| Repaired and verified | Repair applied and verified. |",
-        "| Already standard | Already uses the required format. |",
         "| Populated Notes preserved | Contains content; left untouched. |",
         "| No Notes section | No Notes comment found. |",
         "| Manual review | Structural ambiguity prevents safe repair. |",
@@ -596,13 +635,27 @@ def write_report(items, state, operation_notes=None):
     for label in sorted(counts):
         lines.append(f"| {label} | {counts[label]} |")
 
-    if operation_notes:
+    if latest_run:
         lines.extend([
             "",
-            "## Latest operation",
+            "## Latest repair run",
             "",
-            operation_notes,
+            f"- Run ID: `{latest_run_id}`",
+            f"- Mode: {latest_run.get('mode', 'unknown')}",
+            f"- Started: {latest_run.get('started_at', 'unknown')}",
+            f"- Files selected: {latest_run.get('selected_count', 'unknown')}",
+            f"- Repairs verified in this run: {len(repaired_files)}",
+            "",
+            "Files repaired in this run:",
+            "",
         ])
+        if repaired_files:
+            lines.extend(f"- `{path}`" for path in repaired_files)
+        else:
+            lines.append("- None")
+
+    if operation_notes:
+        lines.extend(["", "## Latest operation notes", "", operation_notes])
 
     lines.extend([
         "",
@@ -610,11 +663,7 @@ def write_report(items, state, operation_notes=None):
         "",
         "| File | Status | Explanation |",
         "|---|---|---|",
-    ])
-
-    lines.extend(rows)
-
-    lines.extend([
+        *rows,
         "",
         "## Safety information",
         "",
@@ -624,10 +673,7 @@ def write_report(items, state, operation_notes=None):
         "",
     ])
 
-    REPORT_PATH.write_text(
-        "\n".join(lines),
-        encoding="utf-8",
-    )
+    REPORT_PATH.write_text("\n".join(lines), encoding="utf-8")
 
 
 # ============================================================
@@ -766,7 +812,7 @@ def open_file_and_wait(path, description="file"):
 # APPLY ONE REPAIR
 # ============================================================
 
-def apply_one_repair(item, state, backup_path):
+def apply_one_repair(item, state, backup_path, run_id=None):
     """
     Apply and verify one repair.
 
@@ -852,6 +898,7 @@ def apply_one_repair(item, state, backup_path):
             "original_sha256": current_hash,
             "repaired_sha256": verify_hash,
             "backup_path": relative_path(backup_path),
+            "repair_run_id": run_id,
         }
 
         save_state(state)
@@ -943,9 +990,21 @@ def apply_automatically(items, state, limit=None):
         print(f"Report: {relative_path(REPORT_PATH)}")
         return
 
+    run_id = datetime.now().astimezone().isoformat(timespec="microseconds")
+    mode_name = "automatic sample" if limit is not None else "automatic global"
+    state.setdefault("repair_runs", {})
+    state["latest_repair_run_id"] = run_id
+    state["repair_runs"][run_id] = {
+        "mode": mode_name,
+        "started_at": timestamp(),
+        "selected_count": len(eligible),
+        "repaired_files": [],
+        "backup_path": relative_path(backup_path),
+    }
+    save_state(state)
+
     repaired_count = 0
     errors = []
-
     for index, item in enumerate(eligible, start=1):
         print("\n" + "-" * 76)
         print(f"File {index} of {len(eligible)}")
@@ -956,8 +1015,11 @@ def apply_automatically(items, state, limit=None):
                 item,
                 state,
                 backup_path,
+                run_id=run_id,
             )
             repaired_count += 1
+            state["repair_runs"][run_id]["repaired_files"].append(item["path"])
+            save_state(state)
             print("Result: repaired and verified")
             print(f"New SHA-256: {repaired_hash[:16]}...")
 
@@ -1050,6 +1112,17 @@ def review_and_apply(items, state, show_diff=False, limit=None):
     manual_count = 0
     skipped_count = 0
     errors = []
+    run_id = datetime.now().astimezone().isoformat(timespec="microseconds")
+    state.setdefault("repair_runs", {})
+    state["latest_repair_run_id"] = run_id
+    state["repair_runs"][run_id] = {
+        "mode": "interactive review",
+        "started_at": timestamp(),
+        "selected_count": len(eligible),
+        "repaired_files": [],
+    }
+    save_state(state)
+
 
     for index, item in enumerate(eligible, start=1):
 
@@ -1181,9 +1254,12 @@ def review_and_apply(items, state, show_diff=False, limit=None):
                     item,
                     state,
                     backup_path,
+                    run_id=run_id,
                 )
 
                 repaired_count += 1
+                state["repair_runs"][run_id]["repaired_files"].append(item["path"])
+                save_state(state)
 
                 print("\nREPAIR SUCCESSFUL AND VERIFIED")
                 print(f"File: {item['path']}")

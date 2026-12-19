@@ -54,6 +54,86 @@
       "original_sha256": "78823d785cae1dcf40484d8d0fafadfca61e355da9774182df02459d9ce2ab4f",
       "repaired_sha256": "23c35705aeaf54c8525e7d5691ae2bc967d4a52a5e8c226af8e601cbdefbd884",
       "backup_path": "backups/questions_backup_20261210_224743"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-actions-are-specified-by-their-end.md": {
+      "sha256": "4b19742ecbf46df2dc76331279e67bae48bf358fe72c034e4ff1e80a6e51b904",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:36:43+00:00",
+      "original_sha256": "4b19742ecbf46df2dc76331279e67bae48bf358fe72c034e4ff1e80a6e51b904",
+      "repaired_sha256": "20a9a069ba7d6f2fded5bfefec087dc94f020d713f46fd2cd4d3afbcce6138d8",
+      "backup_path": "backups/questions_backup_20261219_223641"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-there-are-divisions-of-action.md": {
+      "sha256": "707f7600cca3e23132c1046ba1e5e1bcb19d484fd417e033d442e389ce4fc68b",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:36:43+00:00",
+      "original_sha256": "707f7600cca3e23132c1046ba1e5e1bcb19d484fd417e033d442e389ce4fc68b",
+      "repaired_sha256": "83a55b9adccc163dd418195c516c569bc7e3b1d77885ca817d2b387990c207b0",
+      "backup_path": "backups/questions_backup_20261219_223641"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-belief-in-the-efficacy-of-action-is-rationally-acceptable.md": {
+      "sha256": "a6ee6d1071e9678eae8890013ba119cb01a57922f2d50d183e27b1dd2231f943",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:41:47+00:00",
+      "original_sha256": "a6ee6d1071e9678eae8890013ba119cb01a57922f2d50d183e27b1dd2231f943",
+      "repaired_sha256": "4c8b06671001a980b17b98d62f05be21fa8d76d8f7b7091d484e20afe84e7968",
+      "backup_path": "backups/questions_backup_20261219_224145",
+      "repair_run_id": "2026-12-19T22:41:47.845608+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-desireless-action-is-contradictory.md": {
+      "sha256": "6dfb967bb4e3defa239cdd567cfb8dbb49d77694ee9d4d8e3b8301dff41f39fd",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:41:47+00:00",
+      "original_sha256": "6dfb967bb4e3defa239cdd567cfb8dbb49d77694ee9d4d8e3b8301dff41f39fd",
+      "repaired_sha256": "b1085ff0db2262f62d9ab63dfb420265e1b1552ed3055dd800f092ed3d513381",
+      "backup_path": "backups/questions_backup_20261219_224145",
+      "repair_run_id": "2026-12-19T22:41:47.845608+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md": {
+      "sha256": "92826a6ea6a9970225c061aac95ed388d63fbb6f68078f9c1784b2fbb8e52aab",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:42:48+00:00",
+      "original_sha256": "92826a6ea6a9970225c061aac95ed388d63fbb6f68078f9c1784b2fbb8e52aab",
+      "repaired_sha256": "f6ae3127df6e4a7869c356f1e74bb9310e16681ede4f96831bb46c838ce9cc33",
+      "backup_path": "backups/questions_backup_20261219_224247",
+      "repair_run_id": "2026-12-19T22:42:43.214554+00:00"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md": {
+      "sha256": "60ecd9d749668ba0aedc403c831bd3127789ea4d36a929fd28a66614d4b79813",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-19T22:43:07+00:00",
+      "original_sha256": "60ecd9d749668ba0aedc403c831bd3127789ea4d36a929fd28a66614d4b79813",
+      "repaired_sha256": "e40d472c9777bbddea5cea744bdb9e3b6f34533571a7e30c4659e29045ee8a23",
+      "backup_path": "backups/questions_backup_20261219_224247",
+      "repair_run_id": "2026-12-19T22:42:43.214554+00:00"
     }
-  }
+  },
+  "repair_runs": {
+    "2026-12-19T22:41:47.845608+00:00": {
+      "mode": "automatic sample",
+      "started_at": "2026-12-19T22:41:47+00:00",
+      "selected_count": 2,
+      "repaired_files": [
+        "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-belief-in-the-efficacy-of-action-is-rationally-acceptable.md",
+        "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-desireless-action-is-contradictory.md"
+      ],
+      "backup_path": "backups/questions_backup_20261219_224145"
+    },
+    "2026-12-19T22:42:43.214554+00:00": {
+      "mode": "interactive review",
+      "started_at": "2026-12-19T22:42:43+00:00",
+      "selected_count": 2043,
+      "repaired_files": [
+        "questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-there-is-a-law-which-governs-actions-or-are-actions-disposed-to-produce-certain-results.md",
+        "questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md"
+      ]
+    }
+  },
+  "latest_repair_run_id": "2026-12-19T22:42:43.214554+00:00"
 }
