@@ -2,18 +2,21 @@
 #!/usr/bin/env python3
 
 """
-Mahavedalla: Interactive Empty Notes Section Repair
+Mahavedalla: Empty Notes Section Repair
 
 DEFAULT PREVIEW (READ-ONLY)
     python scripts/pyscripts/repair_empty_notes_sections.py
 
-INTEGRATED REVIEW AND REPAIR
+AUTOMATIC SAMPLE REPAIR (NO INDIVIDUAL REVIEW)
+    python scripts/pyscripts/repair_empty_notes_sections.py --apply-sample 2
+
+AUTOMATIC GLOBAL REPAIR (NO INDIVIDUAL REVIEW)
+    python scripts/pyscripts/repair_empty_notes_sections.py --apply
+
+INTERACTIVE SAMPLE REVIEW AND REPAIR
     python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --diff --limit 2
 
-INTEGRATED REVIEW WITHOUT SIDE-BY-SIDE COMPARISON
-    python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --limit 2
-
-REVIEW ALL ELIGIBLE FILES
+INTERACTIVE REVIEW OF ALL ELIGIBLE FILES
     python scripts/pyscripts/repair_empty_notes_sections.py --review-apply --diff
 
 UNDO MOST RECENT REPAIR
@@ -22,7 +25,12 @@ UNDO MOST RECENT REPAIR
 UNDO A PARTICULAR REPAIR
     python scripts/pyscripts/repair_empty_notes_sections.py --undo questions/path/to/file.md
 
-DECISIONS DURING REVIEW
+AUTOMATIC APPLICATION
+    --apply repairs every file classified as Eligible.
+    --apply-sample N repairs at most N eligible files.
+    Neither mode asks for individual approval.
+
+INTERACTIVE DECISIONS
     A = Approve and immediately apply repair
     M = Flag for manual review; do not modify
     S = Skip for now; do not modify
@@ -36,12 +44,15 @@ EDITOR WORKFLOW
     for inspection; the script waits for you to close that tab.
 
 SAFETY
-    Before the first modification, the entire questions directory
-    is backed up and verified.
+    Before any automatic or interactive modification, the entire
+    questions directory is backed up and verified.
 
-    Only the file receiving an A decision is modified.
+    Automatic modes modify only files classified as Eligible.
+    Interactive mode modifies only files receiving an A decision.
 
-    Populated Notes sections are never modified.
+    Each repair is checked against the original and its backup,
+    then verified after writing. Populated Notes sections are never
+    modified. Ambiguous sections are left for manual review.
 """
 
 from __future__ import annotations
@@ -72,7 +83,7 @@ REPORT_DIR = REPO_ROOT / "scripts" / "md"
 
 BACKUP_DIR = REPO_ROOT / "backups"
 
-REPORT_PATH = REPORT_DIR / "empty_notes_sections_repair_report.md"
+REPORT_PATH = REPORT_DIR / "report_empty_notes_sections.md"
 STATE_PATH = REPORT_DIR / "empty_notes_sections_review_state.json"
 
 STANDARD_EMPTY = "<!-- Notes: -->"
@@ -540,7 +551,7 @@ def write_report(items, state, operation_notes=None):
                 status = "Flagged for manual review"
 
             else:
-                status = "Eligible — awaiting review"
+                status = "Eligible — not yet repaired"
 
         counts[status] = counts.get(status, 0) + 1
 
@@ -564,9 +575,9 @@ def write_report(items, state, operation_notes=None):
         "",
         "| Status | Meaning |",
         "|---|---|",
-        "| Eligible — awaiting review | Awaiting a reviewer decision. |",
-        "| Approved for future repair | Approved but not yet repaired. |",
-        "| Flagged for manual review | Reviewer selected M. |",
+        "| Eligible — not yet repaired | Safe to standardize; no repair has yet been applied. |",
+        "| Approved for future repair | Previously approved interactively but not yet repaired. |",
+        "| Flagged for manual review | Reviewer selected M; file was not modified. |",
         "| Repaired and verified | Repair applied and verified. |",
         "| Already standard | Already uses the required format. |",
         "| Populated Notes preserved | Contains content; left untouched. |",
@@ -799,6 +810,12 @@ def apply_one_repair(item, state, backup_path):
         + proposed_text.encode("utf-8")
     )
 
+    # Preserve any prior state record so a failed repair cannot leave
+    # the in-memory report claiming that an unsuccessful change worked.
+    previous_state_record = state["files"].get(item["path"])
+    if isinstance(previous_state_record, dict):
+        previous_state_record = dict(previous_state_record)
+
     write_bytes_atomic(
         path,
         proposed_bytes,
@@ -857,7 +874,141 @@ def apply_one_repair(item, state, backup_path):
                 "Preserve the backup and stop editing this file."
             )
 
+        # Restore the in-memory state to its pre-repair value.
+        if previous_state_record is None:
+            state["files"].pop(item["path"], None)
+        else:
+            state["files"][item["path"]] = previous_state_record
+
         raise
+
+
+# ============================================================
+# AUTOMATIC APPLICATION
+# ============================================================
+
+def apply_automatically(items, state, limit=None):
+    """
+    Apply eligible repairs without individual review.
+
+    A single verified backup of the complete questions directory is
+    created before the first write. Each file is then independently
+    checked and repaired by apply_one_repair(). If a repair fails,
+    that file is restored by apply_one_repair() where possible and
+    this automatic run stops rather than proceeding after an error.
+    """
+
+    eligible = [
+        item for item in items
+        if item["status"] == "Eligible"
+    ]
+
+    if limit is not None:
+        eligible = eligible[:limit]
+
+    mode_label = (
+        f"automatic sample of up to {limit} files"
+        if limit is not None
+        else "automatic global application"
+    )
+
+    print("\n" + "=" * 76)
+    print("AUTOMATIC NOTES-SECTION REPAIR")
+    print("=" * 76)
+    print(f"Mode: {mode_label}")
+    print(f"Eligible files selected: {len(eligible)}")
+    print("Individual review prompts: none")
+    print("Populated and ambiguous Notes sections: excluded")
+
+    if not eligible:
+        print("\nNo eligible files were selected. Nothing was modified.")
+        write_report(
+            items,
+            state,
+            "No eligible files selected; no question Markdown files were modified.",
+        )
+        print(f"Report: {relative_path(REPORT_PATH)}")
+        return
+
+    # Establish and verify the complete backup before any modification.
+    try:
+        backup_path = create_verified_backup()
+    except Exception as exc:
+        print(f"\nAutomatic repair aborted: {exc}")
+        write_report(
+            items,
+            state,
+            f"Automatic repair aborted before modification because backup creation or verification failed: {exc}",
+        )
+        print(f"Report: {relative_path(REPORT_PATH)}")
+        return
+
+    repaired_count = 0
+    errors = []
+
+    for index, item in enumerate(eligible, start=1):
+        print("\n" + "-" * 76)
+        print(f"File {index} of {len(eligible)}")
+        print(f"Path: {item['path']}")
+
+        try:
+            repaired_hash = apply_one_repair(
+                item,
+                state,
+                backup_path,
+            )
+            repaired_count += 1
+            print("Result: repaired and verified")
+            print(f"New SHA-256: {repaired_hash[:16]}...")
+
+        except Exception as exc:
+            message = f"{item['path']}: {exc}"
+            errors.append(message)
+            print(f"\nREPAIR FAILED: {exc}")
+            print("The automatic run will stop here.")
+            break
+
+    # Rescan the repository so the report reflects the actual state.
+    refreshed_items = [
+        inspect_file(file_path)
+        for file_path in sorted(QUESTIONS_DIR.rglob("*.md"))
+    ]
+
+    summary = [
+        f"Mode: {mode_label}",
+        f"Files selected: {len(eligible)}",
+        f"Repairs applied and verified: {repaired_count}",
+        f"Errors: {len(errors)}",
+        f"Verified full-directory backup: {relative_path(backup_path)}",
+    ]
+
+    if errors:
+        summary.extend(["", "Issues:"])
+        summary.extend(f"- {error}" for error in errors)
+    elif repaired_count == len(eligible):
+        summary.append("All selected eligible repairs completed successfully.")
+    else:
+        summary.append("The run ended before all selected repairs were completed.")
+
+    write_report(
+        refreshed_items,
+        state,
+        "\n".join(summary),
+    )
+
+    print("\n" + "=" * 76)
+    print("AUTOMATIC REPAIR SUMMARY")
+    print("=" * 76)
+    print(f"Files selected: {len(eligible)}")
+    print(f"Repairs applied and verified: {repaired_count}")
+    print(f"Errors: {len(errors)}")
+    print(f"Verified backup: {relative_path(backup_path)}")
+    print(f"Report: {relative_path(REPORT_PATH)}")
+
+    if errors:
+        print("\nThe run stopped after the first error. Review the report before retrying.")
+    elif repaired_count == len(eligible):
+        print("\nAll selected eligible repairs were completed and verified.")
 
 
 # ============================================================
@@ -1258,14 +1409,26 @@ def undo_repair(state, requested_path=None):
 def main():
     parser = argparse.ArgumentParser(
         description=(
-            "Review and repair empty Mahavedalla Notes sections."
+            "Preview, review, or automatically repair empty Mahavedalla Notes sections."
         )
     )
 
-    parser.add_argument(
+    mode_group = parser.add_mutually_exclusive_group()
+    mode_group.add_argument(
         "--review-apply",
         action="store_true",
-        help="Review each eligible file and apply A decisions immediately.",
+        help="Review eligible files individually and apply A decisions immediately.",
+    )
+    mode_group.add_argument(
+        "--apply",
+        action="store_true",
+        help="Automatically repair every eligible file without individual review.",
+    )
+    mode_group.add_argument(
+        "--apply-sample",
+        type=int,
+        metavar="N",
+        help="Automatically repair at most N eligible files without individual review.",
     )
 
     parser.add_argument(
@@ -1277,7 +1440,7 @@ def main():
     parser.add_argument(
         "--limit",
         type=int,
-        help="Maximum number of successful repairs in this session.",
+        help="Maximum number of successful repairs in interactive review mode.",
     )
 
     parser.add_argument(
@@ -1293,14 +1456,19 @@ def main():
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be at least 1.")
 
+    if args.apply_sample is not None and args.apply_sample < 1:
+        parser.error("--apply-sample must be at least 1.")
+
     if args.diff and not args.review_apply:
         parser.error("--diff requires --review-apply.")
 
     if args.limit is not None and not args.review_apply:
         parser.error("--limit requires --review-apply.")
 
-    if args.undo is not None and args.review_apply:
-        parser.error("--undo cannot be combined with --review-apply.")
+    if args.undo is not None and (
+        args.review_apply or args.apply or args.apply_sample is not None
+    ):
+        parser.error("--undo cannot be combined with a repair mode.")
 
     if not QUESTIONS_DIR.is_dir():
         raise SystemExit(
@@ -1333,7 +1501,16 @@ def main():
         for path in paths
     ]
 
-    # Integrated interactive review and repair.
+    # Automatic global application or automatic sample.
+    if args.apply or args.apply_sample is not None:
+        apply_automatically(
+            items,
+            state,
+            limit=args.apply_sample,
+        )
+        return
+
+    # Interactive review and repair.
     if args.review_apply:
         review_and_apply(
             items,

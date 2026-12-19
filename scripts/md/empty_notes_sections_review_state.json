@@ -21,15 +21,39 @@
     },
     "questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md": {
       "sha256": "0dc426906841c0e3687080d06b8dd34fdac31f17a6f99335631e3e817b692633",
-      "decision": "approved",
-      "last_action": "approved",
-      "updated_at": "2026-12-10T22:11:14+00:00"
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:46:45+00:00",
+      "original_sha256": "0dc426906841c0e3687080d06b8dd34fdac31f17a6f99335631e3e817b692633",
+      "repaired_sha256": "8b094e0f05bb8cea25c49bf0f861091482e7a2ba22e886abc13857e1663b2862",
+      "backup_path": "backups/questions_backup_20261210_224644"
     },
     "questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md": {
       "sha256": "cbdc932ee077c7be60034c1e9cace67aa5683bd64c6a85dd2a9ee5709e0f3fb1",
-      "decision": "approved",
-      "last_action": "approved",
-      "updated_at": "2026-12-10T22:13:09+00:00"
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:47:26+00:00",
+      "original_sha256": "cbdc932ee077c7be60034c1e9cace67aa5683bd64c6a85dd2a9ee5709e0f3fb1",
+      "repaired_sha256": "ed847e3eb65b6208b6a626dd0a5065501a899a1eff37f92652772a3abf773b83",
+      "backup_path": "backups/questions_backup_20261210_224644"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md": {
+      "sha256": "34da6992610ecfc4a1148c1efb6affd9fd60bbd2dd9031d12c06dc777d04030e",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:47:44+00:00",
+      "original_sha256": "34da6992610ecfc4a1148c1efb6affd9fd60bbd2dd9031d12c06dc777d04030e",
+      "repaired_sha256": "bbda0d22d0df1e2ae58104e600a8d260598100447d7026c4ec968cfe2ca44602",
+      "backup_path": "backups/questions_backup_20261210_224743"
+    },
+    "questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md": {
+      "sha256": "78823d785cae1dcf40484d8d0fafadfca61e355da9774182df02459d9ce2ab4f",
+      "decision": "applied",
+      "last_action": "applied_and_verified",
+      "updated_at": "2026-12-10T22:48:09+00:00",
+      "original_sha256": "78823d785cae1dcf40484d8d0fafadfca61e355da9774182df02459d9ce2ab4f",
+      "repaired_sha256": "23c35705aeaf54c8525e7d5691ae2bc967d4a52a5e8c226af8e601cbdefbd884",
+      "backup_path": "backups/questions_backup_20261210_224743"
     }
   }
 }

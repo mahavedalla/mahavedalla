@@ -12,7 +12,7 @@ Number:
 Draft: true
 ---
 
-# Whether discord is an effect of love?
+# Whether discord between lover and beloved is an effect of love?
 
 ## Bibliography
 

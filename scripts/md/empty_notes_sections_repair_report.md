@@ -1,6 +1,6 @@
 # Empty Notes Sections — Review and Repair Report
 
-Report generated: 2026-12-10T22:37:33+00:00
+Report generated: 2026-12-10T22:48:21+00:00
 
 ## Purpose
 
@@ -27,12 +27,11 @@ Populated Notes sections retain their multiline structure.
 
 | Classification | Files |
 |---|---:|
-| Approved for future repair | 2 |
-| Eligible — awaiting review | 2054 |
+| Eligible — awaiting review | 2052 |
 | Manual review | 10 |
 | No Notes section | 32 |
 | Populated Notes preserved | 241 |
-| Repaired and verified | 2 |
+| Repaired and verified | 6 |
 
 ## Latest operation
 
@@ -40,7 +39,7 @@ Repairs applied and verified: 2
 Flagged for manual review: 0
 Skipped: 0
 Errors: 0
-Verified backup: backups/questions_backup_20261210_223523
+Verified backup: backups/questions_backup_20261210_224743
 
 ## File-by-file results
 
@@ -51,12 +50,12 @@ Verified backup: backups/questions_backup_20261210_223523
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-consequences-of-action-is-deserved.md | Populated Notes preserved | Notes contains content; no change proposed. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-unwholesome-action-can-be-relatively-praiseworthy.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md | Approved for future repair | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-all-actions-bodily-verbal-and-mental-are-reducible-to-one-kind-of-action.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md | Approved for future repair | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-every-action-is-for-an-end.md | Populated Notes preserved | Notes contains content; no change proposed. |
-| questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md | Eligible — awaiting review | Empty multiline Notes section can be converted. |
-| questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md | Eligible — awaiting review | Empty multiline Notes section can be converted. |
+| questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md | Repaired and verified | Empty Notes section already uses the standard format. |
+| questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md | Repaired and verified | Empty Notes section already uses the standard format. |
 | questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-actions-are-specified-by-their-end.md | Eligible — awaiting review | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-action/discussion-of-the-divisions-of-action/whether-there-are-divisions-of-action.md | Eligible — awaiting review | Empty multiline Notes section can be converted. |
 | questions/dhamma/discussion-of-action/discussion-of-the-doctrine-of-action/whether-belief-in-the-efficacy-of-action-is-rationally-acceptable.md | Eligible — awaiting review | Empty multiline Notes section can be converted. |

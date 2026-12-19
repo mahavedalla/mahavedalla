@@ -9,14 +9,61 @@ Manual review items may be intentional and require human judgment.
 ## Summary
 
 - Markdown files inspected: 2341
-- Files with objective violations: 82
+- Files with objective violations: 89
 - Files with manual review items: 285
-- Objective file-level findings: 222
+- Objective file-level findings: 260
 - Manual review findings: 309
 - Duplicate filename groups: 0
 - Mixed-content folders: 26
 
 ## Files with Objective Violations or Review Items
+
+### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-an-act-performed-under-the-influence-of-the-defilements-is-free.md`
+
+- **OBJECTIVE — Front matter:** Missing opening YAML delimiter at the beginning of the file.
+- **OBJECTIVE — Body structure:** Body could not be reliably inspected because front matter is incomplete.
+
+### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-kammic-retribution-is-just.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
+
+### `questions/dhamma/discussion-of-action/discussion-of-action-in-relation-to-virtue/whether-the-influence-of-the-defilements-absolves-moral-responsibility.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
+
+### `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-action-is-intentional.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
+
+### `questions/dhamma/discussion-of-action/discussion-of-action-itself/whether-an-action-can-be-both-wholesome-and-unwholesome.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
+
+### `questions/dhamma/discussion-of-action/discussion-of-actors/whether-beings-act-for-an-end-by-nature-or-by-choice.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
+
+### `questions/dhamma/discussion-of-action/discussion-of-free-will/whether-there-is-free-will.md`
+
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-action/discussion-of-the-effects-of-action/what-causes-being-to-be-reborn-inferior-and-superior.md`
 
@@ -96,7 +143,10 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-the-attainment-of-arahantship/whether-seclusion-from-the-hindrances-is-a-basis-for-arahantship.md`
 
-- **OBJECTIVE — Body structure:** An empty Notes section must contain exactly three blank lines between Notes: and -->; found 1.
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-beings/discussion-of-noble-individuals/discussion-of-arahantship/discussion-of-what-an-arahant-can-experience-part-one/can-an-arahant-commit-suicide.md`
 
@@ -608,7 +658,10 @@ Manual review items may be intentional and require human judgment.
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attainment-of-nibbana/discussion-of-the-gradualness-of-the-attainment-of-nibbana/is-nibbana-attained-gradually-or-suddenly.md`
 
 - **OBJECTIVE — Body structure:** Missing exact '## Bibliography' heading.
-- **OBJECTIVE — Body structure:** An empty Notes section must contain exactly three blank lines between Notes: and -->; found 1.
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 - **REVIEW — Naming convention:** Filename does not begin with the standard whether- prefix.
 
 ### `questions/dhamma/discussion-of-nibbana/discussion-of-the-attributes-of-nibbana/discussion-of-major-attributes/is-nibbana-composite.md`
@@ -1052,7 +1105,10 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-mindfulness-and-developing-the-four-foundations-of-mindfulness-are-equivalent.md`
 
-- **OBJECTIVE — Body structure:** An empty Notes section must contain exactly three blank lines between Notes: and -->; found 1.
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-mindfulness-unsorted/whether-sati-develops-sila.md`
 
@@ -1060,7 +1116,10 @@ Manual review items may be intentional and require human judgment.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-mindfulness/discussion-of-the-establishments-of-mindfulness/whether-all-establishments-of-mindfulness-are-to-be-developed-or-is-it-necessary-only-to-develop-some.md`
 
-- **OBJECTIVE — Body structure:** An empty Notes section must contain exactly three blank lines between Notes: and -->; found 1.
+- **OBJECTIVE — Body structure:** Missing exact comment opener '<!--'.
+- **OBJECTIVE — Body structure:** Comment opener is present but does not match the exact standard.
+- **OBJECTIVE — Body structure:** Missing exact Notes: label.
+- **OBJECTIVE — Body structure:** Missing closing HTML comment marker '-->'.
 
 ### `questions/dhamma/discussion-of-the-noble-eightfold-path/discussion-of-concentration-as-path-factor/discussion-of-right-effort/whether-right-effort-includes-generating-desire-for-the-abandonment-of-skillful-states-and-so-on.md`
 
